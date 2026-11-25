@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from feature_engineering import (
+from src.preprocessing.feature_engineering import (
     load_data,
     create_basic_features,
     create_behavioral_features

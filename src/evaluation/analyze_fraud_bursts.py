@@ -8,7 +8,7 @@ from sklearn.metrics import (
     average_precision_score
 )
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )

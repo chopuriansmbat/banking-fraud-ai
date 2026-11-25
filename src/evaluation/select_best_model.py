@@ -18,7 +18,7 @@ from sklearn.metrics import (
     ConfusionMatrixDisplay
 )
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )

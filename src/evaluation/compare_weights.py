@@ -7,16 +7,17 @@ from sklearn.metrics import (
     roc_auc_score,
     precision_score,
     recall_score,
-    f1_score
+    f1_score,
+    confusion_matrix
 )
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )
 
 
-def compare_single_features():
+def compare_weights():
 
     train_df, val_df = prepare_data()
 
@@ -24,19 +25,23 @@ def compare_single_features():
         train_df, val_df
     )
 
+    negative_count = (y_train == 0).sum()
+    positive_count = (y_train == 1).sum()
+
+    balanced_weight = negative_count / positive_count
+
+    experiments = {
+        "No Weighting": 1,
+        "Moderate Weighting": 50,
+        "Balanced Weighting": balanced_weight
+    }
+
     results = []
 
-    features = X_train.columns.tolist()
+    for name, weight in experiments.items():
 
-    for index, feature in enumerate(features, start=1):
-
-        print(
-            f"\n=== FEATURE {index}/{len(features)}: "
-            f"{feature} ==="
-        )
-
-        X_train_single = X_train[[feature]]
-        X_val_single = X_val[[feature]]
+        print(f"\n=== TRAINING: {name} ===")
+        print("Scale pos weight:", round(weight, 2))
 
         model = XGBClassifier(
             n_estimators=500,
@@ -44,7 +49,7 @@ def compare_single_features():
             learning_rate=0.05,
             subsample=0.8,
             colsample_bytree=0.8,
-            scale_pos_weight=1,
+            scale_pos_weight=weight,
             objective="binary:logistic",
             eval_metric="aucpr",
             tree_method="hist",
@@ -55,60 +60,49 @@ def compare_single_features():
         )
 
         model.fit(
-            X_train_single,
+            X_train,
             y_train,
-            eval_set=[(X_val_single, y_val)],
+            eval_set=[(X_val, y_val)],
             verbose=False
         )
 
-        y_proba = model.predict_proba(
-            X_val_single
-        )[:, 1]
+        y_proba = model.predict_proba(X_val)[:, 1]
 
         y_pred = (y_proba >= 0.5).astype(int)
 
-        results.append({
-            "Feature": feature,
+        tn, fp, fn, tp = confusion_matrix(
+            y_val, y_pred
+        ).ravel()
 
+        results.append({
+            "Model": name,
+            "Weight": weight,
             "PR-AUC": average_precision_score(
                 y_val, y_proba
             ),
-
             "ROC-AUC": roc_auc_score(
                 y_val, y_proba
             ),
-
             "Precision": precision_score(
                 y_val, y_pred, zero_division=0
             ),
-
             "Recall": recall_score(
                 y_val, y_pred, zero_division=0
             ),
-
             "F1": f1_score(
                 y_val, y_pred, zero_division=0
-            )
+            ),
+            "FP": fp,
+            "FN": fn,
+            "TP": tp
         })
 
-        print(
-            "ROC-AUC:",
-            round(results[-1]["ROC-AUC"], 4)
-        )
-
-        print(
-            "PR-AUC:",
-            round(results[-1]["PR-AUC"], 4)
-        )
+        print("Best iteration:", model.best_iteration)
+        print("Training completed.")
 
     results_df = pd.DataFrame(results)
 
-    results_df = results_df.sort_values(
-        by="ROC-AUC",
-        ascending=False
-    )
-
-    print("\n=== SINGLE FEATURE ANALYSIS ===")
+    print("\n=== CLASS WEIGHT COMPARISON ===")
 
     print(
         results_df.round(4).to_string(index=False)
@@ -116,4 +110,4 @@ def compare_single_features():
 
 
 if __name__ == "__main__":
-    compare_single_features()
+    compare_weights()

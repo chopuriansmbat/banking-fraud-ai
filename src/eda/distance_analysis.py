@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 # ADVANCED EDA - DISTANCE ANALYSIS
 # ==========================================
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 DATA_PATH = BASE_DIR / "data" / "fraudTrain.csv"
 OUTPUT_DIR = BASE_DIR / "results" / "figures"
 

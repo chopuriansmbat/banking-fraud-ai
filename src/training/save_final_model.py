@@ -11,12 +11,12 @@ from sklearn.metrics import (
     roc_auc_score
 )
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )
 
-from select_best_model import (
+from src.evaluation.select_best_model import (
     find_thresholds,
     evaluate_threshold,
     TARGET_RECALL

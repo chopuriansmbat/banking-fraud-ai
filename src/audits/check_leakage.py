@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )

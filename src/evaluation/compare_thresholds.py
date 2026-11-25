@@ -9,7 +9,7 @@ from sklearn.metrics import (
     confusion_matrix
 )
 
-from prepare_model_data import (
+from src.preprocessing.prepare_model_data import (
     prepare_data,
     select_features
 )

@@ -1,0 +1,66 @@
+{
+    "model_name": "XGBoost",
+    "model_file": "final_xgboost.json",
+    "scale_pos_weight": 1,
+    "threshold": 0.17042459547519684,
+    "target_recall": 0.95,
+    "best_iteration": 495,
+    "features": [
+        "amt",
+        "city_pop",
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "age",
+        "distance_km",
+        "previous_tx_count",
+        "previous_avg_amt",
+        "amount_ratio",
+        "minutes_since_last_tx",
+        "tx_count_last_1h",
+        "tx_count_last_24h",
+        "amount_sum_last_24h",
+        "category",
+        "gender"
+    ],
+    "categorical_features": [
+        "category",
+        "gender"
+    ],
+    "category_levels": {
+        "category": [
+            "entertainment",
+            "food_dining",
+            "gas_transport",
+            "grocery_net",
+            "grocery_pos",
+            "health_fitness",
+            "home",
+            "kids_pets",
+            "misc_net",
+            "misc_pos",
+            "personal_care",
+            "shopping_net",
+            "shopping_pos",
+            "travel"
+        ],
+        "gender": [
+            "F",
+            "M"
+        ]
+    },
+    "validation_metrics": {
+        "Threshold": 0.17042459547519684,
+        "Precision": 0.949449125081011,
+        "Recall": 0.9525357607282184,
+        "F1": 0.9509899383317105,
+        "TN": 257719,
+        "FP": 78,
+        "FN": 73,
+        "TP": 1465,
+        "Alerts": 1543,
+        "PR-AUC": 0.9849930499982167,
+        "ROC-AUC": 0.9997838845518984
+    }
+}

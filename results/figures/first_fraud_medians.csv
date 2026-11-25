@@ -1,0 +1,4 @@
+fraud_group,amt,minutes_since_last_tx,tx_count_last_1h,amount_sum_last_24h
+Legitimate,47.28,277.05,0.0,171.13999999999942
+First Fraud,310.39,725.8583333333333,0.0,38.98000000000002
+Subsequent Fraud,557.6,64.86666666666666,0.0,1922.5400000000004

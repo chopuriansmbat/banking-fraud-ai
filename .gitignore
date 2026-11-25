@@ -1,9 +1,23 @@
+# Virtual environments
 .venv/
+.venv-old/
+venv/
+
+# Python cache
 __pycache__/
 *.pyc
 
+# Datasets
 data/
-models/
 
+# Models
+models/*
+!models/final_xgboost.json
+!models/model_config.json
+!models/xgboost_fraud.json
+
+# Environment variables
 .env
+
+# Jupyter
 .ipynb_checkpoints/

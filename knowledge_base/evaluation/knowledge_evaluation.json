@@ -1,0 +1,218 @@
+[
+    {
+        "query_id": "Q-001",
+        "group": "source_based",
+        "query": "What risks arise when card details are used for purchases without the physical card being present?",
+        "relevant_ids": ["KN-001", "KN-021"]
+    },
+    {
+        "query_id": "Q-002",
+        "group": "source_based",
+        "query": "Can previous undisputed purchases linked to the same cardholder support a payment dispute investigation?",
+        "relevant_ids": ["KN-002"]
+    },
+    {
+        "query_id": "Q-003",
+        "group": "source_based",
+        "query": "How does strong customer authentication affect card payment fraud risk?",
+        "relevant_ids": ["KN-003", "KN-018"]
+    },
+    {
+        "query_id": "Q-004",
+        "group": "source_based",
+        "query": "Can exemptions from authentication requirements create opportunities for fraudulent small payments?",
+        "relevant_ids": ["KN-004", "KN-020"]
+    },
+    {
+        "query_id": "Q-005",
+        "group": "source_based",
+        "query": "Is it permitted to retain a customer's CVV after payment authorization?",
+        "relevant_ids": ["KN-005"]
+    },
+    {
+        "query_id": "Q-006",
+        "group": "source_based",
+        "query": "Does a customer disputing a card payment necessarily mean that fraud occurred?",
+        "relevant_ids": ["KN-006", "KN-015"]
+    },
+    {
+        "query_id": "Q-007",
+        "group": "source_based",
+        "query": "What documentation should be reviewed when a merchant has already returned money to a customer?",
+        "relevant_ids": ["KN-008"]
+    },
+    {
+        "query_id": "Q-008",
+        "group": "source_based",
+        "query": "Does approval of a payment by the card issuer prove that the genuine cardholder made the purchase?",
+        "relevant_ids": ["KN-010", "KN-015"]
+    },
+    {
+        "query_id": "Q-009",
+        "group": "source_based",
+        "query": "How should fraud involving counterfeit and non-counterfeit chip cards be distinguished?",
+        "relevant_ids": ["KN-011", "KN-012"]
+    },
+    {
+        "query_id": "Q-010",
+        "group": "source_based",
+        "query": "What evidence can demonstrate that physical goods or digital services were received by a customer?",
+        "relevant_ids": ["KN-013", "KN-014", "KN-026"]
+    },
+    {
+        "query_id": "Q-011",
+        "group": "source_based",
+        "query": "How can billing address checks and card verification results support payment investigations?",
+        "relevant_ids": ["KN-017"]
+    },
+    {
+        "query_id": "Q-012",
+        "group": "source_based",
+        "query": "What recurring patterns and payment channels should be monitored to identify emerging fraud trends?",
+        "relevant_ids": ["KN-016", "KN-019"]
+    },
+    {
+        "query_id": "Q-013",
+        "group": "source_based",
+        "query": "How does the geographical relationship between domestic and international payments affect fraud risk?",
+        "relevant_ids": ["KN-022"]
+    },
+    {
+        "query_id": "Q-014",
+        "group": "source_based",
+        "query": "Why should financial institutions consider payment fraud when assessing operational resilience?",
+        "relevant_ids": ["KN-023"]
+    },
+    {
+        "query_id": "Q-015",
+        "group": "source_based",
+        "query": "How can investigators distinguish unauthorized control of an existing customer account from misuse of payment credentials?",
+        "relevant_ids": ["KN-024", "KN-030", "KN-032"]
+    },
+    {
+        "query_id": "Q-016",
+        "group": "source_based",
+        "query": "How should payment card numbers be displayed in investigation documentation to reduce unnecessary exposure?",
+        "relevant_ids": ["KN-025"]
+    },
+    {
+        "query_id": "Q-017",
+        "group": "source_based",
+        "query": "What is the difference between a legitimate payer deceived into making a payment and a payer intentionally committing fraud?",
+        "relevant_ids": ["KN-028", "KN-029"]
+    },
+    {
+        "query_id": "Q-018",
+        "group": "source_based",
+        "query": "How should investigators distinguish digital payment instrument misuse from counterfeit payment instruments?",
+        "relevant_ids": ["KN-031"]
+    },
+    {
+        "query_id": "Q-019",
+        "group": "project_derived",
+        "query": "A customer spends substantially more than their usual purchase amount. What should the analyst examine?",
+        "relevant_ids": ["PB-001"]
+    },
+    {
+        "query_id": "Q-020",
+        "group": "project_derived",
+        "query": "A series of inexpensive purchases appears suspicious despite the small financial value of each payment. What should be checked?",
+        "relevant_ids": ["PB-002"]
+    },
+    {
+        "query_id": "Q-021",
+        "group": "project_derived",
+        "query": "Several card payments occur within a few minutes. How should the analyst examine this burst of activity?",
+        "relevant_ids": ["PB-003"]
+    },
+    {
+        "query_id": "Q-022",
+        "group": "project_derived",
+        "query": "A purchase occurs at 3 AM, when the customer rarely makes payments. What should be investigated?",
+        "relevant_ids": ["PB-004"]
+    },
+    {
+        "query_id": "Q-023",
+        "group": "project_derived",
+        "query": "The merchant location is unusually far from the customer's registered location. What additional information is needed?",
+        "relevant_ids": ["PB-005"]
+    },
+    {
+        "query_id": "Q-024",
+        "group": "project_derived",
+        "query": "A customer suddenly makes purchases in a business sector that is uncommon in their spending history. How should this be reviewed?",
+        "relevant_ids": ["PB-006"]
+    },
+    {
+        "query_id": "Q-025",
+        "group": "project_derived",
+        "query": "The customer has no previous recorded purchases with this seller. What should the analyst verify?",
+        "relevant_ids": ["PB-007"]
+    },
+    {
+        "query_id": "Q-026",
+        "group": "project_derived",
+        "query": "Only a few previous payments are available for a customer. How reliable are comparisons with their normal spending behavior?",
+        "relevant_ids": ["PB-008"]
+    },
+    {
+        "query_id": "Q-027",
+        "group": "project_derived",
+        "query": "Some SHAP contributions increase the fraud score while others reduce it. How should the conflicting evidence be interpreted?",
+        "relevant_ids": ["PB-009"]
+    },
+    {
+        "query_id": "Q-028",
+        "group": "project_derived",
+        "query": "The nearest historical transactions include both fraudulent and legitimate examples. How should these comparisons be used?",
+        "relevant_ids": ["PB-010"]
+    },
+    {
+        "query_id": "Q-029",
+        "group": "project_derived",
+        "query": "A payment looks unusual but its model score remains below the configured decision boundary. What should the analyst do?",
+        "relevant_ids": ["PB-011"]
+    },
+    {
+        "query_id": "Q-030",
+        "group": "project_derived",
+        "query": "Which confidential customer information should be excluded or masked in an AI-generated investigation report?",
+        "relevant_ids": ["PB-012"]
+    },
+    {
+        "query_id": "Q-031",
+        "group": "combined",
+        "query": "How should repeated suspicious small card payments be investigated, and what authentication exemptions may be relevant?",
+        "relevant_ids": ["KN-004", "KN-020", "PB-002", "PB-003"]
+    },
+    {
+        "query_id": "Q-032",
+        "group": "combined",
+        "query": "What precautions should an analyst take when handling card numbers and security codes in a fraud investigation report?",
+        "relevant_ids": ["KN-005", "KN-025", "PB-012"]
+    },
+    {
+        "query_id": "Q-033",
+        "group": "combined",
+        "query": "Can similar historical transactions from unrelated customers prove that the current cardholder authorized a disputed payment?",
+        "relevant_ids": ["KN-002", "KN-010", "PB-010"]
+    },
+    {
+        "query_id": "Q-034",
+        "group": "out_of_domain",
+        "query": "How do plants convert sunlight into chemical energy?",
+        "relevant_ids": []
+    },
+    {
+        "query_id": "Q-035",
+        "group": "out_of_domain",
+        "query": "What ingredients are needed to prepare traditional Italian pasta?",
+        "relevant_ids": []
+    },
+    {
+        "query_id": "Q-036",
+        "group": "out_of_domain",
+        "query": "How does the gravitational interaction between planets affect their orbital motion?",
+        "relevant_ids": []
+    }
+]

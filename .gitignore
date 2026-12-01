@@ -1,3 +1,4 @@
+
 # Virtual environments
 .venv/
 .venv-old/
@@ -6,6 +7,8 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
 
 # Datasets
 data/
@@ -15,9 +18,46 @@ models/*
 !models/final_xgboost.json
 !models/model_config.json
 !models/xgboost_fraud.json
+!models/final_xgboost_v2.json
+!models/model_config_v2.json
+!models/mlp_config.json
+!models/mlp_fraud.pt
+!models/mlp_preprocessor.joblib
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Jupyter
 .ipynb_checkpoints/
+
+# External knowledge sources
+knowledge_base/sources/
+knowledge_base/processed/review/
+
+# Generated vector indexes
+indexes/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Generated transaction-level predictions
+results/**/test_predictions.csv
+results/**/validation_predictions.csv
+results/**/sample_predictions.csv
+
+# Generated SHAP data
+results/**/shap_values.csv
+results/**/sample_features.csv
+
+# Hyperparameter search artifacts
+results/hyperparameter_tuning_fast/models/
+results/hyperparameter_tuning_fast/tuned_xgboost.json
+
+# External source documents
+knowledge_base/**/*.pdf

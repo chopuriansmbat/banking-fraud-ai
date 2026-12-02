@@ -1,0 +1,361 @@
+﻿query_id,group,scope,rank,document_id,title,similarity_score,is_relevant
+Q-001,source_based,all,1,KN-012,Non-counterfeit chip fraud,0.6856510043144226,False
+Q-001,source_based,all,2,KN-001,Card-not-present fraud,0.6703484058380127,True
+Q-001,source_based,all,3,KN-021,Remote card fraud,0.6440963745117188,True
+Q-001,source_based,all,4,KN-011,Counterfeit chip fraud,0.6375910043716431,False
+Q-001,source_based,all,5,KN-014,Digital purchase evidence,0.6335774660110474,False
+Q-001,source_based,source_based,1,KN-012,Non-counterfeit chip fraud,0.6856510043144226,False
+Q-001,source_based,source_based,2,KN-001,Card-not-present fraud,0.6703484058380127,True
+Q-001,source_based,source_based,3,KN-021,Remote card fraud,0.6440963745117188,True
+Q-001,source_based,source_based,4,KN-011,Counterfeit chip fraud,0.6375910043716431,False
+Q-001,source_based,source_based,5,KN-014,Digital purchase evidence,0.6335774660110474,False
+Q-002,source_based,all,1,KN-002,Cardholder-linked historical evidence,0.7423413991928101,True
+Q-002,source_based,all,2,KN-001,Card-not-present fraud,0.6968864798545837,False
+Q-002,source_based,all,3,KN-006,Dispute versus fraud,0.6905142068862915,False
+Q-002,source_based,all,4,KN-013,Delivery evidence,0.688615083694458,False
+Q-002,source_based,all,5,KN-011,Counterfeit chip fraud,0.6354930996894836,False
+Q-002,source_based,source_based,1,KN-002,Cardholder-linked historical evidence,0.7423413991928101,True
+Q-002,source_based,source_based,2,KN-001,Card-not-present fraud,0.6968864798545837,False
+Q-002,source_based,source_based,3,KN-006,Dispute versus fraud,0.6905142068862915,False
+Q-002,source_based,source_based,4,KN-013,Delivery evidence,0.688615083694458,False
+Q-002,source_based,source_based,5,KN-011,Counterfeit chip fraud,0.6354930996894836,False
+Q-003,source_based,all,1,KN-003,Strong customer authentication,0.7277724742889404,True
+Q-003,source_based,all,2,KN-017,AVS and verification results,0.6205649971961975,False
+Q-003,source_based,all,3,KN-018,3-D Secure,0.6201486587524414,True
+Q-003,source_based,all,4,KN-011,Counterfeit chip fraud,0.6184988021850586,False
+Q-003,source_based,all,5,KN-021,Remote card fraud,0.6171109676361084,False
+Q-003,source_based,source_based,1,KN-003,Strong customer authentication,0.7277724742889404,True
+Q-003,source_based,source_based,2,KN-017,AVS and verification results,0.6205649971961975,False
+Q-003,source_based,source_based,3,KN-018,3-D Secure,0.6201486587524414,True
+Q-003,source_based,source_based,4,KN-011,Counterfeit chip fraud,0.6184988021850586,False
+Q-003,source_based,source_based,5,KN-021,Remote card fraud,0.6171109676361084,False
+Q-004,source_based,all,1,KN-020,Small payment fraud hypothesis,0.727715253829956,True
+Q-004,source_based,all,2,KN-004,Low-value payment exemptions,0.6921308636665344,True
+Q-004,source_based,all,3,PB-002,Low-value suspicious payment,0.6625306606292725,False
+Q-004,source_based,all,4,KN-003,Strong customer authentication,0.6354653835296631,False
+Q-004,source_based,all,5,KN-018,3-D Secure,0.6266518235206604,False
+Q-004,source_based,source_based,1,KN-020,Small payment fraud hypothesis,0.727715253829956,True
+Q-004,source_based,source_based,2,KN-004,Low-value payment exemptions,0.6921308636665344,True
+Q-004,source_based,source_based,3,KN-003,Strong customer authentication,0.6354653835296631,False
+Q-004,source_based,source_based,4,KN-018,3-D Secure,0.6266518235206604,False
+Q-004,source_based,source_based,5,KN-010,Authorization is not proof,0.6263409852981567,False
+Q-005,source_based,all,1,KN-005,Card verification code protection,0.6625575423240662,True
+Q-005,source_based,all,2,KN-017,AVS and verification results,0.6257156729698181,False
+Q-005,source_based,all,3,KN-001,Card-not-present fraud,0.5965107679367065,False
+Q-005,source_based,all,4,KN-010,Authorization is not proof,0.5962222218513489,False
+Q-005,source_based,all,5,KN-018,3-D Secure,0.582351565361023,False
+Q-005,source_based,source_based,1,KN-005,Card verification code protection,0.6625575423240662,True
+Q-005,source_based,source_based,2,KN-017,AVS and verification results,0.6257156729698181,False
+Q-005,source_based,source_based,3,KN-001,Card-not-present fraud,0.5965107679367065,False
+Q-005,source_based,source_based,4,KN-010,Authorization is not proof,0.5962222218513489,False
+Q-005,source_based,source_based,5,KN-018,3-D Secure,0.582351565361023,False
+Q-006,source_based,all,1,KN-006,Dispute versus fraud,0.7171353101730347,True
+Q-006,source_based,all,2,KN-011,Counterfeit chip fraud,0.6661161184310913,False
+Q-006,source_based,all,3,KN-001,Card-not-present fraud,0.6567201614379883,False
+Q-006,source_based,all,4,KN-012,Non-counterfeit chip fraud,0.6555293202400208,False
+Q-006,source_based,all,5,KN-029,Fraudulent authorized payer,0.6516640186309814,False
+Q-006,source_based,source_based,1,KN-006,Dispute versus fraud,0.7171353101730347,True
+Q-006,source_based,source_based,2,KN-011,Counterfeit chip fraud,0.6661161184310913,False
+Q-006,source_based,source_based,3,KN-001,Card-not-present fraud,0.6567201614379883,False
+Q-006,source_based,source_based,4,KN-012,Non-counterfeit chip fraud,0.6555293202400208,False
+Q-006,source_based,source_based,5,KN-029,Fraudulent authorized payer,0.6516640186309814,False
+Q-007,source_based,all,1,KN-008,Refund evidence,0.7027125954627991,True
+Q-007,source_based,all,2,KN-026,Merchant participation evidence,0.6690887212753296,False
+Q-007,source_based,all,3,KN-001,Card-not-present fraud,0.6685326099395752,False
+Q-007,source_based,all,4,PB-007,New merchant activity,0.6617825627326965,False
+Q-007,source_based,all,5,KN-006,Dispute versus fraud,0.6263013482093811,False
+Q-007,source_based,source_based,1,KN-008,Refund evidence,0.7027125954627991,True
+Q-007,source_based,source_based,2,KN-026,Merchant participation evidence,0.6690887212753296,False
+Q-007,source_based,source_based,3,KN-001,Card-not-present fraud,0.6685326099395752,False
+Q-007,source_based,source_based,4,KN-006,Dispute versus fraud,0.6263013482093811,False
+Q-007,source_based,source_based,5,KN-007,Relevant evidence,0.6164313554763794,False
+Q-008,source_based,all,1,KN-013,Delivery evidence,0.6488580107688904,False
+Q-008,source_based,all,2,KN-010,Authorization is not proof,0.6417710781097412,True
+Q-008,source_based,all,3,KN-006,Dispute versus fraud,0.6391241550445557,False
+Q-008,source_based,all,4,KN-011,Counterfeit chip fraud,0.6253769397735596,False
+Q-008,source_based,all,5,KN-001,Card-not-present fraud,0.6252874135971069,False
+Q-008,source_based,source_based,1,KN-013,Delivery evidence,0.6488580107688904,False
+Q-008,source_based,source_based,2,KN-010,Authorization is not proof,0.6417710781097412,True
+Q-008,source_based,source_based,3,KN-006,Dispute versus fraud,0.6391241550445557,False
+Q-008,source_based,source_based,4,KN-011,Counterfeit chip fraud,0.6253769397735596,False
+Q-008,source_based,source_based,5,KN-001,Card-not-present fraud,0.6252874135971069,False
+Q-009,source_based,all,1,KN-012,Non-counterfeit chip fraud,0.7550300359725952,True
+Q-009,source_based,all,2,KN-011,Counterfeit chip fraud,0.7267817854881287,True
+Q-009,source_based,all,3,KN-031,Digital misuse and counterfeit instruments,0.7112992405891418,False
+Q-009,source_based,all,4,KN-006,Dispute versus fraud,0.6779930591583252,False
+Q-009,source_based,all,5,KN-001,Card-not-present fraud,0.6555131673812866,False
+Q-009,source_based,source_based,1,KN-012,Non-counterfeit chip fraud,0.7550300359725952,True
+Q-009,source_based,source_based,2,KN-011,Counterfeit chip fraud,0.7267817854881287,True
+Q-009,source_based,source_based,3,KN-031,Digital misuse and counterfeit instruments,0.7112992405891418,False
+Q-009,source_based,source_based,4,KN-006,Dispute versus fraud,0.6779930591583252,False
+Q-009,source_based,source_based,5,KN-001,Card-not-present fraud,0.6555131673812866,False
+Q-010,source_based,all,1,KN-014,Digital purchase evidence,0.7045621871948242,True
+Q-010,source_based,all,2,KN-013,Delivery evidence,0.6843510270118713,True
+Q-010,source_based,all,3,KN-007,Relevant evidence,0.6393287777900696,False
+Q-010,source_based,all,4,KN-031,Digital misuse and counterfeit instruments,0.6173021793365479,False
+Q-010,source_based,all,5,KN-015,Evidence uncertainty,0.5933191180229187,False
+Q-010,source_based,source_based,1,KN-014,Digital purchase evidence,0.7045621871948242,True
+Q-010,source_based,source_based,2,KN-013,Delivery evidence,0.6843510270118713,True
+Q-010,source_based,source_based,3,KN-007,Relevant evidence,0.6393287777900696,False
+Q-010,source_based,source_based,4,KN-031,Digital misuse and counterfeit instruments,0.6173021793365479,False
+Q-010,source_based,source_based,5,KN-015,Evidence uncertainty,0.5933191180229187,False
+Q-011,source_based,all,1,KN-017,AVS and verification results,0.6650961637496948,True
+Q-011,source_based,all,2,KN-014,Digital purchase evidence,0.6420269012451172,False
+Q-011,source_based,all,3,KN-013,Delivery evidence,0.6387603282928467,False
+Q-011,source_based,all,4,PB-002,Low-value suspicious payment,0.6326041221618652,False
+Q-011,source_based,all,5,KN-006,Dispute versus fraud,0.6282252073287964,False
+Q-011,source_based,source_based,1,KN-017,AVS and verification results,0.6650961637496948,True
+Q-011,source_based,source_based,2,KN-014,Digital purchase evidence,0.6420269012451172,False
+Q-011,source_based,source_based,3,KN-013,Delivery evidence,0.6387603282928467,False
+Q-011,source_based,source_based,4,KN-006,Dispute versus fraud,0.6282252073287964,False
+Q-011,source_based,source_based,5,KN-001,Card-not-present fraud,0.6248072385787964,False
+Q-012,source_based,all,1,KN-019,Channel monitoring,0.6606172919273376,True
+Q-012,source_based,all,2,KN-016,Pattern monitoring,0.6591907739639282,True
+Q-012,source_based,all,3,PB-003,High transaction velocity,0.6267496943473816,False
+Q-012,source_based,all,4,KN-001,Card-not-present fraud,0.6119734048843384,False
+Q-012,source_based,all,5,KN-021,Remote card fraud,0.5984495878219604,False
+Q-012,source_based,source_based,1,KN-019,Channel monitoring,0.6606172919273376,True
+Q-012,source_based,source_based,2,KN-016,Pattern monitoring,0.6591907739639282,True
+Q-012,source_based,source_based,3,KN-001,Card-not-present fraud,0.6119734048843384,False
+Q-012,source_based,source_based,4,KN-021,Remote card fraud,0.5984495878219604,False
+Q-012,source_based,source_based,5,KN-031,Digital misuse and counterfeit instruments,0.5900388360023499,False
+Q-013,source_based,all,1,KN-022,Cross-border fraud context,0.7260397672653198,True
+Q-013,source_based,all,2,PB-005,Geographical anomaly,0.6742842197418213,False
+Q-013,source_based,all,3,KN-021,Remote card fraud,0.637146532535553,False
+Q-013,source_based,all,4,KN-006,Dispute versus fraud,0.599470317363739,False
+Q-013,source_based,all,5,KN-011,Counterfeit chip fraud,0.593482255935669,False
+Q-013,source_based,source_based,1,KN-022,Cross-border fraud context,0.7260397672653198,True
+Q-013,source_based,source_based,2,KN-021,Remote card fraud,0.637146532535553,False
+Q-013,source_based,source_based,3,KN-006,Dispute versus fraud,0.599470317363739,False
+Q-013,source_based,source_based,4,KN-011,Counterfeit chip fraud,0.593482255935669,False
+Q-013,source_based,source_based,5,KN-001,Card-not-present fraud,0.5861471891403198,False
+Q-014,source_based,all,1,KN-023,Fraud as operational risk,0.6754366159439087,True
+Q-014,source_based,all,2,KN-003,Strong customer authentication,0.6002234816551208,False
+Q-014,source_based,all,3,KN-006,Dispute versus fraud,0.5966604948043823,False
+Q-014,source_based,all,4,KN-031,Digital misuse and counterfeit instruments,0.5961398482322693,False
+Q-014,source_based,all,5,PB-002,Low-value suspicious payment,0.5936540961265564,False
+Q-014,source_based,source_based,1,KN-023,Fraud as operational risk,0.6754366159439087,True
+Q-014,source_based,source_based,2,KN-003,Strong customer authentication,0.6002234816551208,False
+Q-014,source_based,source_based,3,KN-006,Dispute versus fraud,0.5966604948043823,False
+Q-014,source_based,source_based,4,KN-031,Digital misuse and counterfeit instruments,0.5961398482322693,False
+Q-014,source_based,source_based,5,KN-020,Small payment fraud hypothesis,0.5926303863525391,False
+Q-015,source_based,all,1,KN-001,Card-not-present fraud,0.6759976148605347,False
+Q-015,source_based,all,2,KN-029,Fraudulent authorized payer,0.6465544700622559,False
+Q-015,source_based,all,3,KN-032,Compromised login credentials,0.6454411745071411,True
+Q-015,source_based,all,4,KN-030,Account control versus instrument misuse,0.6399788856506348,True
+Q-015,source_based,all,5,KN-006,Dispute versus fraud,0.6213908195495605,False
+Q-015,source_based,source_based,1,KN-001,Card-not-present fraud,0.6759976148605347,False
+Q-015,source_based,source_based,2,KN-029,Fraudulent authorized payer,0.6465544700622559,False
+Q-015,source_based,source_based,3,KN-032,Compromised login credentials,0.6454411745071411,True
+Q-015,source_based,source_based,4,KN-030,Account control versus instrument misuse,0.6399788856506348,True
+Q-015,source_based,source_based,5,KN-006,Dispute versus fraud,0.6213908195495605,False
+Q-016,source_based,all,1,KN-025,Masking card numbers,0.6628565788269043,True
+Q-016,source_based,all,2,PB-002,Low-value suspicious payment,0.6167786717414856,False
+Q-016,source_based,all,3,KN-014,Digital purchase evidence,0.614448070526123,False
+Q-016,source_based,all,4,PB-012,Sensitive data protection,0.5950791835784912,False
+Q-016,source_based,all,5,KN-001,Card-not-present fraud,0.5902903079986572,False
+Q-016,source_based,source_based,1,KN-025,Masking card numbers,0.6628565788269043,True
+Q-016,source_based,source_based,2,KN-014,Digital purchase evidence,0.614448070526123,False
+Q-016,source_based,source_based,3,KN-001,Card-not-present fraud,0.5902903079986572,False
+Q-016,source_based,source_based,4,KN-029,Fraudulent authorized payer,0.5898855924606323,False
+Q-016,source_based,source_based,5,KN-013,Delivery evidence,0.587560772895813,False
+Q-017,source_based,all,1,KN-029,Fraudulent authorized payer,0.7053135633468628,True
+Q-017,source_based,all,2,KN-028,Manipulated authorized payer,0.6954283714294434,True
+Q-017,source_based,all,3,KN-031,Digital misuse and counterfeit instruments,0.6594669222831726,False
+Q-017,source_based,all,4,KN-006,Dispute versus fraud,0.6284410357475281,False
+Q-017,source_based,all,5,PB-002,Low-value suspicious payment,0.6177886724472046,False
+Q-017,source_based,source_based,1,KN-029,Fraudulent authorized payer,0.7053135633468628,True
+Q-017,source_based,source_based,2,KN-028,Manipulated authorized payer,0.6954283714294434,True
+Q-017,source_based,source_based,3,KN-031,Digital misuse and counterfeit instruments,0.6594669222831726,False
+Q-017,source_based,source_based,4,KN-006,Dispute versus fraud,0.6284410357475281,False
+Q-017,source_based,source_based,5,KN-012,Non-counterfeit chip fraud,0.6007388830184937,False
+Q-018,source_based,all,1,KN-031,Digital misuse and counterfeit instruments,0.7875531911849976,True
+Q-018,source_based,all,2,KN-006,Dispute versus fraud,0.6536982655525208,False
+Q-018,source_based,all,3,KN-014,Digital purchase evidence,0.6496989727020264,False
+Q-018,source_based,all,4,KN-011,Counterfeit chip fraud,0.6350605487823486,False
+Q-018,source_based,all,5,KN-029,Fraudulent authorized payer,0.6304569244384766,False
+Q-018,source_based,source_based,1,KN-031,Digital misuse and counterfeit instruments,0.7875531911849976,True
+Q-018,source_based,source_based,2,KN-006,Dispute versus fraud,0.6536982655525208,False
+Q-018,source_based,source_based,3,KN-014,Digital purchase evidence,0.6496989727020264,False
+Q-018,source_based,source_based,4,KN-011,Counterfeit chip fraud,0.6350605487823486,False
+Q-018,source_based,source_based,5,KN-029,Fraudulent authorized payer,0.6304569244384766,False
+Q-019,project_derived,all,1,PB-001,Unusual transaction amount,0.6857416033744812,True
+Q-019,project_derived,all,2,PB-006,Unusual merchant category,0.6351187229156494,False
+Q-019,project_derived,all,3,PB-003,High transaction velocity,0.6303720474243164,False
+Q-019,project_derived,all,4,KN-019,Channel monitoring,0.578586995601654,False
+Q-019,project_derived,all,5,PB-007,New merchant activity,0.5780677199363708,False
+Q-019,project_derived,project_derived,1,PB-001,Unusual transaction amount,0.6857416033744812,True
+Q-019,project_derived,project_derived,2,PB-006,Unusual merchant category,0.6351187229156494,False
+Q-019,project_derived,project_derived,3,PB-003,High transaction velocity,0.6303720474243164,False
+Q-019,project_derived,project_derived,4,PB-007,New merchant activity,0.5780677199363708,False
+Q-019,project_derived,project_derived,5,PB-004,Unusual transaction time,0.5621663331985474,False
+Q-020,project_derived,all,1,PB-002,Low-value suspicious payment,0.7315793037414551,True
+Q-020,project_derived,all,2,KN-020,Small payment fraud hypothesis,0.6898338794708252,False
+Q-020,project_derived,all,3,PB-001,Unusual transaction amount,0.6807911396026611,False
+Q-020,project_derived,all,4,PB-006,Unusual merchant category,0.6421427130699158,False
+Q-020,project_derived,all,5,PB-011,Suspicious activity below model threshold,0.6342859268188477,False
+Q-020,project_derived,project_derived,1,PB-002,Low-value suspicious payment,0.7315793037414551,True
+Q-020,project_derived,project_derived,2,PB-001,Unusual transaction amount,0.6807911396026611,False
+Q-020,project_derived,project_derived,3,PB-006,Unusual merchant category,0.6421427130699158,False
+Q-020,project_derived,project_derived,4,PB-011,Suspicious activity below model threshold,0.6342859268188477,False
+Q-020,project_derived,project_derived,5,PB-007,New merchant activity,0.6143567562103271,False
+Q-021,project_derived,all,1,PB-003,High transaction velocity,0.6574938297271729,True
+Q-021,project_derived,all,2,PB-004,Unusual transaction time,0.6135149002075195,False
+Q-021,project_derived,all,3,PB-001,Unusual transaction amount,0.6099309921264648,False
+Q-021,project_derived,all,4,KN-020,Small payment fraud hypothesis,0.5962270498275757,False
+Q-021,project_derived,all,5,KN-021,Remote card fraud,0.5952639579772949,False
+Q-021,project_derived,project_derived,1,PB-003,High transaction velocity,0.6574938297271729,True
+Q-021,project_derived,project_derived,2,PB-004,Unusual transaction time,0.6135149002075195,False
+Q-021,project_derived,project_derived,3,PB-001,Unusual transaction amount,0.6099309921264648,False
+Q-021,project_derived,project_derived,4,PB-002,Low-value suspicious payment,0.5885211229324341,False
+Q-021,project_derived,project_derived,5,PB-007,New merchant activity,0.5733741521835327,False
+Q-022,project_derived,all,1,PB-004,Unusual transaction time,0.6613435745239258,True
+Q-022,project_derived,all,2,KN-006,Dispute versus fraud,0.6377682685852051,False
+Q-022,project_derived,all,3,KN-001,Card-not-present fraud,0.6340150833129883,False
+Q-022,project_derived,all,4,KN-020,Small payment fraud hypothesis,0.633282482624054,False
+Q-022,project_derived,all,5,KN-013,Delivery evidence,0.6253129243850708,False
+Q-022,project_derived,project_derived,1,PB-004,Unusual transaction time,0.6613435745239258,True
+Q-022,project_derived,project_derived,2,PB-002,Low-value suspicious payment,0.6243781447410583,False
+Q-022,project_derived,project_derived,3,PB-007,New merchant activity,0.6213703155517578,False
+Q-022,project_derived,project_derived,4,PB-001,Unusual transaction amount,0.6166776418685913,False
+Q-022,project_derived,project_derived,5,PB-008,Limited transaction history,0.6163130402565002,False
+Q-023,project_derived,all,1,PB-005,Geographical anomaly,0.7806334495544434,True
+Q-023,project_derived,all,2,KN-022,Cross-border fraud context,0.6315006017684937,False
+Q-023,project_derived,all,3,KN-006,Dispute versus fraud,0.6309205293655396,False
+Q-023,project_derived,all,4,PB-007,New merchant activity,0.6169253587722778,False
+Q-023,project_derived,all,5,KN-001,Card-not-present fraud,0.5996139049530029,False
+Q-023,project_derived,project_derived,1,PB-005,Geographical anomaly,0.7806334495544434,True
+Q-023,project_derived,project_derived,2,PB-007,New merchant activity,0.6169253587722778,False
+Q-023,project_derived,project_derived,3,PB-006,Unusual merchant category,0.5895819664001465,False
+Q-023,project_derived,project_derived,4,PB-001,Unusual transaction amount,0.5538872480392456,False
+Q-023,project_derived,project_derived,5,PB-004,Unusual transaction time,0.5518609881401062,False
+Q-024,project_derived,all,1,PB-006,Unusual merchant category,0.7076149582862854,True
+Q-024,project_derived,all,2,PB-001,Unusual transaction amount,0.6963675022125244,False
+Q-024,project_derived,all,3,PB-007,New merchant activity,0.6838264465332031,False
+Q-024,project_derived,all,4,PB-003,High transaction velocity,0.6748926043510437,False
+Q-024,project_derived,all,5,PB-004,Unusual transaction time,0.6175174713134766,False
+Q-024,project_derived,project_derived,1,PB-006,Unusual merchant category,0.7076149582862854,True
+Q-024,project_derived,project_derived,2,PB-001,Unusual transaction amount,0.6963675022125244,False
+Q-024,project_derived,project_derived,3,PB-007,New merchant activity,0.6838264465332031,False
+Q-024,project_derived,project_derived,4,PB-003,High transaction velocity,0.6748926043510437,False
+Q-024,project_derived,project_derived,5,PB-004,Unusual transaction time,0.6175174713134766,False
+Q-025,project_derived,all,1,PB-007,New merchant activity,0.6633517146110535,True
+Q-025,project_derived,all,2,KN-001,Card-not-present fraud,0.6557748317718506,False
+Q-025,project_derived,all,3,PB-008,Limited transaction history,0.650385856628418,False
+Q-025,project_derived,all,4,KN-014,Digital purchase evidence,0.636747419834137,False
+Q-025,project_derived,all,5,KN-006,Dispute versus fraud,0.6262744665145874,False
+Q-025,project_derived,project_derived,1,PB-007,New merchant activity,0.6633517146110535,True
+Q-025,project_derived,project_derived,2,PB-008,Limited transaction history,0.650385856628418,False
+Q-025,project_derived,project_derived,3,PB-011,Suspicious activity below model threshold,0.6182749271392822,False
+Q-025,project_derived,project_derived,4,PB-001,Unusual transaction amount,0.6073335409164429,False
+Q-025,project_derived,project_derived,5,PB-003,High transaction velocity,0.5891497135162354,False
+Q-026,project_derived,all,1,PB-001,Unusual transaction amount,0.6622385382652283,False
+Q-026,project_derived,all,2,PB-006,Unusual merchant category,0.6477555632591248,False
+Q-026,project_derived,all,3,PB-008,Limited transaction history,0.6437646150588989,True
+Q-026,project_derived,all,4,PB-003,High transaction velocity,0.635534942150116,False
+Q-026,project_derived,all,5,PB-002,Low-value suspicious payment,0.6251352429389954,False
+Q-026,project_derived,project_derived,1,PB-001,Unusual transaction amount,0.6622385382652283,False
+Q-026,project_derived,project_derived,2,PB-006,Unusual merchant category,0.6477555632591248,False
+Q-026,project_derived,project_derived,3,PB-008,Limited transaction history,0.6437646150588989,True
+Q-026,project_derived,project_derived,4,PB-003,High transaction velocity,0.635534942150116,False
+Q-026,project_derived,project_derived,5,PB-002,Low-value suspicious payment,0.6251352429389954,False
+Q-027,project_derived,all,1,PB-009,Conflicting risk indicators,0.7459026575088501,True
+Q-027,project_derived,all,2,KN-020,Small payment fraud hypothesis,0.6392306685447693,False
+Q-027,project_derived,all,3,KN-029,Fraudulent authorized payer,0.6013147830963135,False
+Q-027,project_derived,all,4,KN-006,Dispute versus fraud,0.5927466154098511,False
+Q-027,project_derived,all,5,KN-028,Manipulated authorized payer,0.585472822189331,False
+Q-027,project_derived,project_derived,1,PB-009,Conflicting risk indicators,0.7459026575088501,True
+Q-027,project_derived,project_derived,2,PB-011,Suspicious activity below model threshold,0.5820714831352234,False
+Q-027,project_derived,project_derived,3,PB-002,Low-value suspicious payment,0.57149338722229,False
+Q-027,project_derived,project_derived,4,PB-010,Similar historical fraud cases,0.5559344291687012,False
+Q-027,project_derived,project_derived,5,PB-001,Unusual transaction amount,0.5433331727981567,False
+Q-028,project_derived,all,1,PB-010,Similar historical fraud cases,0.7890430688858032,True
+Q-028,project_derived,all,2,KN-001,Card-not-present fraud,0.6460859775543213,False
+Q-028,project_derived,all,3,PB-003,High transaction velocity,0.6459430456161499,False
+Q-028,project_derived,all,4,KN-031,Digital misuse and counterfeit instruments,0.6447246074676514,False
+Q-028,project_derived,all,5,KN-021,Remote card fraud,0.6445952653884888,False
+Q-028,project_derived,project_derived,1,PB-010,Similar historical fraud cases,0.7890430688858032,True
+Q-028,project_derived,project_derived,2,PB-003,High transaction velocity,0.6459430456161499,False
+Q-028,project_derived,project_derived,3,PB-002,Low-value suspicious payment,0.6208227872848511,False
+Q-028,project_derived,project_derived,4,PB-001,Unusual transaction amount,0.6185285449028015,False
+Q-028,project_derived,project_derived,5,PB-008,Limited transaction history,0.6173856258392334,False
+Q-029,project_derived,all,1,PB-002,Low-value suspicious payment,0.6989786624908447,False
+Q-029,project_derived,all,2,PB-011,Suspicious activity below model threshold,0.642543375492096,True
+Q-029,project_derived,all,3,KN-020,Small payment fraud hypothesis,0.6148806810379028,False
+Q-029,project_derived,all,4,KN-003,Strong customer authentication,0.6136635541915894,False
+Q-029,project_derived,all,5,PB-001,Unusual transaction amount,0.6049853563308716,False
+Q-029,project_derived,project_derived,1,PB-002,Low-value suspicious payment,0.6989786624908447,False
+Q-029,project_derived,project_derived,2,PB-011,Suspicious activity below model threshold,0.642543375492096,True
+Q-029,project_derived,project_derived,3,PB-001,Unusual transaction amount,0.6049853563308716,False
+Q-029,project_derived,project_derived,4,PB-004,Unusual transaction time,0.6037808656692505,False
+Q-029,project_derived,project_derived,5,PB-006,Unusual merchant category,0.5880425572395325,False
+Q-030,project_derived,all,1,PB-012,Sensitive data protection,0.6686075925827026,True
+Q-030,project_derived,all,2,KN-025,Masking card numbers,0.5964788198471069,False
+Q-030,project_derived,all,3,PB-011,Suspicious activity below model threshold,0.5723485946655273,False
+Q-030,project_derived,all,4,KN-014,Digital purchase evidence,0.5546408891677856,False
+Q-030,project_derived,all,5,KN-019,Channel monitoring,0.5153697729110718,False
+Q-030,project_derived,project_derived,1,PB-012,Sensitive data protection,0.6686075925827026,True
+Q-030,project_derived,project_derived,2,PB-011,Suspicious activity below model threshold,0.5723485946655273,False
+Q-030,project_derived,project_derived,3,PB-002,Low-value suspicious payment,0.5074306726455688,False
+Q-030,project_derived,project_derived,4,PB-010,Similar historical fraud cases,0.48236340284347534,False
+Q-030,project_derived,project_derived,5,PB-008,Limited transaction history,0.47663870453834534,False
+Q-031,combined,all,1,KN-020,Small payment fraud hypothesis,0.7354031801223755,True
+Q-031,combined,all,2,PB-002,Low-value suspicious payment,0.7004722952842712,True
+Q-031,combined,all,3,KN-004,Low-value payment exemptions,0.6720609664916992,True
+Q-031,combined,all,4,KN-001,Card-not-present fraud,0.6574249267578125,False
+Q-031,combined,all,5,KN-003,Strong customer authentication,0.6373555660247803,False
+Q-031,combined,source_based,1,KN-020,Small payment fraud hypothesis,0.7354031801223755,True
+Q-031,combined,source_based,2,KN-004,Low-value payment exemptions,0.6720609664916992,True
+Q-031,combined,source_based,3,KN-001,Card-not-present fraud,0.6574249267578125,False
+Q-031,combined,source_based,4,KN-003,Strong customer authentication,0.6373555660247803,False
+Q-031,combined,source_based,5,KN-012,Non-counterfeit chip fraud,0.6112414002418518,False
+Q-031,combined,project_derived,1,PB-002,Low-value suspicious payment,0.7004722952842712,True
+Q-031,combined,project_derived,2,PB-011,Suspicious activity below model threshold,0.6046521067619324,False
+Q-031,combined,project_derived,3,PB-001,Unusual transaction amount,0.5926409959793091,False
+Q-031,combined,project_derived,4,PB-006,Unusual merchant category,0.5799878835678101,False
+Q-031,combined,project_derived,5,PB-003,High transaction velocity,0.5578995943069458,True
+Q-032,combined,all,1,KN-025,Masking card numbers,0.616862416267395,True
+Q-032,combined,all,2,KN-012,Non-counterfeit chip fraud,0.613007664680481,False
+Q-032,combined,all,3,KN-005,Card verification code protection,0.6070889234542847,True
+Q-032,combined,all,4,KN-003,Strong customer authentication,0.6010814905166626,False
+Q-032,combined,all,5,KN-021,Remote card fraud,0.5991955995559692,False
+Q-032,combined,source_based,1,KN-025,Masking card numbers,0.616862416267395,True
+Q-032,combined,source_based,2,KN-012,Non-counterfeit chip fraud,0.613007664680481,False
+Q-032,combined,source_based,3,KN-005,Card verification code protection,0.6070889234542847,True
+Q-032,combined,source_based,4,KN-003,Strong customer authentication,0.6010814905166626,False
+Q-032,combined,source_based,5,KN-021,Remote card fraud,0.5991955995559692,False
+Q-032,combined,project_derived,1,PB-012,Sensitive data protection,0.5929927825927734,True
+Q-032,combined,project_derived,2,PB-011,Suspicious activity below model threshold,0.5409622192382812,False
+Q-032,combined,project_derived,3,PB-002,Low-value suspicious payment,0.5267010927200317,False
+Q-032,combined,project_derived,4,PB-005,Geographical anomaly,0.5202783942222595,False
+Q-032,combined,project_derived,5,PB-007,New merchant activity,0.5055948495864868,False
+Q-033,combined,all,1,KN-001,Card-not-present fraud,0.718008816242218,False
+Q-033,combined,all,2,KN-006,Dispute versus fraud,0.7050922513008118,False
+Q-033,combined,all,3,KN-002,Cardholder-linked historical evidence,0.6974326968193054,True
+Q-033,combined,all,4,KN-013,Delivery evidence,0.6739673018455505,False
+Q-033,combined,all,5,KN-010,Authorization is not proof,0.6730518341064453,True
+Q-033,combined,source_based,1,KN-001,Card-not-present fraud,0.718008816242218,False
+Q-033,combined,source_based,2,KN-006,Dispute versus fraud,0.7050922513008118,False
+Q-033,combined,source_based,3,KN-002,Cardholder-linked historical evidence,0.6974326968193054,True
+Q-033,combined,source_based,4,KN-013,Delivery evidence,0.6739673018455505,False
+Q-033,combined,source_based,5,KN-010,Authorization is not proof,0.6730518341064453,True
+Q-033,combined,project_derived,1,PB-001,Unusual transaction amount,0.6343857645988464,False
+Q-033,combined,project_derived,2,PB-005,Geographical anomaly,0.6246175765991211,False
+Q-033,combined,project_derived,3,PB-002,Low-value suspicious payment,0.6080880165100098,False
+Q-033,combined,project_derived,4,PB-007,New merchant activity,0.6066151857376099,False
+Q-033,combined,project_derived,5,PB-010,Similar historical fraud cases,0.6053590774536133,True
+Q-034,out_of_domain,all,1,KN-030,Account control versus instrument misuse,0.3488500118255615,False
+Q-034,out_of_domain,all,2,KN-028,Manipulated authorized payer,0.34851014614105225,False
+Q-034,out_of_domain,all,3,KN-020,Small payment fraud hypothesis,0.3454102873802185,False
+Q-034,out_of_domain,all,4,KN-031,Digital misuse and counterfeit instruments,0.33787864446640015,False
+Q-034,out_of_domain,all,5,KN-032,Compromised login credentials,0.3320564031600952,False
+Q-035,out_of_domain,all,1,KN-007,Relevant evidence,0.3820957541465759,False
+Q-035,out_of_domain,all,2,KN-012,Non-counterfeit chip fraud,0.36605164408683777,False
+Q-035,out_of_domain,all,3,KN-002,Cardholder-linked historical evidence,0.36050984263420105,False
+Q-035,out_of_domain,all,4,PB-010,Similar historical fraud cases,0.35475248098373413,False
+Q-035,out_of_domain,all,5,KN-018,3-D Secure,0.35121089220046997,False
+Q-036,out_of_domain,all,1,PB-005,Geographical anomaly,0.44223546981811523,False
+Q-036,out_of_domain,all,2,PB-004,Unusual transaction time,0.4365425705909729,False
+Q-036,out_of_domain,all,3,KN-022,Cross-border fraud context,0.4346907138824463,False
+Q-036,out_of_domain,all,4,KN-016,Pattern monitoring,0.4297618865966797,False
+Q-036,out_of_domain,all,5,KN-006,Dispute versus fraud,0.4271518886089325,False

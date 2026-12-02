@@ -1,0 +1,13 @@
+﻿check,status
+All queries evaluated,PASS
+Unfiltered query count,PASS
+In-domain evaluation count,PASS
+Source-filtered count,PASS
+Playbook-filtered count,PASS
+Out-of-domain count,PASS
+Ranking evaluation count,PASS
+Total retrieval runs,PASS
+Retrieved document count,PASS
+Valid metric ranges,PASS
+Monotonic recall,PASS
+Positive retrieval latency,PASS

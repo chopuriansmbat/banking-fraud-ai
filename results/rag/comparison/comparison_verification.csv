@@ -1,0 +1,31 @@
+check,passed
+Baseline required columns,True
+Cleaned required columns,True
+Expected baseline ranking evaluations,True
+Expected cleaned ranking evaluations,True
+Unique baseline evaluation keys,True
+Unique cleaned evaluation keys,True
+Identical evaluation keys,True
+Expected in-domain query count,True
+Valid baseline rankings,True
+Valid cleaned rankings,True
+Valid baseline metric ranges,True
+Valid cleaned metric ranges,True
+Finite numeric values,True
+Valid similarity ranges,True
+Valid retrieval latency,True
+Baseline metric recalculation,True
+Cleaned metric recalculation,True
+Complete evaluation alignment,True
+Unchanged query texts,True
+Unchanged query groups,True
+Unchanged relevance judgments,True
+Complete query comparison,True
+Expected unfiltered evaluations,True
+Expected evaluation group sizes,True
+Complete relevant document comparison,True
+Expected OOD query count,True
+Metric change count consistency,True
+Valid top-five overlap counts,True
+Valid ranking quality classifications,True
+Input files unchanged,True

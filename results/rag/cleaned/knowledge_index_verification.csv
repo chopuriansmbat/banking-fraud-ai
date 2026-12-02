@@ -1,0 +1,25 @@
+check,passed
+Expected document count,True
+Unique document IDs,True
+Non-empty retrieval texts,True
+Expected embedding dimension,True
+Expected maximum sequence length,True
+No document truncation required,True
+Expected embedding matrix shape,True
+Float32 embeddings,True
+Finite embeddings,True
+Normalized embeddings,True
+Contiguous embedding matrix,True
+Expected indexed vector count,True
+Expected index dimension,True
+Inner product metric,True
+Index ready for search,True
+All documents retrieve themselves,True
+Self-similarity approximately one,True
+Restored index vector count,True
+Restored index dimension,True
+Metadata JSON round-trip,True
+Configuration JSON round-trip,True
+Metadata vector alignment,True
+Restored search positions match,True
+Restored search scores match,True

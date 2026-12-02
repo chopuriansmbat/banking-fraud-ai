@@ -1,3 +1,4 @@
+
 import json
 from pathlib import Path
 from collections import Counter
@@ -24,40 +25,97 @@ CANDIDATE_PATH = (
 
 REGISTRY_PATH = KB_DIR / "source_registry.json"
 
+OUTPUT_PATH = (
+    KB_DIR / "processed" / "knowledge_documents.json"
+)
+
 
 def load_json(path):
+
     with path.open("r", encoding="utf-8-sig") as file:
         return json.load(file)
 
 
 def save_json(data, path):
-    with path.open("w", encoding="utf-8") as file:
-        json.dump(
-            data,
-            file,
-            indent=4,
-            ensure_ascii=False,
-            allow_nan=False
-        )
+
+    temporary_path = path.with_suffix(".json.tmp")
+
+    try:
+
+        with temporary_path.open(
+            "w",
+            encoding="utf-8"
+        ) as file:
+
+            json.dump(
+                data,
+                file,
+                indent=4,
+                ensure_ascii=False,
+                allow_nan=False
+            )
+
+        restored = load_json(temporary_path)
+
+        if restored != data:
+            raise RuntimeError(
+                "Temporary JSON verification failed."
+            )
+
+        temporary_path.replace(path)
+
+    finally:
+
+        if temporary_path.exists():
+            temporary_path.unlink()
 
 
 def nonempty_text(value):
-    return isinstance(value, str) and bool(value.strip())
+
+    return (
+        isinstance(value, str)
+        and bool(value.strip())
+    )
 
 
 def valid_text_list(value):
+
     return (
         isinstance(value, list)
         and len(value) > 0
-        and all(nonempty_text(item) for item in value)
+        and all(
+            nonempty_text(item)
+            for item in value
+        )
     )
+
+
+def normalize_text(value):
+
+    return " ".join(value.lower().split())
+
+
+def unique_text_list(value):
+
+    if not valid_text_list(value):
+        return False
+
+    normalized = [
+        normalize_text(item)
+        for item in value
+    ]
+
+    return len(normalized) == len(set(normalized))
 
 
 def main():
 
     start = perf_counter()
 
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    RESULTS_DIR.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
     knowledge = load_json(KNOWLEDGE_PATH)
     playbooks = load_json(PLAYBOOK_PATH)
@@ -81,6 +139,7 @@ def main():
     checks = []
 
     def check(name, condition):
+
         passed = bool(condition)
 
         checks.append({
@@ -89,18 +148,21 @@ def main():
         })
 
         status = "PASS" if passed else "FAIL"
+
         print(f"[{status}] {name}")
 
-    print("=" * 65)
+    print("=" * 70)
     print("KNOWLEDGE BASE VALIDATION")
-    print("=" * 65)
+    print("=" * 70)
 
     knowledge_ids = [
-        item["knowledge_id"] for item in knowledge
+        item["knowledge_id"]
+        for item in knowledge
     ]
 
     playbook_ids = [
-        item["playbook_id"] for item in playbooks
+        item["playbook_id"]
+        for item in playbooks
     ]
 
     all_ids = knowledge_ids + playbook_ids
@@ -117,12 +179,14 @@ def main():
 
     check(
         "Unique knowledge IDs",
-        len(set(knowledge_ids)) == len(knowledge_ids)
+        len(set(knowledge_ids))
+        == len(knowledge_ids)
     )
 
     check(
         "Unique playbook IDs",
-        len(set(playbook_ids)) == len(playbook_ids)
+        len(set(playbook_ids))
+        == len(playbook_ids)
     )
 
     check(
@@ -156,7 +220,10 @@ def main():
 
     check(
         "All registered sources represented",
-        {item["source_id"] for item in knowledge}
+        {
+            item["source_id"]
+            for item in knowledge
+        }
         == set(sources)
     )
 
@@ -187,8 +254,10 @@ def main():
         article = item.get("article_number")
 
         if pages:
+
             return all(
-                (source_id, page, None) in candidate_lookup
+                (source_id, page, None)
+                in candidate_lookup
                 for page in pages
             )
 
@@ -200,7 +269,10 @@ def main():
 
     check(
         "Source page and article references",
-        all(valid_reference(item) for item in knowledge)
+        all(
+            valid_reference(item)
+            for item in knowledge
+        )
     )
 
     documents = knowledge + playbooks
@@ -238,6 +310,14 @@ def main():
     )
 
     check(
+        "No duplicate limitations",
+        all(
+            unique_text_list(item.get("limitations"))
+            for item in documents
+        )
+    )
+
+    check(
         "Valid keywords",
         all(
             valid_text_list(item.get("keywords"))
@@ -246,16 +326,42 @@ def main():
     )
 
     check(
+        "No duplicate keywords",
+        all(
+            unique_text_list(item.get("keywords"))
+            for item in documents
+        )
+    )
+
+    check(
         "Valid investigation steps",
         all(
-            valid_text_list(item.get("investigation_steps"))
+            valid_text_list(
+                item.get("investigation_steps")
+            )
+            for item in playbooks
+        )
+    )
+
+    check(
+        "No duplicate investigation steps",
+        all(
+            unique_text_list(
+                item.get("investigation_steps")
+            )
             for item in playbooks
         )
     )
 
     check(
         "Expected investigation step count",
-        sum(
+        all(
+            valid_text_list(
+                item.get("investigation_steps")
+            )
+            for item in playbooks
+        )
+        and sum(
             len(item["investigation_steps"])
             for item in playbooks
         ) == 36
@@ -270,9 +376,21 @@ def main():
     )
 
     check(
+        "Valid source applicability",
+        all(
+            nonempty_text(item.get("applicability"))
+            for item in knowledge
+        )
+    )
+
+    check(
         "No duplicate document content",
-        len({
-            " ".join(item["content"].lower().split())
+        all(
+            nonempty_text(item.get("content"))
+            for item in documents
+        )
+        and len({
+            normalize_text(item["content"])
             for item in documents
         }) == len(documents)
     )
@@ -284,28 +402,112 @@ def main():
         index=False
     )
 
-    passed = sum(item["passed"] for item in checks)
+    passed = sum(
+        item["passed"]
+        for item in checks
+    )
+
     failed = len(checks) - passed
 
-    print("\n" + "=" * 65)
+    print("\n" + "=" * 70)
     print("VALIDATION SUMMARY")
-    print("=" * 65)
+    print("=" * 70)
 
-    print(f"Source-based knowledge: {len(knowledge)}")
-    print(f"Investigation playbooks: {len(playbooks)}")
-    print(f"Total documents: {len(documents)}")
-    print(f"Registered sources: {len(sources)}")
+    print(
+        f"Source-based knowledge: "
+        f"{len(knowledge)}"
+    )
 
-    print(f"Checks passed: {passed}/{len(checks)}")
+    print(
+        f"Investigation playbooks: "
+        f"{len(playbooks)}"
+    )
+
+    print(
+        f"Total documents: "
+        f"{len(documents)}"
+    )
+
+    print(
+        f"Registered sources: "
+        f"{len(sources)}"
+    )
+
+    print(
+        f"\nChecks passed: "
+        f"{passed}/{len(checks)}"
+    )
+
     print(f"Checks failed: {failed}")
+
+    if failed:
+
+        print("\nFAILED CHECKS")
+
+        for item in checks:
+
+            if not item["passed"]:
+                print(f"- {item['check']}")
+
+        print("\nDUPLICATE FIELD DIAGNOSTICS")
+
+        for item in documents:
+
+            document_id = item.get(
+                "knowledge_id",
+                item.get("playbook_id", "UNKNOWN")
+            )
+
+            fields = [
+                "limitations",
+                "keywords"
+            ]
+
+            if item.get("knowledge_type") == "project_derived":
+                fields.append("investigation_steps")
+
+            for field in fields:
+
+                values = item.get(field)
+
+                if not valid_text_list(values):
+                    continue
+
+                normalized = [
+                    normalize_text(value)
+                    for value in values
+                ]
+
+                duplicates = {
+                    value: count
+                    for value, count
+                    in Counter(normalized).items()
+                    if count > 1
+                }
+
+                for value, count in duplicates.items():
+
+                    print(
+                        f"{document_id} | "
+                        f"{field} | "
+                        f"Occurrences: {count} | "
+                        f"{value}"
+                    )
+
+        raise RuntimeError(
+            "Knowledge base validation failed. "
+            "Prepared documents were not modified."
+        )
 
     print("\nSOURCE DISTRIBUTION")
 
     counts = Counter(
-        item["source_id"] for item in knowledge
+        item["source_id"]
+        for item in knowledge
     )
 
     for source_id in sorted(counts):
+
         organization = sources[source_id]["organization"]
 
         print(
@@ -314,21 +516,19 @@ def main():
             f"{counts[source_id]:>3}"
         )
 
-    if failed:
-        raise RuntimeError(
-            "Knowledge base validation failed."
-        )
-
-    print("\n" + "=" * 65)
+    print("\n" + "=" * 70)
     print("DOCUMENT PREPARATION")
-    print("=" * 65)
+    print("=" * 70)
 
     prepared = []
 
     for item in knowledge:
 
         document = item.copy()
-        document["document_id"] = item["knowledge_id"]
+
+        document["document_id"] = (
+            item["knowledge_id"]
+        )
 
         document["retrieval_text"] = "\n".join([
             item["title"],
@@ -344,7 +544,10 @@ def main():
     for item in playbooks:
 
         document = item.copy()
-        document["document_id"] = item["playbook_id"]
+
+        document["document_id"] = (
+            item["playbook_id"]
+        )
 
         document["retrieval_text"] = "\n".join([
             item["title"],
@@ -357,40 +560,129 @@ def main():
 
         prepared.append(document)
 
-    output_path = (
-        KB_DIR / "processed" / "knowledge_documents.json"
-    )
+    save_json(prepared, OUTPUT_PATH)
 
-    save_json(prepared, output_path)
-
-    restored = load_json(output_path)
+    restored = load_json(OUTPUT_PATH)
 
     if restored != prepared:
-        raise RuntimeError("JSON round-trip failed.")
+
+        raise RuntimeError(
+            "JSON round-trip failed."
+        )
 
     lengths = [
         len(item["retrieval_text"])
         for item in prepared
     ]
 
-    print(f"Prepared documents: {len(prepared)}")
-    print(f"Minimum characters: {min(lengths)}")
-    print(f"Maximum characters: {max(lengths)}")
-    print(f"Average characters: {sum(lengths)/len(lengths):.2f}")
+    source_limitations = sum(
+        len(item["limitations"])
+        for item in knowledge
+    )
+
+    playbook_limitations = sum(
+        len(item["limitations"])
+        for item in playbooks
+    )
+
+    total_limitations = sum(
+        len(item["limitations"])
+        for item in prepared
+    )
+
+    duplicate_limitations = sum(
+        len(item["limitations"])
+        - len({
+            normalize_text(value)
+            for value in item["limitations"]
+        })
+        for item in prepared
+    )
+
+    print(
+        f"Prepared documents: "
+        f"{len(prepared)}"
+    )
+
+    print(
+        f"Minimum characters: "
+        f"{min(lengths)}"
+    )
+
+    print(
+        f"Maximum characters: "
+        f"{max(lengths)}"
+    )
+
+    print(
+        f"Average characters: "
+        f"{sum(lengths) / len(lengths):.2f}"
+    )
+
+    print(
+        f"Total retrieval characters: "
+        f"{sum(lengths)}"
+    )
 
     print("[PASS] JSON round-trip")
 
-    print("\nOUTPUT FILES")
+    print("\n" + "=" * 70)
+    print("KNOWLEDGE QUALITY SUMMARY")
+    print("=" * 70)
 
-    print(output_path.relative_to(ROOT))
+    print(
+        f"Source-based limitations: "
+        f"{source_limitations}"
+    )
+
+    print(
+        f"Playbook limitations: "
+        f"{playbook_limitations}"
+    )
+
+    print(
+        f"Total limitations: "
+        f"{total_limitations}"
+    )
+
+    print(
+        f"Duplicate limitations: "
+        f"{duplicate_limitations}"
+    )
+
+    print("\n" + "=" * 70)
+    print("OUTPUT FILES")
+    print("=" * 70)
+
+    print(
+        OUTPUT_PATH.relative_to(ROOT)
+    )
 
     print(
         (RESULTS_DIR / "knowledge_validation.csv")
         .relative_to(ROOT)
     )
 
-    print(f"\nExecution time: {perf_counter() - start:.3f}s")
-    print("Knowledge base preparation completed.")
+    print("\nSYSTEM STATUS")
+
+    print("Knowledge units modified: No")
+    print("Playbooks modified: No")
+    print("Source registry modified: No")
+    print("Evaluation benchmark modified: No")
+    print("Prepared documents rebuilt: Yes")
+    print("Retrieval text structure changed: No")
+    print("Knowledge index modified: No")
+    print("Historical index modified: No")
+    print("ML model modified: No")
+
+    print(
+        f"\nExecution time: "
+        f"{perf_counter() - start:.4f}s"
+    )
+
+    print(
+        "[PASS] Knowledge base preparation completed"
+    )
 
 
 if __name__ == "__main__":

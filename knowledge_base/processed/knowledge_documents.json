@@ -149,19 +149,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -169,7 +156,7 @@
             "nonrecognition"
         ],
         "document_id": "KN-006",
-        "retrieval_text": "Dispute versus fraud\ndispute\nA disputed payment can reflect nonrecognition, fulfillment problems or other issues rather than unauthorized use.\nInvestigation context\nKeywords: dispute, nonrecognition\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Dispute versus fraud\ndispute\nA disputed payment can reflect nonrecognition, fulfillment problems or other issues rather than unauthorized use.\nInvestigation context\nKeywords: dispute, nonrecognition\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-007",
@@ -187,19 +174,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -207,7 +181,7 @@
             "evidence"
         ],
         "document_id": "KN-007",
-        "retrieval_text": "Relevant evidence\nevidence\nEvidence should address the specific claim and link the transaction to participation, benefit or agreed fulfillment.\nInvestigation context\nKeywords: documentation, evidence\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Relevant evidence\nevidence\nEvidence should address the specific claim and link the transaction to participation, benefit or agreed fulfillment.\nInvestigation context\nKeywords: documentation, evidence\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-008",
@@ -225,19 +199,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -245,7 +206,7 @@
             "reversal"
         ],
         "document_id": "KN-008",
-        "retrieval_text": "Refund evidence\nrefund\nWhere permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.\nInvestigation context\nKeywords: refund, reversal\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Refund evidence\nrefund\nWhere permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.\nInvestigation context\nKeywords: refund, reversal\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-009",
@@ -263,19 +224,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -283,7 +231,7 @@
             "timing"
         ],
         "document_id": "KN-009",
-        "retrieval_text": "Dispute review stages\ndispute\nReview depends on eligibility, timing and the documentation permitted for the applicable stage.\nInvestigation context\nKeywords: eligibility, timing\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Dispute review stages\ndispute\nReview depends on eligibility, timing and the documentation permitted for the applicable stage.\nInvestigation context\nKeywords: eligibility, timing\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-010",
@@ -301,19 +249,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -321,7 +256,7 @@
             "fraud"
         ],
         "document_id": "KN-010",
-        "retrieval_text": "Authorization is not proof\nauthorization\nAn approved authorization alone does not rule out a fraud dispute. Processing and authentication evidence remain relevant.\nInvestigation context\nKeywords: authorization, fraud\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Authorization is not proof\nauthorization\nAn approved authorization alone does not rule out a fraud dispute. Processing and authentication evidence remain relevant.\nInvestigation context\nKeywords: authorization, fraud\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-011",
@@ -339,19 +274,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -359,7 +281,7 @@
             "counterfeit"
         ],
         "document_id": "KN-011",
-        "retrieval_text": "Counterfeit chip fraud\nemv\nIncorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.\nInvestigation context\nKeywords: EMV, counterfeit\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Counterfeit chip fraud\nemv\nIncorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.\nInvestigation context\nKeywords: EMV, counterfeit\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-012",
@@ -377,19 +299,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -397,7 +306,7 @@
             "chip"
         ],
         "document_id": "KN-012",
-        "retrieval_text": "Non-counterfeit chip fraud\nemv\nA genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.\nInvestigation context\nKeywords: PIN, chip\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Non-counterfeit chip fraud\nemv\nA genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.\nInvestigation context\nKeywords: PIN, chip\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-013",
@@ -415,19 +324,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -435,7 +331,7 @@
             "pickup"
         ],
         "document_id": "KN-013",
-        "retrieval_text": "Delivery evidence\nevidence\nRecords linking delivery or pickup to the disputed purchase can support review of cardholder participation.\nInvestigation context\nKeywords: delivery, pickup\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Delivery evidence\nevidence\nRecords linking delivery or pickup to the disputed purchase can support review of cardholder participation.\nInvestigation context\nKeywords: delivery, pickup\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-014",
@@ -453,19 +349,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -474,7 +357,7 @@
             "IP"
         ],
         "document_id": "KN-014",
-        "retrieval_text": "Digital purchase evidence\nevidence\nAccount access records and device identifiers may help link digital purchases to a customer profile.\nInvestigation context\nKeywords: device, login, IP\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Digital purchase evidence\nevidence\nAccount access records and device identifiers may help link digital purchases to a customer profile.\nInvestigation context\nKeywords: device, login, IP\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-015",
@@ -492,19 +375,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -512,7 +382,7 @@
             "evidence"
         ],
         "document_id": "KN-015",
-        "retrieval_text": "Evidence uncertainty\nevidence\nCompelling evidence does not guarantee acceptance or a favorable dispute outcome.\nInvestigation context\nKeywords: uncertainty, evidence\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Evidence uncertainty\nevidence\nCompelling evidence does not guarantee acceptance or a favorable dispute outcome.\nInvestigation context\nKeywords: uncertainty, evidence\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-016",
@@ -530,19 +400,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -550,7 +407,7 @@
             "monitoring"
         ],
         "document_id": "KN-016",
-        "retrieval_text": "Pattern monitoring\nmonitoring\nMonitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.\nInvestigation context\nKeywords: velocity, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Pattern monitoring\nmonitoring\nMonitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.\nInvestigation context\nKeywords: velocity, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-017",
@@ -568,19 +425,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -589,7 +433,7 @@
             "verification"
         ],
         "document_id": "KN-017",
-        "retrieval_text": "AVS and verification results\nauthentication\nAddress and card verification results provide additional risk information; usefulness depends on implementation and market support.\nInvestigation context\nKeywords: AVS, CVV, verification\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "AVS and verification results\nauthentication\nAddress and card verification results provide additional risk information; usefulness depends on implementation and market support.\nInvestigation context\nKeywords: AVS, CVV, verification\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-018",
@@ -607,19 +451,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -627,7 +458,7 @@
             "Visa Secure"
         ],
         "document_id": "KN-018",
-        "retrieval_text": "3-D Secure\nauthentication\nVisa Secure supports e-commerce authentication; dispute protection depends on qualifying processing and authentication data.\nInvestigation context\nKeywords: 3DS, Visa Secure\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "3-D Secure\nauthentication\nVisa Secure supports e-commerce authentication; dispute protection depends on qualifying processing and authentication data.\nInvestigation context\nKeywords: 3DS, Visa Secure\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-019",
@@ -645,19 +476,6 @@
         "applicability": "Investigation context",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -665,7 +483,7 @@
             "monitoring"
         ],
         "document_id": "KN-019",
-        "retrieval_text": "Channel monitoring\nmonitoring\nTracking disputes by channel, reason and sales volume helps identify recurring operational issues.\nInvestigation context\nKeywords: channel, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Channel monitoring\nmonitoring\nTracking disputes by channel, reason and sales volume helps identify recurring operational issues.\nInvestigation context\nKeywords: channel, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-020",
@@ -789,7 +607,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Mastercard-specific guidance; verify applicable dispute conditions and region.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -797,7 +614,7 @@
             "unauthorized access"
         ],
         "document_id": "KN-024",
-        "retrieval_text": "Account takeover distinction\naccount_takeover\nAccount takeover involves unauthorized access to and use of an existing account, distinct from simple lost or stolen card use in this definition.\nFraud hypothesis\nKeywords: account takeover, unauthorized access\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Account takeover distinction\naccount_takeover\nAccount takeover involves unauthorized access to and use of an existing account, distinct from simple lost or stolen card use in this definition.\nFraud hypothesis\nKeywords: account takeover, unauthorized access\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-025",
@@ -842,7 +659,6 @@
         "applicability": "Evidence review",
         "limitations": [
             "Mastercard-specific guidance; verify applicable dispute conditions and region.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -851,7 +667,7 @@
             "chargeback"
         ],
         "document_id": "KN-026",
-        "retrieval_text": "Merchant participation evidence\nevidence\nCertain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.\nEvidence review\nKeywords: merchant, participation, chargeback\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Merchant participation evidence\nevidence\nCertain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.\nEvidence review\nKeywords: merchant, participation, chargeback\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-027",
@@ -896,10 +712,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -907,7 +719,7 @@
             "manipulated payer"
         ],
         "document_id": "KN-028",
-        "retrieval_text": "Manipulated authorized payer\nfraud_taxonomy\nA person entitled to initiate a payment may be deceived or coerced into doing so.\nFraud hypothesis\nKeywords: social engineering, manipulated payer\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Manipulated authorized payer\nfraud_taxonomy\nA person entitled to initiate a payment may be deceived or coerced into doing so.\nFraud hypothesis\nKeywords: social engineering, manipulated payer\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-029",
@@ -925,10 +737,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -936,7 +744,7 @@
             "intent"
         ],
         "document_id": "KN-029",
-        "retrieval_text": "Fraudulent authorized payer\nfraud_taxonomy\nThe authorized initiator may deliberately initiate a payment with fraudulent intent.\nFraud hypothesis\nKeywords: authorized party, intent\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Fraudulent authorized payer\nfraud_taxonomy\nThe authorized initiator may deliberately initiate a payment with fraudulent intent.\nFraud hypothesis\nKeywords: authorized party, intent\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-030",
@@ -954,10 +762,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -965,7 +769,7 @@
             "instrument misuse"
         ],
         "document_id": "KN-030",
-        "retrieval_text": "Account control versus instrument misuse\nfraud_taxonomy\nAccount takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.\nFraud hypothesis\nKeywords: account takeover, instrument misuse\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Account control versus instrument misuse\nfraud_taxonomy\nAccount takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.\nFraud hypothesis\nKeywords: account takeover, instrument misuse\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-031",
@@ -983,10 +787,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -994,7 +794,7 @@
             "counterfeit"
         ],
         "document_id": "KN-031",
-        "retrieval_text": "Digital misuse and counterfeit instruments\nfraud_taxonomy\nThe taxonomy distinguishes unauthorized electronic payments using legitimate account information from imitation of physical payment instruments.\nFraud hypothesis\nKeywords: digital payment, counterfeit\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Digital misuse and counterfeit instruments\nfraud_taxonomy\nThe taxonomy distinguishes unauthorized electronic payments using legitimate account information from imitation of physical payment instruments.\nFraud hypothesis\nKeywords: digital payment, counterfeit\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "knowledge_id": "KN-032",
@@ -1012,10 +812,6 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
-            "Retrospective educational reference; not verified as applicable at the transaction date.",
             "Retrospective educational reference; not verified as applicable at the transaction date."
         ],
         "keywords": [
@@ -1023,7 +819,7 @@
             "impersonation"
         ],
         "document_id": "KN-032",
-        "retrieval_text": "Compromised login credentials\nfraud_taxonomy\nUnauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.\nFraud hypothesis\nKeywords: credentials, impersonation\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Compromised login credentials\nfraud_taxonomy\nUnauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.\nFraud hypothesis\nKeywords: credentials, impersonation\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
     },
     {
         "playbook_id": "PB-001",

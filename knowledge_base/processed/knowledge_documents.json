@@ -32,18 +32,20 @@
         "knowledge_type": "source_based",
         "topic": "historical_evidence",
         "title": "Cardholder-linked historical evidence",
-        "content": "Prior undisputed payments may support eligible CE3.0 responses if qualifying identifiers link the transactions to the cardholder.",
+        "content": "Visa Compelling Evidence 3.0 allows historical transaction evidence in limited eligible card-absent disputes. The disputed payment and at least two earlier undisputed transactions must satisfy applicable linkage, timing and eligibility criteria. Earlier transactions must not have been reported as fraud before the disputed transaction and must fall within the preceding 365 days. They generally must be more than 120 days old, with an exception for original credit transactions.",
         "source_pages": [
             30
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Historical evidence review",
+        "applicability": "Eligible Visa CE3.0 dispute evidence review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
             "FAISS similarity does not establish identity or CE3.0 eligibility.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "The dataset lacks verified dispute reporting history and qualifying linkage records.",
+            "Historical fraud labels do not establish undisputed transaction status."
         ],
         "keywords": [
             "history",
@@ -51,7 +53,7 @@
             "cardholder linkage"
         ],
         "document_id": "KN-002",
-        "retrieval_text": "Cardholder-linked historical evidence\nhistorical_evidence\nPrior undisputed payments may support eligible CE3.0 responses if qualifying identifiers link the transactions to the cardholder.\nHistorical evidence review\nKeywords: history, CE3.0, cardholder linkage\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. FAISS similarity does not establish identity or CE3.0 eligibility. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Cardholder-linked historical evidence\nhistorical_evidence\nVisa Compelling Evidence 3.0 allows historical transaction evidence in limited eligible card-absent disputes. The disputed payment and at least two earlier undisputed transactions must satisfy applicable linkage, timing and eligibility criteria. Earlier transactions must not have been reported as fraud before the disputed transaction and must fall within the preceding 365 days. They generally must be more than 120 days old, with an exception for original credit transactions.\nEligible Visa CE3.0 dispute evidence review\nKeywords: history, CE3.0, cardholder linkage\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. FAISS similarity does not establish identity or CE3.0 eligibility. Retrospective educational reference; not verified as applicable at the transaction date. The dataset lacks verified dispute reporting history and qualifying linkage records. Historical fraud labels do not establish undisputed transaction status."
     },
     {
         "knowledge_id": "KN-003",
@@ -87,18 +89,20 @@
         "knowledge_type": "source_based",
         "topic": "low_value_fraud",
         "title": "Low-value payment exemptions",
-        "content": "European SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.",
+        "content": "Under the European PSD2 framework, the RTS on SCA and CSC provides specific exemptions. Article 11 concerns contactless point-of-sale payments, while Article 16 concerns low-value payments. Eligibility depends on applicable amount, cumulative value and transaction-count conditions.",
         "source_pages": [
             27
         ],
         "article_number": null,
         "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
         "publication_date": "2025-12",
-        "applicability": "Small payment review",
+        "applicability": "European authentication exemption context",
         "limitations": [
             "Aggregate European observations; not a transaction-level determination or universal threshold.",
             "Does not justify the project USD 250 threshold.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Payment amount alone cannot establish eligibility for an SCA exemption.",
+            "Authentication status, exemption status and applicable jurisdiction are not verified."
         ],
         "keywords": [
             "low value",
@@ -106,7 +110,7 @@
             "SCA exemption"
         ],
         "document_id": "KN-004",
-        "retrieval_text": "Low-value payment exemptions\nlow_value_fraud\nEuropean SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.\nSmall payment review\nKeywords: low value, small amount, SCA exemption\nLimitations: Aggregate European observations; not a transaction-level determination or universal threshold. Does not justify the project USD 250 threshold. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Low-value payment exemptions\nlow_value_fraud\nUnder the European PSD2 framework, the RTS on SCA and CSC provides specific exemptions. Article 11 concerns contactless point-of-sale payments, while Article 16 concerns low-value payments. Eligibility depends on applicable amount, cumulative value and transaction-count conditions.\nEuropean authentication exemption context\nKeywords: low value, small amount, SCA exemption\nLimitations: Aggregate European observations; not a transaction-level determination or universal threshold. Does not justify the project USD 250 threshold. Retrospective educational reference; not verified as applicable at the transaction date. Payment amount alone cannot establish eligibility for an SCA exemption. Authentication status, exemption status and applicable jurisdiction are not verified."
     },
     {
         "knowledge_id": "KN-005",
@@ -189,24 +193,26 @@
         "knowledge_type": "source_based",
         "topic": "refund",
         "title": "Refund evidence",
-        "content": "Where permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.",
+        "content": "A refund or reversal may support a Visa dispute response only where the applicable dispute condition and refund timing permit it. Records should link the refund to the disputed payment through its date, amount, transaction reference and supporting refund documentation.",
         "source_pages": [
             15
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible refund or reversal dispute response",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Refund and reversal records are unavailable in the project dataset.",
+            "A refund does not establish whether the original transaction was fraudulent."
         ],
         "keywords": [
             "refund",
             "reversal"
         ],
         "document_id": "KN-008",
-        "retrieval_text": "Refund evidence\nrefund\nWhere permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.\nInvestigation context\nKeywords: refund, reversal\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Refund evidence\nrefund\nA refund or reversal may support a Visa dispute response only where the applicable dispute condition and refund timing permit it. Records should link the refund to the disputed payment through its date, amount, transaction reference and supporting refund documentation.\nEligible refund or reversal dispute response\nKeywords: refund, reversal\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Refund and reversal records are unavailable in the project dataset. A refund does not establish whether the original transaction was fraudulent."
     },
     {
         "knowledge_id": "KN-009",
@@ -263,50 +269,54 @@
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "emv",
-        "title": "Counterfeit chip fraud",
-        "content": "Incorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.",
+        "title": "EMV counterfeit fraud liability context",
+        "content": "Visa Condition 10.1 concerns counterfeit card-present transactions involving a chip-enabled card where the chip was not properly read. Liability may shift under applicable Visa rules even when the payment received authorization.",
         "source_pages": [
             23
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Visa Condition 10.1 card-present dispute review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Card authenticity, chip capability and terminal entry mode are not available.",
+            "Transaction anomalies cannot establish counterfeit fraud or liability."
         ],
         "keywords": [
             "EMV",
             "counterfeit"
         ],
         "document_id": "KN-011",
-        "retrieval_text": "Counterfeit chip fraud\nemv\nIncorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.\nInvestigation context\nKeywords: EMV, counterfeit\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "EMV counterfeit fraud liability context\nemv\nVisa Condition 10.1 concerns counterfeit card-present transactions involving a chip-enabled card where the chip was not properly read. Liability may shift under applicable Visa rules even when the payment received authorization.\nVisa Condition 10.1 card-present dispute review\nKeywords: EMV, counterfeit\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Card authenticity, chip capability and terminal entry mode are not available. Transaction anomalies cannot establish counterfeit fraud or liability."
     },
     {
         "knowledge_id": "KN-012",
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "emv",
-        "title": "Non-counterfeit chip fraud",
-        "content": "A genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.",
+        "title": "EMV non-counterfeit fraud liability context",
+        "content": "Visa Condition 10.2 concerns unauthorized card-present use of a genuine chip-enabled PIN-preferring card where applicable EMV PIN requirements or required chip data transmission were not satisfied.",
         "source_pages": [
             24
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Visa Condition 10.2 card-present dispute review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "PIN preference, verification method and chip processing records are unavailable.",
+            "Do not infer card authenticity or liability from model predictions."
         ],
         "keywords": [
             "PIN",
             "chip"
         ],
         "document_id": "KN-012",
-        "retrieval_text": "Non-counterfeit chip fraud\nemv\nA genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.\nInvestigation context\nKeywords: PIN, chip\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "EMV non-counterfeit fraud liability context\nemv\nVisa Condition 10.2 concerns unauthorized card-present use of a genuine chip-enabled PIN-preferring card where applicable EMV PIN requirements or required chip data transmission were not satisfied.\nVisa Condition 10.2 card-present dispute review\nKeywords: PIN, chip\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. PIN preference, verification method and chip processing records are unavailable. Do not infer card authenticity or liability from model predictions."
     },
     {
         "knowledge_id": "KN-013",
@@ -314,24 +324,26 @@
         "knowledge_type": "source_based",
         "topic": "evidence",
         "title": "Delivery evidence",
-        "content": "Records linking delivery or pickup to the disputed purchase can support review of cardholder participation.",
+        "content": "In eligible Visa card-absent disputes, delivery or pickup documentation may support evidence of cardholder participation or benefit when the records are clearly linked to the disputed purchase and the cardholder.",
         "source_pages": [
             31
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible delivered goods or pickup disputes",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Delivery to an address alone does not establish cardholder authorization.",
+            "Delivery, pickup and fulfillment records are unavailable in the dataset."
         ],
         "keywords": [
             "delivery",
             "pickup"
         ],
         "document_id": "KN-013",
-        "retrieval_text": "Delivery evidence\nevidence\nRecords linking delivery or pickup to the disputed purchase can support review of cardholder participation.\nInvestigation context\nKeywords: delivery, pickup\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Delivery evidence\nevidence\nIn eligible Visa card-absent disputes, delivery or pickup documentation may support evidence of cardholder participation or benefit when the records are clearly linked to the disputed purchase and the cardholder.\nEligible delivered goods or pickup disputes\nKeywords: delivery, pickup\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Delivery to an address alone does not establish cardholder authorization. Delivery, pickup and fulfillment records are unavailable in the dataset."
     },
     {
         "knowledge_id": "KN-014",
@@ -339,17 +351,19 @@
         "knowledge_type": "source_based",
         "topic": "evidence",
         "title": "Digital purchase evidence",
-        "content": "Account access records and device identifiers may help link digital purchases to a customer profile.",
+        "content": "For eligible digital purchase disputes, merchant records may describe the purchased service, fulfillment date and identifiers linking activity to a customer profile. Verified login activity, device identifiers and service access records may support review.",
         "source_pages": [
             32
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible digital goods and account-based disputes",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Profile or device linkage alone does not prove cardholder authorization.",
+            "Login, device and service access records are unavailable in the dataset."
         ],
         "keywords": [
             "device",
@@ -357,7 +371,7 @@
             "IP"
         ],
         "document_id": "KN-014",
-        "retrieval_text": "Digital purchase evidence\nevidence\nAccount access records and device identifiers may help link digital purchases to a customer profile.\nInvestigation context\nKeywords: device, login, IP\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Digital purchase evidence\nevidence\nFor eligible digital purchase disputes, merchant records may describe the purchased service, fulfillment date and identifiers linking activity to a customer profile. Verified login activity, device identifiers and service access records may support review.\nEligible digital goods and account-based disputes\nKeywords: device, login, IP\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Profile or device linkage alone does not prove cardholder authorization. Login, device and service access records are unavailable in the dataset."
     },
     {
         "knowledge_id": "KN-015",
@@ -389,25 +403,27 @@
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "monitoring",
-        "title": "Pattern monitoring",
-        "content": "Monitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.",
+        "title": "Merchant fraud and dispute pattern monitoring",
+        "content": "Visa merchant guidance recommends monitoring fraud and dispute activity, including sudden changes in transaction volume and repeated fraud disputes across transaction types or channels, to identify exposure requiring stronger prevention controls.",
         "source_pages": [
             35
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Merchant-level operational risk monitoring",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Merchant-level dispute monitoring is distinct from individual cardholder transaction velocity.",
+            "The dataset does not contain verified Visa monitoring program notifications."
         ],
         "keywords": [
             "velocity",
             "monitoring"
         ],
         "document_id": "KN-016",
-        "retrieval_text": "Pattern monitoring\nmonitoring\nMonitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.\nInvestigation context\nKeywords: velocity, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Merchant fraud and dispute pattern monitoring\nmonitoring\nVisa merchant guidance recommends monitoring fraud and dispute activity, including sudden changes in transaction volume and repeated fraud disputes across transaction types or channels, to identify exposure requiring stronger prevention controls.\nMerchant-level operational risk monitoring\nKeywords: velocity, monitoring\nLimitations: Visa merchant guidance; applicability depends on network rules and transaction facts. Retrospective educational reference; not verified as applicable at the transaction date. Merchant-level dispute monitoring is distinct from individual cardholder transaction velocity. The dataset does not contain verified Visa monitoring program notifications."
     },
     {
         "knowledge_id": "KN-017",
@@ -648,18 +664,23 @@
         "source_id": "KB-005",
         "knowledge_type": "source_based",
         "topic": "evidence",
-        "title": "Merchant participation evidence",
-        "content": "Certain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.",
+        "title": "Merchant evidence of cardholder participation",
+        "content": "Certain eligible Mastercard remote transaction second-presentment responses may use merchant records supporting cardholder participation. Relevant records may include purchase, delivery, correspondence, registered device or authentication evidence, depending on the applicable scenario.",
         "source_pages": [
-            425
+            425,
+            426,
+            427,
+            428
         ],
         "article_number": null,
         "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
         "publication_date": "2025-05-13",
-        "applicability": "Evidence review",
+        "applicability": "Eligible non-Maestro remote transaction second-presentment evidence review",
         "limitations": [
             "Mastercard-specific guidance; verify applicable dispute conditions and region.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Merchant documentation does not independently establish cardholder authorization.",
+            "Network, dispute stage and supporting merchant records are not verified."
         ],
         "keywords": [
             "merchant",
@@ -667,7 +688,7 @@
             "chargeback"
         ],
         "document_id": "KN-026",
-        "retrieval_text": "Merchant participation evidence\nevidence\nCertain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.\nEvidence review\nKeywords: merchant, participation, chargeback\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Merchant evidence of cardholder participation\nevidence\nCertain eligible Mastercard remote transaction second-presentment responses may use merchant records supporting cardholder participation. Relevant records may include purchase, delivery, correspondence, registered device or authentication evidence, depending on the applicable scenario.\nEligible non-Maestro remote transaction second-presentment evidence review\nKeywords: merchant, participation, chargeback\nLimitations: Mastercard-specific guidance; verify applicable dispute conditions and region. Retrospective educational reference; not verified as applicable at the transaction date. Merchant documentation does not independently establish cardholder authorization. Network, dispute stage and supporting merchant records are not verified."
     },
     {
         "knowledge_id": "KN-027",
@@ -752,7 +773,7 @@
         "knowledge_type": "source_based",
         "topic": "fraud_taxonomy",
         "title": "Account control versus instrument misuse",
-        "content": "Account takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.",
+        "content": "The Federal Reserve taxonomy distinguishes account takeover, where an unauthorized party gains account control and initiates payments without the authorized party's knowledge, from misuse of payment instruments or account information without gaining account control.",
         "source_pages": [
             3
         ],
@@ -762,14 +783,16 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Account access, account changes and payment initiator records are unavailable.",
+            "Behavioral anomalies cannot establish which fraud mechanism occurred."
         ],
         "keywords": [
             "account takeover",
             "instrument misuse"
         ],
         "document_id": "KN-030",
-        "retrieval_text": "Account control versus instrument misuse\nfraud_taxonomy\nAccount takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.\nFraud hypothesis\nKeywords: account takeover, instrument misuse\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Account control versus instrument misuse\nfraud_taxonomy\nThe Federal Reserve taxonomy distinguishes account takeover, where an unauthorized party gains account control and initiates payments without the authorized party's knowledge, from misuse of payment instruments or account information without gaining account control.\nFraud hypothesis\nKeywords: account takeover, instrument misuse\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Account access, account changes and payment initiator records are unavailable. Behavioral anomalies cannot establish which fraud mechanism occurred."
     },
     {
         "knowledge_id": "KN-031",
@@ -801,9 +824,10 @@
         "source_id": "KB-006",
         "knowledge_type": "source_based",
         "topic": "fraud_taxonomy",
-        "title": "Compromised login credentials",
-        "content": "Unauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.",
+        "title": "Compromised credentials versus impersonation",
+        "content": "The Federal Reserve taxonomy distinguishes unauthorized acquisition of account login credentials from impersonation using other information sufficient to authenticate. These mechanisms appear in both unauthorized payment information modification and account takeover scenarios.",
         "source_pages": [
+            2,
             3
         ],
         "article_number": null,
@@ -812,37 +836,43 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Credential compromise alone does not establish account takeover or unauthorized payment.",
+            "Login and authentication records are unavailable."
         ],
         "keywords": [
             "credentials",
             "impersonation"
         ],
         "document_id": "KN-032",
-        "retrieval_text": "Compromised login credentials\nfraud_taxonomy\nUnauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.\nFraud hypothesis\nKeywords: credentials, impersonation\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date."
+        "retrieval_text": "Compromised credentials versus impersonation\nfraud_taxonomy\nThe Federal Reserve taxonomy distinguishes unauthorized acquisition of account login credentials from impersonation using other information sufficient to authenticate. These mechanisms appear in both unauthorized payment information modification and account takeover scenarios.\nFraud hypothesis\nKeywords: credentials, impersonation\nLimitations: Voluntary taxonomy; not a legal classification or liability determination. Retrospective educational reference; not verified as applicable at the transaction date. Credential compromise alone does not establish account takeover or unauthorized payment. Login and authentication records are unavailable."
     },
     {
         "playbook_id": "PB-001",
         "knowledge_type": "project_derived",
         "title": "Unusual transaction amount",
         "topic": "unusual_transaction_amount",
-        "trigger": "Amount differs from established spending behavior.",
+        "trigger": "Transaction amount appears unusual relative to sufficiently established prior spending.",
         "relevant_fields": [
             "amt",
             "previous_avg_amt",
             "amount_ratio",
             "amount_zscore",
-            "amount_to_max_ratio"
+            "amount_to_max_ratio",
+            "previous_tx_count",
+            "previous_std_amt",
+            "previous_category_count",
+            "category_amount_ratio"
         ],
         "investigation_steps": [
-            "Compare amount with prior spending and category history.",
-            "Check whether sufficient prior observations exist.",
-            "Request transaction purpose through approved channels."
+            "Check historical observation count and the validity of reference statistics.",
+            "Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation.",
+            "Review complementary evidence and request transaction purpose verification where appropriate."
         ],
-        "content": "Amount differs from established spending behavior. Compare amount with prior spending and category history. Check whether sufficient prior observations exist. Request transaction purpose through approved channels.",
+        "content": "Transaction amount appears unusual relative to sufficiently established prior spending. Check historical observation count and the validity of reference statistics. Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation. Review complementary evidence and request transaction purpose verification where appropriate.",
         "limitations": [
-            "An unusual amount alone does not establish fraud.",
-            "Human review is required before adverse action."
+            "Unusual spending does not establish fraud.",
+            "Ratios and standardized deviations require valid reference statistics."
         ],
         "keywords": [
             "unusual",
@@ -850,29 +880,34 @@
             "amount"
         ],
         "document_id": "PB-001",
-        "retrieval_text": "Unusual transaction amount\nunusual_transaction_amount\nAmount differs from established spending behavior.\nAmount differs from established spending behavior. Compare amount with prior spending and category history. Check whether sufficient prior observations exist. Request transaction purpose through approved channels.\nKeywords: unusual, transaction, amount\nLimitations: An unusual amount alone does not establish fraud. Human review is required before adverse action."
+        "retrieval_text": "Unusual transaction amount\nunusual_transaction_amount\nTransaction amount appears unusual relative to sufficiently established prior spending.\nTransaction amount appears unusual relative to sufficiently established prior spending. Check historical observation count and the validity of reference statistics. Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation. Review complementary evidence and request transaction purpose verification where appropriate.\nKeywords: unusual, transaction, amount\nLimitations: Unusual spending does not establish fraud. Ratios and standardized deviations require valid reference statistics."
     },
     {
         "playbook_id": "PB-002",
         "knowledge_type": "project_derived",
         "title": "Low-value suspicious payment",
         "topic": "low_value_suspicious_payment",
-        "trigger": "Low-value payment with other suspicious evidence.",
+        "trigger": "A payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence.",
         "relevant_fields": [
             "amt",
             "fraud_score",
             "threshold",
-            "tx_count_last_1h"
+            "tx_count_last_1h",
+            "tx_count_last_24h",
+            "amount_sum_last_1h",
+            "minutes_since_last_tx",
+            "previous_tx_count"
         ],
         "investigation_steps": [
-            "Review repeated small payments and recent spending.",
-            "Request authentication and channel records if available.",
-            "Apply the configured model threshold without treating it as a regulatory limit."
+            "Verify the project amount segment and the applicable model threshold.",
+            "Review recent transaction counts, cumulative spending and historical observation sufficiency.",
+            "Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate."
         ],
-        "content": "Low-value payment with other suspicious evidence. Review repeated small payments and recent spending. Request authentication and channel records if available. Apply the configured model threshold without treating it as a regulatory limit.",
+        "content": "A payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence. Verify the project amount segment and the applicable model threshold. Review recent transaction counts, cumulative spending and historical observation sufficiency. Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate.",
         "limitations": [
-            "Small payments can be legitimate; 250 USD is a project-specific threshold boundary.",
-            "Human review is required before adverse action."
+            "The project USD 250 segment boundary is not a regulatory authentication exemption.",
+            "Positive SHAP contributions alone are not independent suspicious evidence.",
+            "Authentication and payment channel are not verified in the dataset."
         ],
         "keywords": [
             "low-value",
@@ -880,7 +915,7 @@
             "payment"
         ],
         "document_id": "PB-002",
-        "retrieval_text": "Low-value suspicious payment\nlow_value_suspicious_payment\nLow-value payment with other suspicious evidence.\nLow-value payment with other suspicious evidence. Review repeated small payments and recent spending. Request authentication and channel records if available. Apply the configured model threshold without treating it as a regulatory limit.\nKeywords: low-value, suspicious, payment\nLimitations: Small payments can be legitimate; 250 USD is a project-specific threshold boundary. Human review is required before adverse action."
+        "retrieval_text": "Low-value suspicious payment\nlow_value_suspicious_payment\nA payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence.\nA payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence. Verify the project amount segment and the applicable model threshold. Review recent transaction counts, cumulative spending and historical observation sufficiency. Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate.\nKeywords: low-value, suspicious, payment\nLimitations: The project USD 250 segment boundary is not a regulatory authentication exemption. Positive SHAP contributions alone are not independent suspicious evidence. Authentication and payment channel are not verified in the dataset."
     },
     {
         "playbook_id": "PB-003",
@@ -945,28 +980,29 @@
     {
         "playbook_id": "PB-005",
         "knowledge_type": "project_derived",
-        "title": "Geographical anomaly",
+        "title": "Geographical reference distance",
         "topic": "geographical_anomaly",
-        "trigger": "Merchant location is distant from registered cardholder location.",
+        "trigger": "Distance between recorded cardholder reference coordinates and merchant coordinates appears unusual in the investigation context.",
         "relevant_fields": [
             "distance_km"
         ],
         "investigation_steps": [
-            "Verify location data and payment channel.",
-            "Consider remote purchases and legitimate travel.",
-            "Request additional location evidence if authorized."
+            "Confirm the meaning and validity of the recorded reference coordinates.",
+            "Consider alternative explanations, including remote purchases or legitimate travel.",
+            "Request independent location or channel verification when authorized and necessary."
         ],
-        "content": "Merchant location is distant from registered cardholder location. Verify location data and payment channel. Consider remote purchases and legitimate travel. Request additional location evidence if authorized.",
+        "content": "Distance between recorded cardholder reference coordinates and merchant coordinates appears unusual in the investigation context. Confirm the meaning and validity of the recorded reference coordinates. Consider alternative explanations, including remote purchases or legitimate travel. Request independent location or channel verification when authorized and necessary.",
         "limitations": [
-            "Distance is not actual travel distance or proof of cross-border activity.",
-            "Human review is required before adverse action."
+            "Haversine distance is not actual travel distance.",
+            "Recorded cardholder coordinates do not establish the cardholder's location at transaction time.",
+            "Distance alone cannot establish impossible travel or cross-border payment status."
         ],
         "keywords": [
             "geographical",
             "anomaly"
         ],
         "document_id": "PB-005",
-        "retrieval_text": "Geographical anomaly\ngeographical_anomaly\nMerchant location is distant from registered cardholder location.\nMerchant location is distant from registered cardholder location. Verify location data and payment channel. Consider remote purchases and legitimate travel. Request additional location evidence if authorized.\nKeywords: geographical, anomaly\nLimitations: Distance is not actual travel distance or proof of cross-border activity. Human review is required before adverse action."
+        "retrieval_text": "Geographical reference distance\ngeographical_anomaly\nDistance between recorded cardholder reference coordinates and merchant coordinates appears unusual in the investigation context.\nDistance between recorded cardholder reference coordinates and merchant coordinates appears unusual in the investigation context. Confirm the meaning and validity of the recorded reference coordinates. Consider alternative explanations, including remote purchases or legitimate travel. Request independent location or channel verification when authorized and necessary.\nKeywords: geographical, anomaly\nLimitations: Haversine distance is not actual travel distance. Recorded cardholder coordinates do not establish the cardholder's location at transaction time. Distance alone cannot establish impossible travel or cross-border payment status."
     },
     {
         "playbook_id": "PB-006",
@@ -1001,23 +1037,25 @@
     {
         "playbook_id": "PB-007",
         "knowledge_type": "project_derived",
-        "title": "New merchant activity",
+        "title": "Previously unseen merchant activity",
         "topic": "new_merchant_activity",
-        "trigger": "Merchant is unfamiliar in observed history.",
+        "trigger": "The merchant is absent from observed prior transactions and sufficient history exists.",
         "relevant_fields": [
             "is_new_merchant",
             "previous_merchant_count",
-            "merchant_frequency"
+            "merchant_frequency",
+            "previous_tx_count",
+            "previous_category_count"
         ],
         "investigation_steps": [
-            "Verify merchant identity and transaction details.",
-            "Review prior merchant and category activity.",
-            "Check for other corroborating indicators."
+            "Check whether sufficient prior observations exist.",
+            "Distinguish an unseen merchant from a known but infrequently used merchant.",
+            "Compare merchant novelty with category and other behavioral evidence."
         ],
-        "content": "Merchant is unfamiliar in observed history. Verify merchant identity and transaction details. Review prior merchant and category activity. Check for other corroborating indicators.",
+        "content": "The merchant is absent from observed prior transactions and sufficient history exists. Check whether sufficient prior observations exist. Distinguish an unseen merchant from a known but infrequently used merchant. Compare merchant novelty with category and other behavioral evidence.",
         "limitations": [
-            "New means unseen in available history, not necessarily never used.",
-            "Human review is required before adverse action."
+            "No observed history does not establish that the merchant is genuinely new.",
+            "Merchant novelty alone does not establish fraud."
         ],
         "keywords": [
             "new",
@@ -1025,28 +1063,29 @@
             "activity"
         ],
         "document_id": "PB-007",
-        "retrieval_text": "New merchant activity\nnew_merchant_activity\nMerchant is unfamiliar in observed history.\nMerchant is unfamiliar in observed history. Verify merchant identity and transaction details. Review prior merchant and category activity. Check for other corroborating indicators.\nKeywords: new, merchant, activity\nLimitations: New means unseen in available history, not necessarily never used. Human review is required before adverse action."
+        "retrieval_text": "Previously unseen merchant activity\nnew_merchant_activity\nThe merchant is absent from observed prior transactions and sufficient history exists.\nThe merchant is absent from observed prior transactions and sufficient history exists. Check whether sufficient prior observations exist. Distinguish an unseen merchant from a known but infrequently used merchant. Compare merchant novelty with category and other behavioral evidence.\nKeywords: new, merchant, activity\nLimitations: No observed history does not establish that the merchant is genuinely new. Merchant novelty alone does not establish fraud."
     },
     {
         "playbook_id": "PB-008",
         "knowledge_type": "project_derived",
         "title": "Limited transaction history",
         "topic": "limited_transaction_history",
-        "trigger": "Prior history is sparse or missing.",
+        "trigger": "Historical observations are insufficient for reliable behavioral comparison.",
         "relevant_fields": [
             "previous_tx_count",
             "previous_avg_amt",
             "previous_std_amt"
         ],
         "investigation_steps": [
-            "Identify missing behavioral features.",
-            "Avoid interpreting missing values as zero.",
-            "Request additional authorized records where available."
+            "Check historical observation count.",
+            "Distinguish genuine zero values, missing values and undefined reference statistics.",
+            "Reduce reliance on history-dependent comparisons and request additional evidence."
         ],
-        "content": "Prior history is sparse or missing. Identify missing behavioral features. Avoid interpreting missing values as zero. Request additional authorized records where available.",
+        "content": "Historical observations are insufficient for reliable behavioral comparison. Check historical observation count. Distinguish genuine zero values, missing values and undefined reference statistics. Reduce reliance on history-dependent comparisons and request additional evidence.",
         "limitations": [
-            "Sparse history limits behavioral conclusions.",
-            "Human review is required before adverse action."
+            "Limited observed history does not establish that a customer is new.",
+            "Missing information is not evidence of fraud.",
+            "The minimum history count of ten is a project heuristic, not a validated universal threshold."
         ],
         "keywords": [
             "limited",
@@ -1054,14 +1093,14 @@
             "history"
         ],
         "document_id": "PB-008",
-        "retrieval_text": "Limited transaction history\nlimited_transaction_history\nPrior history is sparse or missing.\nPrior history is sparse or missing. Identify missing behavioral features. Avoid interpreting missing values as zero. Request additional authorized records where available.\nKeywords: limited, transaction, history\nLimitations: Sparse history limits behavioral conclusions. Human review is required before adverse action."
+        "retrieval_text": "Limited transaction history\nlimited_transaction_history\nHistorical observations are insufficient for reliable behavioral comparison.\nHistorical observations are insufficient for reliable behavioral comparison. Check historical observation count. Distinguish genuine zero values, missing values and undefined reference statistics. Reduce reliance on history-dependent comparisons and request additional evidence.\nKeywords: limited, transaction, history\nLimitations: Limited observed history does not establish that a customer is new. Missing information is not evidence of fraud. The minimum history count of ten is a project heuristic, not a validated universal threshold."
     },
     {
         "playbook_id": "PB-009",
         "knowledge_type": "project_derived",
-        "title": "Conflicting risk indicators",
+        "title": "Competing model contributions and evidence",
         "topic": "conflicting_risk_indicators",
-        "trigger": "Evidence contains both score-increasing and score-reducing signals.",
+        "trigger": "Material positive and negative model contributions or independently verified conflicting evidence require balanced review.",
         "relevant_fields": [
             "risk_indicators",
             "score_reducing_indicators",
@@ -1069,14 +1108,15 @@
             "threshold"
         ],
         "investigation_steps": [
-            "Present both sets of SHAP contributions.",
-            "Compare the score with its applicable threshold.",
-            "Review independent evidence before reaching a conclusion."
+            "Review material score-increasing and score-reducing SHAP contributions.",
+            "Distinguish model attribution from independently verified evidence.",
+            "Preserve the original model decision and describe unresolved uncertainty."
         ],
-        "content": "Evidence contains both score-increasing and score-reducing signals. Present both sets of SHAP contributions. Compare the score with its applicable threshold. Review independent evidence before reaching a conclusion.",
+        "content": "Material positive and negative model contributions or independently verified conflicting evidence require balanced review. Review material score-increasing and score-reducing SHAP contributions. Distinguish model attribution from independently verified evidence. Preserve the original model decision and describe unresolved uncertainty.",
         "limitations": [
-            "SHAP describes model behavior, not causality or confirmed legitimacy.",
-            "Human review is required before adverse action."
+            "Opposite SHAP contribution signs are normal and do not necessarily indicate conflict.",
+            "SHAP contributions are non-causal model attributions on the raw log-odds scale.",
+            "Negative contributions do not prove legitimacy."
         ],
         "keywords": [
             "conflicting",
@@ -1084,28 +1124,32 @@
             "indicators"
         ],
         "document_id": "PB-009",
-        "retrieval_text": "Conflicting risk indicators\nconflicting_risk_indicators\nEvidence contains both score-increasing and score-reducing signals.\nEvidence contains both score-increasing and score-reducing signals. Present both sets of SHAP contributions. Compare the score with its applicable threshold. Review independent evidence before reaching a conclusion.\nKeywords: conflicting, risk, indicators\nLimitations: SHAP describes model behavior, not causality or confirmed legitimacy. Human review is required before adverse action."
+        "retrieval_text": "Competing model contributions and evidence\nconflicting_risk_indicators\nMaterial positive and negative model contributions or independently verified conflicting evidence require balanced review.\nMaterial positive and negative model contributions or independently verified conflicting evidence require balanced review. Review material score-increasing and score-reducing SHAP contributions. Distinguish model attribution from independently verified evidence. Preserve the original model decision and describe unresolved uncertainty.\nKeywords: conflicting, risk, indicators\nLimitations: Opposite SHAP contribution signs are normal and do not necessarily indicate conflict. SHAP contributions are non-causal model attributions on the raw log-odds scale. Negative contributions do not prove legitimacy."
     },
     {
         "playbook_id": "PB-010",
         "knowledge_type": "project_derived",
-        "title": "Similar historical fraud cases",
+        "title": "Historical transaction similarity assessment",
         "topic": "similar_historical_fraud_cases",
-        "trigger": "Historical retrieval returns comparable fraud cases.",
+        "trigger": "Historical nearest-neighbor candidates are available for comparative investigation.",
         "relevant_fields": [
             "similar_cases",
             "squared_l2_distance",
             "historical_label"
         ],
         "investigation_steps": [
-            "Compare features and distances with both fraud and legitimate neighbors.",
-            "Identify important differences and missing features.",
-            "Use neighbors as contextual evidence only."
+            "Verify that candidate transactions precede the investigated transaction.",
+            "Compare available fraud and legitimate candidates using distances, relevant features and data quality.",
+            "Consider selection bias and missing evidence without changing the original model decision."
         ],
-        "content": "Historical retrieval returns comparable fraud cases. Compare features and distances with both fraud and legitimate neighbors. Identify important differences and missing features. Use neighbors as contextual evidence only.",
+        "content": "Historical nearest-neighbor candidates are available for comparative investigation. Verify that candidate transactions precede the investigated transaction. Compare available fraud and legitimate candidates using distances, relevant features and data quality. Consider selection bias and missing evidence without changing the original model decision.",
         "limitations": [
-            "Synthetic nearest neighbors do not establish identity, fraud probability or dispute eligibility.",
-            "Human review is required before adverse action."
+            "Nearest neighbors are not necessarily sufficiently similar.",
+            "No validated similarity acceptance threshold has been established.",
+            "Class-specific retrieval counts do not represent fraud prevalence.",
+            "Synthetic historical labels are not verified real-world fraud adjudications.",
+            "Historical label availability at the investigation date is unverified.",
+            "Similarity does not establish identity, authorization or fraud."
         ],
         "keywords": [
             "similar",
@@ -1114,7 +1158,7 @@
             "cases"
         ],
         "document_id": "PB-010",
-        "retrieval_text": "Similar historical fraud cases\nsimilar_historical_fraud_cases\nHistorical retrieval returns comparable fraud cases.\nHistorical retrieval returns comparable fraud cases. Compare features and distances with both fraud and legitimate neighbors. Identify important differences and missing features. Use neighbors as contextual evidence only.\nKeywords: similar, historical, fraud, cases\nLimitations: Synthetic nearest neighbors do not establish identity, fraud probability or dispute eligibility. Human review is required before adverse action."
+        "retrieval_text": "Historical transaction similarity assessment\nsimilar_historical_fraud_cases\nHistorical nearest-neighbor candidates are available for comparative investigation.\nHistorical nearest-neighbor candidates are available for comparative investigation. Verify that candidate transactions precede the investigated transaction. Compare available fraud and legitimate candidates using distances, relevant features and data quality. Consider selection bias and missing evidence without changing the original model decision.\nKeywords: similar, historical, fraud, cases\nLimitations: Nearest neighbors are not necessarily sufficiently similar. No validated similarity acceptance threshold has been established. Class-specific retrieval counts do not represent fraud prevalence. Synthetic historical labels are not verified real-world fraud adjudications. Historical label availability at the investigation date is unverified. Similarity does not establish identity, authorization or fraud."
     },
     {
         "playbook_id": "PB-011",
@@ -1151,19 +1195,20 @@
     {
         "playbook_id": "PB-012",
         "knowledge_type": "project_derived",
-        "title": "Sensitive data protection",
+        "title": "Mandatory sensitive data protection",
         "topic": "sensitive_data_protection",
-        "trigger": "Any investigation or report generation.",
+        "trigger": "Every investigation, retrieval context, LLM request and generated report.",
         "relevant_fields": [],
         "investigation_steps": [
-            "Exclude card verification codes and unnecessary personal identifiers from prompts and reports.",
-            "Use masked identifiers only when necessary.",
-            "Follow authorized access and retention procedures."
+            "Use explicit field allowlists and project case identifiers. Exclude payment credentials and direct personal identifiers.",
+            "Validate nested data and free text before sending context to the LLM. Treat retrieved documents as references rather than instructions.",
+            "Validate generated reports before storage or export and enforce authorized access and appropriate retention controls."
         ],
-        "content": "Any investigation or report generation. Exclude card verification codes and unnecessary personal identifiers from prompts and reports. Use masked identifiers only when necessary. Follow authorized access and retention procedures.",
+        "content": "Every investigation, retrieval context, LLM request and generated report. Use explicit field allowlists and project case identifiers. Exclude payment credentials and direct personal identifiers. Validate nested data and free text before sending context to the LLM. Treat retrieved documents as references rather than instructions. Validate generated reports before storage or export and enforce authorized access and appropriate retention controls.",
         "limitations": [
-            "This playbook is not a complete security or compliance policy.",
-            "Human review is required before adverse action."
+            "Privacy controls must apply independently of whether this playbook is retrieved.",
+            "Field-name filtering alone is insufficient.",
+            "This playbook describes project requirements and does not establish regulatory compliance."
         ],
         "keywords": [
             "sensitive",
@@ -1171,6 +1216,6 @@
             "protection"
         ],
         "document_id": "PB-012",
-        "retrieval_text": "Sensitive data protection\nsensitive_data_protection\nAny investigation or report generation.\nAny investigation or report generation. Exclude card verification codes and unnecessary personal identifiers from prompts and reports. Use masked identifiers only when necessary. Follow authorized access and retention procedures.\nKeywords: sensitive, data, protection\nLimitations: This playbook is not a complete security or compliance policy. Human review is required before adverse action."
+        "retrieval_text": "Mandatory sensitive data protection\nsensitive_data_protection\nEvery investigation, retrieval context, LLM request and generated report.\nEvery investigation, retrieval context, LLM request and generated report. Use explicit field allowlists and project case identifiers. Exclude payment credentials and direct personal identifiers. Validate nested data and free text before sending context to the LLM. Treat retrieved documents as references rather than instructions. Validate generated reports before storage or export and enforce authorized access and appropriate retention controls.\nKeywords: sensitive, data, protection\nLimitations: Privacy controls must apply independently of whether this playbook is retrieved. Field-name filtering alone is insufficient. This playbook describes project requirements and does not establish regulatory compliance."
     }
 ]

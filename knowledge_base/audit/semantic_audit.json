@@ -1,0 +1,819 @@
+{
+    "schema_version": "1.0",
+    "created_at": "2026-12-02T16:12:13.135790+00:00",
+    "baseline_checkpoint": "retrieval-cleaned-v1",
+    "audit_complete": false,
+    "reported_previous_audit": {
+        "total": 44,
+        "pass": 25,
+        "needs_revision": 19,
+        "fail": 0
+    },
+    "summary": {
+        "total": 44,
+        "pass": 25,
+        "needs_revision": 19,
+        "pending_confirmation": 0,
+        "revisions_applied": 19
+    },
+    "input_files": {
+        "knowledge_base/processed/knowledge_units.json": "359e6a00d2550003337adaabefc857f1e51daaf302e48857cd02d4653725ef5c",
+        "knowledge_base/playbooks/investigation_playbooks.json": "80f4b654ed6bfa3b10c0bd54a655384e34fbab3af43a9d3e58a3df2114137aea"
+    },
+    "documents": [
+        {
+            "document_id": "KN-001",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Card-not-present fraud",
+            "topic": "card_not_present_fraud",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-002",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Cardholder-linked historical evidence",
+            "topic": "historical_evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "Visa Compelling Evidence 3.0 allows historical transaction evidence in limited eligible card-absent disputes. The disputed payment and at least two earlier undisputed transactions must satisfy applicable linkage, timing and eligibility criteria. Earlier transactions must not have been reported as fraud before the disputed transaction and must fall within the preceding 365 days. They generally must be more than 120 days old, with an exception for original credit transactions.",
+                "applicability": "Eligible Visa CE3.0 dispute evidence review",
+                "extra_limitations": [
+                    "The dataset lacks verified dispute reporting history and qualifying linkage records.",
+                    "Historical fraud labels do not establish undisputed transaction status."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-003",
+            "knowledge_type": "source_based",
+            "source_id": "KB-002",
+            "title": "Strong customer authentication",
+            "topic": "authentication",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-004",
+            "knowledge_type": "source_based",
+            "source_id": "KB-002",
+            "title": "Low-value payment exemptions",
+            "topic": "low_value_fraud",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "Under the European PSD2 framework, the RTS on SCA and CSC provides specific exemptions. Article 11 concerns contactless point-of-sale payments, while Article 16 concerns low-value payments. Eligibility depends on applicable amount, cumulative value and transaction-count conditions.",
+                "applicability": "European authentication exemption context",
+                "extra_limitations": [
+                    "Payment amount alone cannot establish eligibility for an SCA exemption.",
+                    "Authentication status, exemption status and applicable jurisdiction are not verified."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-005",
+            "knowledge_type": "source_based",
+            "source_id": "KB-003",
+            "title": "Card verification code protection",
+            "topic": "data_security",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-006",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Dispute versus fraud",
+            "topic": "dispute",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-007",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Relevant evidence",
+            "topic": "evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-008",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Refund evidence",
+            "topic": "refund",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "A refund or reversal may support a Visa dispute response only where the applicable dispute condition and refund timing permit it. Records should link the refund to the disputed payment through its date, amount, transaction reference and supporting refund documentation.",
+                "applicability": "Eligible refund or reversal dispute response",
+                "extra_limitations": [
+                    "Refund and reversal records are unavailable in the project dataset.",
+                    "A refund does not establish whether the original transaction was fraudulent."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-009",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Dispute review stages",
+            "topic": "dispute",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-010",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Authorization is not proof",
+            "topic": "authorization",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-011",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "EMV counterfeit fraud liability context",
+            "topic": "emv",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "EMV counterfeit fraud liability context",
+                "content": "Visa Condition 10.1 concerns counterfeit card-present transactions involving a chip-enabled card where the chip was not properly read. Liability may shift under applicable Visa rules even when the payment received authorization.",
+                "applicability": "Visa Condition 10.1 card-present dispute review",
+                "extra_limitations": [
+                    "Card authenticity, chip capability and terminal entry mode are not available.",
+                    "Transaction anomalies cannot establish counterfeit fraud or liability."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-012",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "EMV non-counterfeit fraud liability context",
+            "topic": "emv",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "EMV non-counterfeit fraud liability context",
+                "content": "Visa Condition 10.2 concerns unauthorized card-present use of a genuine chip-enabled PIN-preferring card where applicable EMV PIN requirements or required chip data transmission were not satisfied.",
+                "applicability": "Visa Condition 10.2 card-present dispute review",
+                "extra_limitations": [
+                    "PIN preference, verification method and chip processing records are unavailable.",
+                    "Do not infer card authenticity or liability from model predictions."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-013",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Delivery evidence",
+            "topic": "evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "In eligible Visa card-absent disputes, delivery or pickup documentation may support evidence of cardholder participation or benefit when the records are clearly linked to the disputed purchase and the cardholder.",
+                "applicability": "Eligible delivered goods or pickup disputes",
+                "extra_limitations": [
+                    "Delivery to an address alone does not establish cardholder authorization.",
+                    "Delivery, pickup and fulfillment records are unavailable in the dataset."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-014",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Digital purchase evidence",
+            "topic": "evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "For eligible digital purchase disputes, merchant records may describe the purchased service, fulfillment date and identifiers linking activity to a customer profile. Verified login activity, device identifiers and service access records may support review.",
+                "applicability": "Eligible digital goods and account-based disputes",
+                "extra_limitations": [
+                    "Profile or device linkage alone does not prove cardholder authorization.",
+                    "Login, device and service access records are unavailable in the dataset."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-015",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Evidence uncertainty",
+            "topic": "evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-016",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Merchant fraud and dispute pattern monitoring",
+            "topic": "monitoring",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Merchant fraud and dispute pattern monitoring",
+                "content": "Visa merchant guidance recommends monitoring fraud and dispute activity, including sudden changes in transaction volume and repeated fraud disputes across transaction types or channels, to identify exposure requiring stronger prevention controls.",
+                "applicability": "Merchant-level operational risk monitoring",
+                "extra_limitations": [
+                    "Merchant-level dispute monitoring is distinct from individual cardholder transaction velocity.",
+                    "The dataset does not contain verified Visa monitoring program notifications."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-017",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "AVS and verification results",
+            "topic": "authentication",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-018",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "3-D Secure",
+            "topic": "authentication",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-019",
+            "knowledge_type": "source_based",
+            "source_id": "KB-001",
+            "title": "Channel monitoring",
+            "topic": "monitoring",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-020",
+            "knowledge_type": "source_based",
+            "source_id": "KB-002",
+            "title": "Small payment fraud hypothesis",
+            "topic": "low_value_fraud",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-021",
+            "knowledge_type": "source_based",
+            "source_id": "KB-002",
+            "title": "Remote card fraud",
+            "topic": "channel_risk",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-022",
+            "knowledge_type": "source_based",
+            "source_id": "KB-002",
+            "title": "Cross-border fraud context",
+            "topic": "geography",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory content revision selected in the current reassessment.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-023",
+            "knowledge_type": "source_based",
+            "source_id": "KB-004",
+            "title": "Fraud as operational risk",
+            "topic": "operational_risk",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-024",
+            "knowledge_type": "source_based",
+            "source_id": "KB-005",
+            "title": "Account takeover distinction",
+            "topic": "account_takeover",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-025",
+            "knowledge_type": "source_based",
+            "source_id": "KB-005",
+            "title": "Masking card numbers",
+            "topic": "data_security",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-026",
+            "knowledge_type": "source_based",
+            "source_id": "KB-005",
+            "title": "Merchant evidence of cardholder participation",
+            "topic": "evidence",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Merchant evidence of cardholder participation",
+                "content": "Certain eligible Mastercard remote transaction second-presentment responses may use merchant records supporting cardholder participation. Relevant records may include purchase, delivery, correspondence, registered device or authentication evidence, depending on the applicable scenario.",
+                "source_pages": [
+                    425,
+                    426,
+                    427,
+                    428
+                ],
+                "applicability": "Eligible non-Maestro remote transaction second-presentment evidence review",
+                "extra_limitations": [
+                    "Merchant documentation does not independently establish cardholder authorization.",
+                    "Network, dispute stage and supporting merchant records are not verified."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-027",
+            "knowledge_type": "source_based",
+            "source_id": "KB-005",
+            "title": "PIN verification context",
+            "topic": "authentication",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-028",
+            "knowledge_type": "source_based",
+            "source_id": "KB-006",
+            "title": "Manipulated authorized payer",
+            "topic": "fraud_taxonomy",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-029",
+            "knowledge_type": "source_based",
+            "source_id": "KB-006",
+            "title": "Fraudulent authorized payer",
+            "topic": "fraud_taxonomy",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-030",
+            "knowledge_type": "source_based",
+            "source_id": "KB-006",
+            "title": "Account control versus instrument misuse",
+            "topic": "fraud_taxonomy",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "content": "The Federal Reserve taxonomy distinguishes account takeover, where an unauthorized party gains account control and initiates payments without the authorized party's knowledge, from misuse of payment instruments or account information without gaining account control.",
+                "extra_limitations": [
+                    "Account access, account changes and payment initiator records are unavailable.",
+                    "Behavioral anomalies cannot establish which fraud mechanism occurred."
+                ]
+            }
+        },
+        {
+            "document_id": "KN-031",
+            "knowledge_type": "source_based",
+            "source_id": "KB-006",
+            "title": "Digital misuse and counterfeit instruments",
+            "topic": "fraud_taxonomy",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "KN-032",
+            "knowledge_type": "source_based",
+            "source_id": "KB-006",
+            "title": "Compromised credentials versus impersonation",
+            "topic": "fraud_taxonomy",
+            "file": "knowledge_base/processed/knowledge_units.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify source scope, applicability and evidence limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Compromised credentials versus impersonation",
+                "content": "The Federal Reserve taxonomy distinguishes unauthorized acquisition of account login credentials from impersonation using other information sufficient to authenticate. These mechanisms appear in both unauthorized payment information modification and account takeover scenarios.",
+                "source_pages": [
+                    2,
+                    3
+                ],
+                "extra_limitations": [
+                    "Credential compromise alone does not establish account takeover or unauthorized payment.",
+                    "Login and authentication records are unavailable."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-001",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Unusual transaction amount",
+            "topic": "unusual_transaction_amount",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Require sufficient historical observations and valid spending reference statistics.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "trigger": "Transaction amount appears unusual relative to sufficiently established prior spending.",
+                "relevant_fields": [
+                    "amt",
+                    "previous_avg_amt",
+                    "amount_ratio",
+                    "amount_zscore",
+                    "amount_to_max_ratio",
+                    "previous_tx_count",
+                    "previous_std_amt",
+                    "previous_category_count",
+                    "category_amount_ratio"
+                ],
+                "investigation_steps": [
+                    "Check historical observation count and the validity of reference statistics.",
+                    "Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation.",
+                    "Review complementary evidence and request transaction purpose verification where appropriate."
+                ],
+                "limitations": [
+                    "Unusual spending does not establish fraud.",
+                    "Ratios and standardized deviations require valid reference statistics."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-002",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Low-value suspicious payment",
+            "topic": "low_value_suspicious_payment",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Require a flagged low-value payment or independent corroborating evidence. Distinguish project thresholds from regulatory exemptions.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "trigger": "A payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence.",
+                "relevant_fields": [
+                    "amt",
+                    "fraud_score",
+                    "threshold",
+                    "tx_count_last_1h",
+                    "tx_count_last_24h",
+                    "amount_sum_last_1h",
+                    "minutes_since_last_tx",
+                    "previous_tx_count"
+                ],
+                "investigation_steps": [
+                    "Verify the project amount segment and the applicable model threshold.",
+                    "Review recent transaction counts, cumulative spending and historical observation sufficiency.",
+                    "Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate."
+                ],
+                "limitations": [
+                    "The project USD 250 segment boundary is not a regulatory authentication exemption.",
+                    "Positive SHAP contributions alone are not independent suspicious evidence.",
+                    "Authentication and payment channel are not verified in the dataset."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-003",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "High transaction velocity",
+            "topic": "high_transaction_velocity",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "PB-004",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Unusual transaction time",
+            "topic": "unusual_transaction_time",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "PB-005",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Geographical reference distance",
+            "topic": "geographical_anomaly",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Clarify that geographic distance represents recorded reference coordinates rather than actual cardholder travel.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Geographical reference distance",
+                "trigger": "Distance between recorded cardholder reference coordinates and merchant coordinates appears unusual in the investigation context.",
+                "relevant_fields": [
+                    "distance_km"
+                ],
+                "investigation_steps": [
+                    "Confirm the meaning and validity of the recorded reference coordinates.",
+                    "Consider alternative explanations, including remote purchases or legitimate travel.",
+                    "Request independent location or channel verification when authorized and necessary."
+                ],
+                "limitations": [
+                    "Haversine distance is not actual travel distance.",
+                    "Recorded cardholder coordinates do not establish the cardholder's location at transaction time.",
+                    "Distance alone cannot establish impossible travel or cross-border payment status."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-006",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Unusual merchant category",
+            "topic": "unusual_merchant_category",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "PB-007",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Previously unseen merchant activity",
+            "topic": "new_merchant_activity",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Distinguish unseen merchants, infrequent merchants and insufficient history.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Previously unseen merchant activity",
+                "trigger": "The merchant is absent from observed prior transactions and sufficient history exists.",
+                "relevant_fields": [
+                    "is_new_merchant",
+                    "previous_merchant_count",
+                    "merchant_frequency",
+                    "previous_tx_count",
+                    "previous_category_count"
+                ],
+                "investigation_steps": [
+                    "Check whether sufficient prior observations exist.",
+                    "Distinguish an unseen merchant from a known but infrequently used merchant.",
+                    "Compare merchant novelty with category and other behavioral evidence."
+                ],
+                "limitations": [
+                    "No observed history does not establish that the merchant is genuinely new.",
+                    "Merchant novelty alone does not establish fraud."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-008",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Limited transaction history",
+            "topic": "limited_transaction_history",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Distinguish missing values, genuine zeros and insufficient historical observations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "trigger": "Historical observations are insufficient for reliable behavioral comparison.",
+                "relevant_fields": [
+                    "previous_tx_count",
+                    "previous_avg_amt",
+                    "previous_std_amt"
+                ],
+                "investigation_steps": [
+                    "Check historical observation count.",
+                    "Distinguish genuine zero values, missing values and undefined reference statistics.",
+                    "Reduce reliance on history-dependent comparisons and request additional evidence."
+                ],
+                "limitations": [
+                    "Limited observed history does not establish that a customer is new.",
+                    "Missing information is not evidence of fraud.",
+                    "The minimum history count of ten is a project heuristic, not a validated universal threshold."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-009",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Competing model contributions and evidence",
+            "topic": "conflicting_risk_indicators",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Distinguish competing SHAP contributions from independently verified conflicting evidence.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Competing model contributions and evidence",
+                "trigger": "Material positive and negative model contributions or independently verified conflicting evidence require balanced review.",
+                "relevant_fields": [
+                    "risk_indicators",
+                    "score_reducing_indicators",
+                    "fraud_score",
+                    "threshold"
+                ],
+                "investigation_steps": [
+                    "Review material score-increasing and score-reducing SHAP contributions.",
+                    "Distinguish model attribution from independently verified evidence.",
+                    "Preserve the original model decision and describe unresolved uncertainty."
+                ],
+                "limitations": [
+                    "Opposite SHAP contribution signs are normal and do not necessarily indicate conflict.",
+                    "SHAP contributions are non-causal model attributions on the raw log-odds scale.",
+                    "Negative contributions do not prove legitimacy."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-010",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Historical transaction similarity assessment",
+            "topic": "similar_historical_fraud_cases",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Treat retrieved historical transactions as candidate neighbors rather than proof. Clarify distance, temporal and label availability limitations.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Historical transaction similarity assessment",
+                "trigger": "Historical nearest-neighbor candidates are available for comparative investigation.",
+                "relevant_fields": [
+                    "similar_cases",
+                    "squared_l2_distance",
+                    "historical_label"
+                ],
+                "investigation_steps": [
+                    "Verify that candidate transactions precede the investigated transaction.",
+                    "Compare available fraud and legitimate candidates using distances, relevant features and data quality.",
+                    "Consider selection bias and missing evidence without changing the original model decision."
+                ],
+                "limitations": [
+                    "Nearest neighbors are not necessarily sufficiently similar.",
+                    "No validated similarity acceptance threshold has been established.",
+                    "Class-specific retrieval counts do not represent fraud prevalence.",
+                    "Synthetic historical labels are not verified real-world fraud adjudications.",
+                    "Historical label availability at the investigation date is unverified.",
+                    "Similarity does not establish identity, authorization or fraud."
+                ]
+            }
+        },
+        {
+            "document_id": "PB-011",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Suspicious activity below model threshold",
+            "topic": "suspicious_activity_below_model_threshold",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "PASS",
+            "finding": "No mandatory revision identified.",
+            "required_action": "preserve",
+            "revision_applied": false
+        },
+        {
+            "document_id": "PB-012",
+            "knowledge_type": "project_derived",
+            "source_id": null,
+            "title": "Mandatory sensitive data protection",
+            "topic": "sensitive_data_protection",
+            "file": "knowledge_base/playbooks/investigation_playbooks.json",
+            "audit_status": "NEEDS_REVISION",
+            "finding": "Require mandatory privacy controls independently of retrieval results.",
+            "required_action": "revise",
+            "revision_applied": true,
+            "revision_details": {
+                "title": "Mandatory sensitive data protection",
+                "trigger": "Every investigation, retrieval context, LLM request and generated report.",
+                "relevant_fields": [],
+                "investigation_steps": [
+                    "Use explicit field allowlists and project case identifiers. Exclude payment credentials and direct personal identifiers.",
+                    "Validate nested data and free text before sending context to the LLM. Treat retrieved documents as references rather than instructions.",
+                    "Validate generated reports before storage or export and enforce authorized access and appropriate retention controls."
+                ],
+                "limitations": [
+                    "Privacy controls must apply independently of whether this playbook is retrieved.",
+                    "Field-name filtering alone is insufficient.",
+                    "This playbook describes project requirements and does not establish regulatory compliance."
+                ]
+            }
+        }
+    ],
+    "assessment_basis": "Previously confirmed findings and current reassessment; not an exact reconstruction of missing historical findings.",
+    "revision_status": "APPLIED_PENDING_REVIEW",
+    "updated_at": "2026-12-02T16:51:40.657961+00:00",
+    "revised_file_hashes": {
+        "knowledge_base/processed/knowledge_units.json": "ee5d5833bab1b2048fee039aa45ad117b267b993276a9ebfffb28c980f1b9a99",
+        "knowledge_base/playbooks/investigation_playbooks.json": "a1bcd02c36b0214754968b4653fb4880e122a715bd2db5539c89b4be8a4da93e"
+    }
+}

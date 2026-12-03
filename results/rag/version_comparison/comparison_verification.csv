@@ -1,0 +1,58 @@
+﻿check,status
+baseline: expected row counts,PASS
+baseline: consistent CSV schemas,PASS
+baseline: unique ranking keys,PASS
+baseline: unique OOD keys,PASS
+baseline: evaluation group counts,PASS
+baseline: unique summary groups,PASS
+baseline: similarity domains,PASS
+baseline: valid metric ranges,PASS
+baseline: finite positive latency,PASS
+baseline: valid similarity ranges,PASS
+baseline: ranking metrics recomputed,PASS
+baseline: summary metrics recomputed,PASS
+baseline: similarity summary recomputed,PASS
+baseline: OOD labels remain empty,PASS
+cleaned: expected row counts,PASS
+cleaned: consistent CSV schemas,PASS
+cleaned: unique ranking keys,PASS
+cleaned: unique OOD keys,PASS
+cleaned: evaluation group counts,PASS
+cleaned: unique summary groups,PASS
+cleaned: similarity domains,PASS
+cleaned: valid metric ranges,PASS
+cleaned: finite positive latency,PASS
+cleaned: valid similarity ranges,PASS
+cleaned: ranking metrics recomputed,PASS
+cleaned: summary metrics recomputed,PASS
+cleaned: similarity summary recomputed,PASS
+cleaned: OOD labels remain empty,PASS
+semantic: expected row counts,PASS
+semantic: consistent CSV schemas,PASS
+semantic: unique ranking keys,PASS
+semantic: unique OOD keys,PASS
+semantic: evaluation group counts,PASS
+semantic: unique summary groups,PASS
+semantic: similarity domains,PASS
+semantic: valid metric ranges,PASS
+semantic: finite positive latency,PASS
+semantic: valid similarity ranges,PASS
+semantic: ranking metrics recomputed,PASS
+semantic: summary metrics recomputed,PASS
+semantic: similarity summary recomputed,PASS
+semantic: OOD labels remain empty,PASS
+cleaned: unchanged metrics benchmark,PASS
+cleaned: unchanged ood benchmark,PASS
+semantic: unchanged metrics benchmark,PASS
+semantic: unchanged ood benchmark,PASS
+All ranking evaluations compared,PASS
+All relevant document ranks compared,PASS
+All pairwise overlap comparisons present,PASS
+Valid overlap ratios,PASS
+Quality status counts consistent,PASS
+Metric change counts consistent,PASS
+All OOD queries compared,PASS
+All similarity versions compared,PASS
+All latency groups compared,PASS
+All aggregate metrics compared,PASS
+Original input files unchanged,PASS

@@ -1,0 +1,13 @@
+﻿query_id,scope,group,expected_ids,baseline_missing_ids,baseline_missing_count,baseline_recall_at_5,cleaned_missing_ids,cleaned_missing_count,cleaned_recall_at_5,semantic_missing_ids,semantic_missing_count,semantic_recall_at_5,baseline_to_cleaned_resolved_ids,baseline_to_cleaned_new_missing_ids,cleaned_to_semantic_resolved_ids,cleaned_to_semantic_new_missing_ids,baseline_to_semantic_resolved_ids,baseline_to_semantic_new_missing_ids
+Q-006,all,source_based,KN-006|KN-015,KN-015,1,0.5,KN-015,1,0.5,KN-015,1,0.5,,,,,,
+Q-006,source_based,source_based,KN-006|KN-015,KN-015,1,0.5,KN-015,1,0.5,KN-015,1,0.5,,,,,,
+Q-008,all,source_based,KN-010|KN-015,KN-015,1,0.5,KN-015,1,0.5,KN-015,1,0.5,,,,,,
+Q-008,source_based,source_based,KN-010|KN-015,KN-015,1,0.5,KN-015,1,0.5,KN-015,1,0.5,,,,,,
+Q-010,all,source_based,KN-013|KN-014|KN-026,KN-026,1,0.6666666666666666,KN-026,1,0.6666666666666666,,0,1.0,,,KN-026,,KN-026,
+Q-010,source_based,source_based,KN-013|KN-014|KN-026,KN-026,1,0.6666666666666666,KN-026,1,0.6666666666666666,,0,1.0,,,KN-026,,KN-026,
+Q-015,all,source_based,KN-024|KN-030|KN-032,KN-024,1,0.6666666666666666,KN-024,1,0.6666666666666666,KN-024,1,0.6666666666666666,,,,,,
+Q-015,source_based,source_based,KN-024|KN-030|KN-032,KN-024,1,0.6666666666666666,KN-024,1,0.6666666666666666,KN-024,1,0.6666666666666666,,,,,,
+Q-031,all,combined,KN-004|KN-020|PB-002|PB-003,PB-003,1,0.75,PB-003,1,0.75,PB-003,1,0.75,,,,,,
+Q-031,project_derived,combined,PB-002|PB-003,,0,1.0,,0,1.0,PB-003,1,0.5,,,,PB-003,,PB-003
+Q-032,all,combined,KN-005|KN-025|PB-012,PB-012,1,0.6666666666666666,PB-012,1,0.6666666666666666,PB-012,1,0.6666666666666666,,,,,,
+Q-033,all,combined,KN-002|KN-010|PB-010,PB-010,1,0.6666666666666666,PB-010,1,0.6666666666666666,PB-010,1,0.6666666666666666,,,,,,

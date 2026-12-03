@@ -30,18 +30,20 @@
         "knowledge_type": "source_based",
         "topic": "historical_evidence",
         "title": "Cardholder-linked historical evidence",
-        "content": "Prior undisputed payments may support eligible CE3.0 responses if qualifying identifiers link the transactions to the cardholder.",
+        "content": "Visa Compelling Evidence 3.0 allows historical transaction evidence in limited eligible card-absent disputes. The disputed payment and at least two earlier undisputed transactions must satisfy applicable linkage, timing and eligibility criteria. Earlier transactions must not have been reported as fraud before the disputed transaction and must fall within the preceding 365 days. They generally must be more than 120 days old, with an exception for original credit transactions.",
         "source_pages": [
             30
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Historical evidence review",
+        "applicability": "Eligible Visa CE3.0 dispute evidence review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
             "FAISS similarity does not establish identity or CE3.0 eligibility.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "The dataset lacks verified dispute reporting history and qualifying linkage records.",
+            "Historical fraud labels do not establish undisputed transaction status."
         ],
         "keywords": [
             "history",
@@ -81,18 +83,20 @@
         "knowledge_type": "source_based",
         "topic": "low_value_fraud",
         "title": "Low-value payment exemptions",
-        "content": "European SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.",
+        "content": "Under the European PSD2 framework, the RTS on SCA and CSC provides specific exemptions. Article 11 concerns contactless point-of-sale payments, while Article 16 concerns low-value payments. Eligibility depends on applicable amount, cumulative value and transaction-count conditions.",
         "source_pages": [
             27
         ],
         "article_number": null,
         "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
         "publication_date": "2025-12",
-        "applicability": "Small payment review",
+        "applicability": "European authentication exemption context",
         "limitations": [
             "Aggregate European observations; not a transaction-level determination or universal threshold.",
             "Does not justify the project USD 250 threshold.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Payment amount alone cannot establish eligibility for an SCA exemption.",
+            "Authentication status, exemption status and applicable jurisdiction are not verified."
         ],
         "keywords": [
             "low value",
@@ -175,17 +179,19 @@
         "knowledge_type": "source_based",
         "topic": "refund",
         "title": "Refund evidence",
-        "content": "Where permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.",
+        "content": "A refund or reversal may support a Visa dispute response only where the applicable dispute condition and refund timing permit it. Records should link the refund to the disputed payment through its date, amount, transaction reference and supporting refund documentation.",
         "source_pages": [
             15
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible refund or reversal dispute response",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Refund and reversal records are unavailable in the project dataset.",
+            "A refund does not establish whether the original transaction was fraudulent."
         ],
         "keywords": [
             "refund",
@@ -243,18 +249,20 @@
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "emv",
-        "title": "Counterfeit chip fraud",
-        "content": "Incorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.",
+        "title": "EMV counterfeit fraud liability context",
+        "content": "Visa Condition 10.1 concerns counterfeit card-present transactions involving a chip-enabled card where the chip was not properly read. Liability may shift under applicable Visa rules even when the payment received authorization.",
         "source_pages": [
             23
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Visa Condition 10.1 card-present dispute review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Card authenticity, chip capability and terminal entry mode are not available.",
+            "Transaction anomalies cannot establish counterfeit fraud or liability."
         ],
         "keywords": [
             "EMV",
@@ -266,18 +274,20 @@
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "emv",
-        "title": "Non-counterfeit chip fraud",
-        "content": "A genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.",
+        "title": "EMV non-counterfeit fraud liability context",
+        "content": "Visa Condition 10.2 concerns unauthorized card-present use of a genuine chip-enabled PIN-preferring card where applicable EMV PIN requirements or required chip data transmission were not satisfied.",
         "source_pages": [
             24
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Visa Condition 10.2 card-present dispute review",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "PIN preference, verification method and chip processing records are unavailable.",
+            "Do not infer card authenticity or liability from model predictions."
         ],
         "keywords": [
             "PIN",
@@ -290,17 +300,19 @@
         "knowledge_type": "source_based",
         "topic": "evidence",
         "title": "Delivery evidence",
-        "content": "Records linking delivery or pickup to the disputed purchase can support review of cardholder participation.",
+        "content": "In eligible Visa card-absent disputes, delivery or pickup documentation may support evidence of cardholder participation or benefit when the records are clearly linked to the disputed purchase and the cardholder.",
         "source_pages": [
             31
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible delivered goods or pickup disputes",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Delivery to an address alone does not establish cardholder authorization.",
+            "Delivery, pickup and fulfillment records are unavailable in the dataset."
         ],
         "keywords": [
             "delivery",
@@ -313,17 +325,19 @@
         "knowledge_type": "source_based",
         "topic": "evidence",
         "title": "Digital purchase evidence",
-        "content": "Account access records and device identifiers may help link digital purchases to a customer profile.",
+        "content": "For eligible digital purchase disputes, merchant records may describe the purchased service, fulfillment date and identifiers linking activity to a customer profile. Verified login activity, device identifiers and service access records may support review.",
         "source_pages": [
             32
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Eligible digital goods and account-based disputes",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Profile or device linkage alone does not prove cardholder authorization.",
+            "Login, device and service access records are unavailable in the dataset."
         ],
         "keywords": [
             "device",
@@ -359,18 +373,20 @@
         "source_id": "KB-001",
         "knowledge_type": "source_based",
         "topic": "monitoring",
-        "title": "Pattern monitoring",
-        "content": "Monitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.",
+        "title": "Merchant fraud and dispute pattern monitoring",
+        "content": "Visa merchant guidance recommends monitoring fraud and dispute activity, including sudden changes in transaction volume and repeated fraud disputes across transaction types or channels, to identify exposure requiring stronger prevention controls.",
         "source_pages": [
             35
         ],
         "article_number": null,
         "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
         "publication_date": "2026-10",
-        "applicability": "Investigation context",
+        "applicability": "Merchant-level operational risk monitoring",
         "limitations": [
             "Visa merchant guidance; applicability depends on network rules and transaction facts.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Merchant-level dispute monitoring is distinct from individual cardholder transaction velocity.",
+            "The dataset does not contain verified Visa monitoring program notifications."
         ],
         "keywords": [
             "velocity",
@@ -598,18 +614,23 @@
         "source_id": "KB-005",
         "knowledge_type": "source_based",
         "topic": "evidence",
-        "title": "Merchant participation evidence",
-        "content": "Certain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.",
+        "title": "Merchant evidence of cardholder participation",
+        "content": "Certain eligible Mastercard remote transaction second-presentment responses may use merchant records supporting cardholder participation. Relevant records may include purchase, delivery, correspondence, registered device or authentication evidence, depending on the applicable scenario.",
         "source_pages": [
-            425
+            425,
+            426,
+            427,
+            428
         ],
         "article_number": null,
         "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
         "publication_date": "2025-05-13",
-        "applicability": "Evidence review",
+        "applicability": "Eligible non-Maestro remote transaction second-presentment evidence review",
         "limitations": [
             "Mastercard-specific guidance; verify applicable dispute conditions and region.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Merchant documentation does not independently establish cardholder authorization.",
+            "Network, dispute stage and supporting merchant records are not verified."
         ],
         "keywords": [
             "merchant",
@@ -694,7 +715,7 @@
         "knowledge_type": "source_based",
         "topic": "fraud_taxonomy",
         "title": "Account control versus instrument misuse",
-        "content": "Account takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.",
+        "content": "The Federal Reserve taxonomy distinguishes account takeover, where an unauthorized party gains account control and initiates payments without the authorized party's knowledge, from misuse of payment instruments or account information without gaining account control.",
         "source_pages": [
             3
         ],
@@ -704,7 +725,9 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Account access, account changes and payment initiator records are unavailable.",
+            "Behavioral anomalies cannot establish which fraud mechanism occurred."
         ],
         "keywords": [
             "account takeover",
@@ -739,9 +762,10 @@
         "source_id": "KB-006",
         "knowledge_type": "source_based",
         "topic": "fraud_taxonomy",
-        "title": "Compromised login credentials",
-        "content": "Unauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.",
+        "title": "Compromised credentials versus impersonation",
+        "content": "The Federal Reserve taxonomy distinguishes unauthorized acquisition of account login credentials from impersonation using other information sufficient to authenticate. These mechanisms appear in both unauthorized payment information modification and account takeover scenarios.",
         "source_pages": [
+            2,
             3
         ],
         "article_number": null,
@@ -750,7 +774,9 @@
         "applicability": "Fraud hypothesis",
         "limitations": [
             "Voluntary taxonomy; not a legal classification or liability determination.",
-            "Retrospective educational reference; not verified as applicable at the transaction date."
+            "Retrospective educational reference; not verified as applicable at the transaction date.",
+            "Credential compromise alone does not establish account takeover or unauthorized payment.",
+            "Login and authentication records are unavailable."
         ],
         "keywords": [
             "credentials",

@@ -1,0 +1,19 @@
+﻿evaluation_group,comparison,queries,improved,degraded,mixed,unchanged
+Overall - unfiltered,baseline_to_cleaned,33,4,3,0,26
+Overall - unfiltered,cleaned_to_semantic,33,6,2,0,25
+Overall - unfiltered,baseline_to_semantic,33,8,4,0,21
+source_based - unfiltered,baseline_to_cleaned,18,2,3,0,13
+source_based - unfiltered,cleaned_to_semantic,18,3,2,0,13
+source_based - unfiltered,baseline_to_semantic,18,4,4,0,10
+project_derived - unfiltered,baseline_to_cleaned,12,1,0,0,11
+project_derived - unfiltered,cleaned_to_semantic,12,1,0,0,11
+project_derived - unfiltered,baseline_to_semantic,12,2,0,0,10
+combined - unfiltered,baseline_to_cleaned,3,1,0,0,2
+combined - unfiltered,cleaned_to_semantic,3,2,0,0,1
+combined - unfiltered,baseline_to_semantic,3,2,0,0,1
+source_based - filtered,baseline_to_cleaned,21,3,3,0,15
+source_based - filtered,cleaned_to_semantic,21,5,2,0,14
+source_based - filtered,baseline_to_semantic,21,6,4,0,11
+project_derived - filtered,baseline_to_cleaned,15,0,0,0,15
+project_derived - filtered,cleaned_to_semantic,15,2,2,0,11
+project_derived - filtered,baseline_to_semantic,15,2,2,0,11

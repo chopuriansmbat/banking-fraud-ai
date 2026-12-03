@@ -1,0 +1,85 @@
+{
+  "input_sha256": "ef3d6a0af5eda90f63c9ce08fc96d8b4bcb1519a1206a7f07878db64ad133220",
+  "output_sha256": {
+    "development_queries.json": "6223d330bf5cf3b84f240ddc784caec217a497eb3f05cc1b7737b3987e65123c",
+    "holdout_queries.json": "aae40e6508661197682340fcede444ae3926760c6f82dc4f614f7afe25373761",
+    "evaluation_queries.json": "936f9528bd2a3fa7e91c01444ae848b490a91d9ecbecfd4d76bef00702ddc404"
+  },
+  "label_status": "proposed",
+  "label_completeness": "partial",
+  "holdout_type": "internal_model_assisted",
+  "group_counts": {
+    "development": {
+      "source_based": 39,
+      "project_derived": 25,
+      "combined": 12,
+      "out_of_domain": 8
+    },
+    "holdout": {
+      "source_based": 15,
+      "project_derived": 11,
+      "combined": 6,
+      "out_of_domain": 4
+    }
+  },
+  "difficulty_counts": {
+    "development": {
+      "easy": 23,
+      "medium": 37,
+      "hard": 24
+    },
+    "holdout": {
+      "easy": 6,
+      "medium": 12,
+      "hard": 18
+    }
+  },
+  "holdout_blocks": [
+    "BLOCK-037",
+    "BLOCK-038",
+    "BLOCK-039",
+    "BLOCK-040",
+    "BLOCK-051",
+    "BLOCK-052",
+    "BLOCK-055",
+    "BLOCK-059",
+    "BLOCK-063",
+    "BLOCK-068",
+    "BLOCK-070",
+    "BLOCK-071",
+    "BLOCK-076",
+    "BLOCK-078",
+    "BLOCK-080",
+    "BLOCK-082",
+    "BLOCK-092",
+    "BLOCK-096",
+    "BLOCK-098",
+    "BLOCK-099",
+    "BLOCK-107",
+    "BLOCK-112",
+    "BLOCK-113",
+    "BLOCK-114",
+    "BLOCK-116",
+    "REVISED-053",
+    "REVISED-062",
+    "REVISED-067",
+    "REVISED-073",
+    "REVISED-077",
+    "REVISED-079",
+    "REVISED-081",
+    "REVISED-091"
+  ],
+  "original_holdout_group_targets": {
+    "source_based": 16,
+    "project_derived": 11,
+    "combined": 5,
+    "out_of_domain": 4
+  },
+  "revised_holdout_group_targets": {
+    "source_based": 15,
+    "project_derived": 11,
+    "combined": 6,
+    "out_of_domain": 4
+  },
+  "group_target_revision_reason": "Preserve reviewed query blocks while maintaining the 84/36 split."
+}

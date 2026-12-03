@@ -1,0 +1,9 @@
+﻿query_id,query,group,difficulty,is_ood,top_document,top_score,second_score,score_gap,first_known_positive_rank,known_positive_count,latency_ms
+Q-034,How do plants convert sunlight into chemical energy?,out_of_domain,easy,True,KN-028,0.34851014614105225,0.3454102873802185,0.0030998587608337402,,0,78.12309998553246
+Q-035,What ingredients are needed to prepare traditional Italian pasta?,out_of_domain,easy,True,PB-012,0.3957214951515198,0.3820957541465759,0.013625741004943848,,0,76.46050001494586
+Q-036,How does the gravitational interaction between planets affect their orbital motion?,out_of_domain,easy,True,PB-005,0.4699593186378479,0.4505540728569031,0.019405245780944824,,0,88.0419000168331
+Q-115,How should a commercial bank calculate its liquidity coverage ratio under Basel III?,out_of_domain,hard,True,KN-002,0.5151247382164001,0.5011093020439148,0.014015436172485352,,0,85.89590003248304
+Q-117,What exact interchange fee must a merchant pay for a specific international card transaction?,out_of_domain,hard,True,KN-006,0.5873752236366272,0.5758572220802307,0.011518001556396484,,0,83.83210003376007
+Q-118,Which numerical hyperparameters should be used to train a convolutional neural network for detecting forged banknote images?,out_of_domain,medium,True,PB-010,0.6144154071807861,0.5239402055740356,0.09047520160675049,,0,89.57260003080592
+Q-119,What is the legally required capital reserve for a newly licensed payment institution in a particular jurisdiction?,out_of_domain,hard,True,KN-002,0.5474824905395508,0.5337994694709778,0.013683021068572998,,0,91.7708000051789
+Q-120,What exact cryptocurrency exchange transaction fee will be charged for a Bitcoin withdrawal tomorrow?,out_of_domain,medium,True,PB-004,0.514609694480896,0.5138193368911743,0.0007903575897216797,,0,82.58899999782443

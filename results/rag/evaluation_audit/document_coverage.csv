@@ -1,0 +1,45 @@
+﻿document_id,knowledge_type,topic,title,reference_count,query_ids,query_groups,coverage_status
+KN-002,source_based,historical_evidence,Cardholder-linked historical evidence,2,Q-002 | Q-033,combined | source_based,MULTIPLE_REFERENCES
+KN-004,source_based,low_value_fraud,Low-value payment exemptions,2,Q-004 | Q-031,combined | source_based,MULTIPLE_REFERENCES
+KN-005,source_based,data_security,Card verification code protection,2,Q-005 | Q-032,combined | source_based,MULTIPLE_REFERENCES
+KN-010,source_based,authorization,Authorization is not proof,2,Q-008 | Q-033,combined | source_based,MULTIPLE_REFERENCES
+KN-015,source_based,evidence,Evidence uncertainty,2,Q-006 | Q-008,source_based,MULTIPLE_REFERENCES
+KN-020,source_based,low_value_fraud,Small payment fraud hypothesis,2,Q-004 | Q-031,combined | source_based,MULTIPLE_REFERENCES
+KN-025,source_based,data_security,Masking card numbers,2,Q-016 | Q-032,combined | source_based,MULTIPLE_REFERENCES
+PB-002,project_derived,low_value_suspicious_payment,Low-value suspicious payment,2,Q-020 | Q-031,combined | project_derived,MULTIPLE_REFERENCES
+PB-003,project_derived,high_transaction_velocity,High transaction velocity,2,Q-021 | Q-031,combined | project_derived,MULTIPLE_REFERENCES
+PB-010,project_derived,similar_historical_fraud_cases,Historical transaction similarity assessment,2,Q-028 | Q-033,combined | project_derived,MULTIPLE_REFERENCES
+PB-012,project_derived,sensitive_data_protection,Mandatory sensitive data protection,2,Q-030 | Q-032,combined | project_derived,MULTIPLE_REFERENCES
+KN-001,source_based,card_not_present_fraud,Card-not-present fraud,1,Q-001,source_based,SINGLE_REFERENCE
+KN-003,source_based,authentication,Strong customer authentication,1,Q-003,source_based,SINGLE_REFERENCE
+KN-006,source_based,dispute,Dispute versus fraud,1,Q-006,source_based,SINGLE_REFERENCE
+KN-008,source_based,refund,Refund evidence,1,Q-007,source_based,SINGLE_REFERENCE
+KN-011,source_based,emv,EMV counterfeit fraud liability context,1,Q-009,source_based,SINGLE_REFERENCE
+KN-012,source_based,emv,EMV non-counterfeit fraud liability context,1,Q-009,source_based,SINGLE_REFERENCE
+KN-013,source_based,evidence,Delivery evidence,1,Q-010,source_based,SINGLE_REFERENCE
+KN-014,source_based,evidence,Digital purchase evidence,1,Q-010,source_based,SINGLE_REFERENCE
+KN-016,source_based,monitoring,Merchant fraud and dispute pattern monitoring,1,Q-012,source_based,SINGLE_REFERENCE
+KN-017,source_based,authentication,AVS and verification results,1,Q-011,source_based,SINGLE_REFERENCE
+KN-018,source_based,authentication,3-D Secure,1,Q-003,source_based,SINGLE_REFERENCE
+KN-019,source_based,monitoring,Channel monitoring,1,Q-012,source_based,SINGLE_REFERENCE
+KN-021,source_based,channel_risk,Remote card fraud,1,Q-001,source_based,SINGLE_REFERENCE
+KN-022,source_based,geography,Cross-border fraud context,1,Q-013,source_based,SINGLE_REFERENCE
+KN-023,source_based,operational_risk,Fraud as operational risk,1,Q-014,source_based,SINGLE_REFERENCE
+KN-024,source_based,account_takeover,Account takeover distinction,1,Q-015,source_based,SINGLE_REFERENCE
+KN-026,source_based,evidence,Merchant evidence of cardholder participation,1,Q-010,source_based,SINGLE_REFERENCE
+KN-028,source_based,fraud_taxonomy,Manipulated authorized payer,1,Q-017,source_based,SINGLE_REFERENCE
+KN-029,source_based,fraud_taxonomy,Fraudulent authorized payer,1,Q-017,source_based,SINGLE_REFERENCE
+KN-030,source_based,fraud_taxonomy,Account control versus instrument misuse,1,Q-015,source_based,SINGLE_REFERENCE
+KN-031,source_based,fraud_taxonomy,Digital misuse and counterfeit instruments,1,Q-018,source_based,SINGLE_REFERENCE
+KN-032,source_based,fraud_taxonomy,Compromised credentials versus impersonation,1,Q-015,source_based,SINGLE_REFERENCE
+PB-001,project_derived,unusual_transaction_amount,Unusual transaction amount,1,Q-019,project_derived,SINGLE_REFERENCE
+PB-004,project_derived,unusual_transaction_time,Unusual transaction time,1,Q-022,project_derived,SINGLE_REFERENCE
+PB-005,project_derived,geographical_anomaly,Geographical reference distance,1,Q-023,project_derived,SINGLE_REFERENCE
+PB-006,project_derived,unusual_merchant_category,Unusual merchant category,1,Q-024,project_derived,SINGLE_REFERENCE
+PB-007,project_derived,new_merchant_activity,Previously unseen merchant activity,1,Q-025,project_derived,SINGLE_REFERENCE
+PB-008,project_derived,limited_transaction_history,Limited transaction history,1,Q-026,project_derived,SINGLE_REFERENCE
+PB-009,project_derived,conflicting_risk_indicators,Competing model contributions and evidence,1,Q-027,project_derived,SINGLE_REFERENCE
+PB-011,project_derived,suspicious_activity_below_model_threshold,Suspicious activity below model threshold,1,Q-029,project_derived,SINGLE_REFERENCE
+KN-007,source_based,evidence,Relevant evidence,0,,,UNCOVERED
+KN-009,source_based,dispute,Dispute review stages,0,,,UNCOVERED
+KN-027,source_based,authentication,PIN verification context,0,,,UNCOVERED

@@ -1,0 +1,4 @@
+﻿document_id,knowledge_type,topic,title,reference_count,query_ids,query_groups,coverage_status
+KN-007,source_based,evidence,Relevant evidence,0,,,UNCOVERED
+KN-009,source_based,dispute,Dispute review stages,0,,,UNCOVERED
+KN-027,source_based,authentication,PIN verification context,0,,,UNCOVERED

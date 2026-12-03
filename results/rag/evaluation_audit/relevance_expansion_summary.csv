@@ -1,0 +1,9 @@
+﻿metric,value
+total_pairs,1584.0
+original_positive_labels,52.0
+proposed_assessments,75.0
+pending_assessments,1509.0
+proposed_positive_labels,71.0
+covered_documents,43.0
+coverage_pct,97.7273
+final_approved_assessments,0.0

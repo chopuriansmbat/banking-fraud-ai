@@ -1,0 +1,37 @@
+﻿query_id,group,query,word_count,character_count,relevant_count,relevant_ids,source_count,playbook_count
+Q-001,source_based,What risks arise when card details are used for purchases without the physical card being present?,16,98,2,KN-001 | KN-021,2,0
+Q-002,source_based,Can previous undisputed purchases linked to the same cardholder support a payment dispute investigation?,14,104,1,KN-002,1,0
+Q-003,source_based,How does strong customer authentication affect card payment fraud risk?,10,71,2,KN-003 | KN-018,2,0
+Q-004,source_based,Can exemptions from authentication requirements create opportunities for fraudulent small payments?,11,99,2,KN-004 | KN-020,2,0
+Q-005,source_based,Is it permitted to retain a customer's CVV after payment authorization?,11,71,1,KN-005,1,0
+Q-006,source_based,Does a customer disputing a card payment necessarily mean that fraud occurred?,12,78,2,KN-006 | KN-015,2,0
+Q-007,source_based,What documentation should be reviewed when a merchant has already returned money to a customer?,15,95,1,KN-008,1,0
+Q-008,source_based,Does approval of a payment by the card issuer prove that the genuine cardholder made the purchase?,17,98,2,KN-010 | KN-015,2,0
+Q-009,source_based,How should fraud involving counterfeit and non-counterfeit chip cards be distinguished?,11,87,2,KN-011 | KN-012,2,0
+Q-010,source_based,What evidence can demonstrate that physical goods or digital services were received by a customer?,15,98,3,KN-013 | KN-014 | KN-026,3,0
+Q-011,source_based,How can billing address checks and card verification results support payment investigations?,12,92,1,KN-017,1,0
+Q-012,source_based,What recurring patterns and payment channels should be monitored to identify emerging fraud trends?,14,99,2,KN-016 | KN-019,2,0
+Q-013,source_based,How does the geographical relationship between domestic and international payments affect fraud risk?,13,101,1,KN-022,1,0
+Q-014,source_based,Why should financial institutions consider payment fraud when assessing operational resilience?,11,95,1,KN-023,1,0
+Q-015,source_based,How can investigators distinguish unauthorized control of an existing customer account from misuse of payment credentials?,16,122,3,KN-024 | KN-030 | KN-032,3,0
+Q-016,source_based,How should payment card numbers be displayed in investigation documentation to reduce unnecessary exposure?,14,107,1,KN-025,1,0
+Q-017,source_based,What is the difference between a legitimate payer deceived into making a payment and a payer intentionally committing fraud?,19,124,2,KN-028 | KN-029,2,0
+Q-018,source_based,How should investigators distinguish digital payment instrument misuse from counterfeit payment instruments?,12,108,1,KN-031,1,0
+Q-019,project_derived,A customer spends substantially more than their usual purchase amount. What should the analyst examine?,15,103,1,PB-001,0,1
+Q-020,project_derived,A series of inexpensive purchases appears suspicious despite the small financial value of each payment. What should be checked?,19,127,1,PB-002,0,1
+Q-021,project_derived,Several card payments occur within a few minutes. How should the analyst examine this burst of activity?,17,104,1,PB-003,0,1
+Q-022,project_derived,"A purchase occurs at 3 AM, when the customer rarely makes payments. What should be investigated?",16,96,1,PB-004,0,1
+Q-023,project_derived,The merchant location is unusually far from the customer's registered location. What additional information is needed?,16,118,1,PB-005,0,1
+Q-024,project_derived,A customer suddenly makes purchases in a business sector that is uncommon in their spending history. How should this be reviewed?,21,129,1,PB-006,0,1
+Q-025,project_derived,The customer has no previous recorded purchases with this seller. What should the analyst verify?,15,97,1,PB-007,0,1
+Q-026,project_derived,Only a few previous payments are available for a customer. How reliable are comparisons with their normal spending behavior?,19,124,1,PB-008,0,1
+Q-027,project_derived,Some SHAP contributions increase the fraud score while others reduce it. How should the conflicting evidence be interpreted?,18,124,1,PB-009,0,1
+Q-028,project_derived,The nearest historical transactions include both fraudulent and legitimate examples. How should these comparisons be used?,16,122,1,PB-010,0,1
+Q-029,project_derived,A payment looks unusual but its model score remains below the configured decision boundary. What should the analyst do?,19,119,1,PB-011,0,1
+Q-030,project_derived,Which confidential customer information should be excluded or masked in an AI-generated investigation report?,14,109,1,PB-012,0,1
+Q-031,combined,"How should repeated suspicious small card payments be investigated, and what authentication exemptions may be relevant?",16,119,4,KN-004 | KN-020 | PB-002 | PB-003,2,2
+Q-032,combined,What precautions should an analyst take when handling card numbers and security codes in a fraud investigation report?,18,118,3,KN-005 | KN-025 | PB-012,2,1
+Q-033,combined,Can similar historical transactions from unrelated customers prove that the current cardholder authorized a disputed payment?,16,125,3,KN-002 | KN-010 | PB-010,2,1
+Q-034,out_of_domain,How do plants convert sunlight into chemical energy?,8,52,0,,0,0
+Q-035,out_of_domain,What ingredients are needed to prepare traditional Italian pasta?,9,65,0,,0,0
+Q-036,out_of_domain,How does the gravitational interaction between planets affect their orbital motion?,11,83,0,,0,0

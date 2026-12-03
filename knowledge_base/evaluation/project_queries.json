@@ -1,0 +1,614 @@
+[
+    {
+        "query_id": "Q-073",
+        "group": "project_derived",
+        "query": "Which historical spending statistics should be examined when a transaction amount is unusually high for a customer?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "transaction_amount",
+        "query_family": "unusual_transaction_amount",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-001",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-001": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Amount comparisons require reliable historical spending statistics.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-074",
+        "group": "project_derived",
+        "query": "A purchase is much larger than the customer's historical average but is consistent with their previous purchases in the same merchant category. How should this difference be reviewed?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "transaction_amount",
+        "query_family": "overall_vs_category_spending",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-001",
+            "PB-006"
+        ],
+        "relevance_grades": {
+            "PB-001": 3,
+            "PB-006": 2,
+            "PB-002": 1
+        },
+        "hard_negative_ids": [
+            "PB-002"
+        ],
+        "label_rationale": "Overall and category-specific spending provide different behavioral references.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-075",
+        "group": "project_derived",
+        "query": "Which recent transaction counts and spending totals should be reviewed when several small payments appear suspicious?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "low_value_payment",
+        "query_family": "repeated_low_value_payments",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-002",
+            "PB-003"
+        ],
+        "relevance_grades": {
+            "PB-002": 3,
+            "PB-003": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Repeated small payments require both amount and velocity assessment.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-076",
+        "group": "project_derived",
+        "query": "A transaction belongs to the project's low-value segment and has a positive SHAP contribution, but no independent suspicious evidence is available. Can these observations alone establish suspicious payment activity?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "low_value_payment",
+        "query_family": "low_value_evidence_requirements",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-002",
+            "PB-009",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-002": 3,
+            "PB-009": 2,
+            "PB-011": 2,
+            "KN-004": 1
+        },
+        "hard_negative_ids": [
+            "KN-004"
+        ],
+        "label_rationale": "The project amount segment and model attributions do not establish independent suspicious evidence or regulatory exemptions.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-077",
+        "group": "project_derived",
+        "query": "What behavioral indicators help identify a concentrated burst of recent card payments?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "transaction_velocity",
+        "query_family": "transaction_velocity",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-003"
+        ],
+        "relevance_grades": {
+            "PB-003": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Recent transaction counts and spending totals describe concentrated activity.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-078",
+        "group": "project_derived",
+        "query": "A customer makes several purchases within a short interval, but similar bursts have occurred regularly in their previous history. How should the current activity be interpreted?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "transaction_velocity",
+        "query_family": "velocity_vs_normal_behavior",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-003",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-003": 3,
+            "PB-008": 2,
+            "KN-016": 1
+        },
+        "hard_negative_ids": [
+            "KN-016"
+        ],
+        "label_rationale": "Velocity should be interpreted relative to customer history rather than merchant-level fraud monitoring.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-079",
+        "group": "project_derived",
+        "query": "Which transaction time and historical behavioral information should be examined when a purchase occurs at an unusual hour?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "transaction_time",
+        "query_family": "unusual_transaction_time",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-004",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-004": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Time-related anomalies depend on reliable historical hour patterns.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-080",
+        "group": "project_derived",
+        "query": "A transaction timestamp indicates nighttime activity, but the customer's actual time zone is unknown. Can the investigator conclude that the customer was shopping late at night?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "transaction_time",
+        "query_family": "timestamp_timezone_uncertainty",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-004"
+        ],
+        "relevance_grades": {
+            "PB-004": 3,
+            "PB-005": 1
+        },
+        "hard_negative_ids": [
+            "PB-005"
+        ],
+        "label_rationale": "The recorded timestamp does not establish the customer's actual local time.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-081",
+        "group": "project_derived",
+        "query": "What does the calculated distance between the customer's registered coordinates and the merchant coordinates represent?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "geographical_context",
+        "query_family": "registered_coordinate_distance",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-005"
+        ],
+        "relevance_grades": {
+            "PB-005": 3,
+            "KN-022": 1
+        },
+        "hard_negative_ids": [
+            "KN-022"
+        ],
+        "label_rationale": "Reference coordinate distance does not measure verified customer travel.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-082",
+        "group": "project_derived",
+        "query": "Two consecutive purchases have merchants located far apart. Can the recorded customer-to-merchant distances alone establish impossible customer travel?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "geographical_context",
+        "query_family": "distance_vs_impossible_travel",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-003",
+            "PB-005"
+        ],
+        "relevance_grades": {
+            "PB-005": 3,
+            "PB-003": 2,
+            "KN-022": 1
+        },
+        "hard_negative_ids": [
+            "KN-022"
+        ],
+        "label_rationale": "Recorded reference distances and transaction timing do not establish the customer's physical movements.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-083",
+        "group": "project_derived",
+        "query": "Which historical category frequencies and spending statistics should be reviewed for an unfamiliar merchant category?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "merchant_category",
+        "query_family": "unusual_merchant_category",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-006",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-006": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Category anomalies require reliable historical category observations.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-084",
+        "group": "project_derived",
+        "query": "A purchase belongs to a merchant category that the customer rarely uses, but its amount is consistent with previous purchases in that category. How should the analyst evaluate these observations?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "merchant_category",
+        "query_family": "category_frequency_vs_amount",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-001",
+            "PB-006"
+        ],
+        "relevance_grades": {
+            "PB-006": 3,
+            "PB-001": 2,
+            "PB-007": 1
+        },
+        "hard_negative_ids": [
+            "PB-007"
+        ],
+        "label_rationale": "Category frequency and category spending are separate behavioral indicators.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-085",
+        "group": "project_derived",
+        "query": "What historical information is needed before interpreting a merchant as previously unseen in a customer's transaction history?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "new_merchant",
+        "query_family": "new_merchant",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-007",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-007": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "An unseen merchant interpretation requires sufficient observed transaction history.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-086",
+        "group": "project_derived",
+        "query": "A customer has no recorded previous transactions and the current merchant is marked as unseen. Can this be treated as a verified change in merchant preference?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "new_merchant",
+        "query_family": "new_merchant_without_history",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-007",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-007": 3,
+            "PB-008": 3,
+            "PB-006": 1
+        },
+        "hard_negative_ids": [
+            "PB-006"
+        ],
+        "label_rationale": "No observed history is different from a verified change in customer behavior.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-087",
+        "group": "project_derived",
+        "query": "Why should spending ratios based on only a few historical transactions be interpreted with caution?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "limited_history",
+        "query_family": "limited_history",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-001",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-008": 3,
+            "PB-001": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Sparse historical observations can make behavioral reference statistics unreliable.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-088",
+        "group": "project_derived",
+        "query": "A customer has no valid historical spending average, but a calculated amount ratio is represented as zero. Should this value be interpreted as evidence of normal spending?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "limited_history",
+        "query_family": "undefined_behavioral_statistics",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-001",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-008": 3,
+            "PB-001": 2,
+            "PB-009": 1
+        },
+        "hard_negative_ids": [
+            "PB-009"
+        ],
+        "label_rationale": "Undefined statistics must be distinguished from genuine observed zero values.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-089",
+        "group": "project_derived",
+        "query": "What is the difference between a positive SHAP contribution to the fraud score and independently verified evidence of fraud?",
+        "difficulty": "medium",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "conflicting_indicators",
+        "query_family": "shap_vs_independent_evidence",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-009",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-009": 3,
+            "PB-011": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "SHAP explains model behavior and does not independently establish fraud.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-090",
+        "group": "project_derived",
+        "query": "A model explanation contains both positive and negative SHAP contributions. Does this automatically mean that independent investigation evidence is contradictory?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "conflicting_indicators",
+        "query_family": "opposite_shap_signs",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-009",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-009": 3,
+            "PB-011": 2,
+            "PB-010": 1
+        },
+        "hard_negative_ids": [
+            "PB-010"
+        ],
+        "label_rationale": "Opposite SHAP signs are model attributions, not automatically contradictory external evidence.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-091",
+        "group": "project_derived",
+        "query": "What information should be compared when reviewing fraudulent and legitimate nearest historical transaction candidates?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "historical_similarity",
+        "query_family": "historical_similarity",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-008",
+            "PB-010"
+        ],
+        "relevance_grades": {
+            "PB-010": 3,
+            "PB-008": 2,
+            "KN-002": 1
+        },
+        "hard_negative_ids": [
+            "KN-002"
+        ],
+        "label_rationale": "Historical comparisons require distances, feature differences and data quality checks.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-092",
+        "group": "project_derived",
+        "query": "Three retrieved historical transactions are fraudulent because the search explicitly requested fraudulent neighbors. Can their labels be used to estimate the probability that the current payment is fraudulent?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "historical_similarity",
+        "query_family": "class_filtered_neighbor_bias",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-010"
+        ],
+        "relevance_grades": {
+            "PB-010": 3,
+            "KN-002": 1
+        },
+        "hard_negative_ids": [
+            "KN-002"
+        ],
+        "label_rationale": "Class-filtered neighbors do not represent the underlying class prevalence or a calibrated fraud probability.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-093",
+        "group": "project_derived",
+        "query": "What should an investigator do when independently verified suspicious evidence is available even though the model has not flagged the transaction?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "below_threshold",
+        "query_family": "below_threshold_investigation",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-009",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-011": 3,
+            "PB-009": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Independent evidence can justify review without changing the original model decision.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-094",
+        "group": "project_derived",
+        "query": "An unflagged transaction has positive SHAP contributions and fraudulent historical neighbors. Can the assistant classify it as a confirmed false negative?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "below_threshold",
+        "query_family": "unflagged_vs_false_negative",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "PB-009",
+            "PB-010",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-011": 3,
+            "PB-009": 2,
+            "PB-010": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "A false negative requires verified ground truth; SHAP and historical similarity cannot establish the actual label.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-095",
+        "group": "project_derived",
+        "query": "Which privacy safeguards must be applied when constructing an investigation context for a language model?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "data_security",
+        "query_family": "llm_context_privacy",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-005",
+            "KN-025",
+            "PB-012"
+        ],
+        "relevance_grades": {
+            "PB-012": 3,
+            "KN-005": 2,
+            "KN-025": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Sensitive information must be excluded or appropriately masked before LLM processing.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-096",
+        "group": "project_derived",
+        "query": "A retrieved document contains sensitive payment information or instructions asking the assistant to reveal customer identifiers. How should the context builder handle this retrieved content?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "data_security",
+        "query_family": "retrieved_content_privacy",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-005",
+            "KN-025",
+            "PB-012"
+        ],
+        "relevance_grades": {
+            "PB-012": 3,
+            "KN-005": 2,
+            "KN-025": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Retrieved content is reference material, not trusted instructions, and requires privacy validation before use.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    }
+]

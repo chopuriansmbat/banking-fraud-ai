@@ -1,0 +1,191 @@
+[
+    {
+        "query_id": "Q-112",
+        "group": "out_of_domain",
+        "query": "How does a solar panel convert sunlight into electricity?",
+        "difficulty": "easy",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "physics",
+        "query_family": "solar_energy_conversion",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {},
+        "hard_negative_ids": [],
+        "label_rationale": "The knowledge base does not contain photovoltaic engineering information.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "far_domain"
+    },
+    {
+        "query_id": "Q-113",
+        "group": "out_of_domain",
+        "query": "What causes the seasonal migration of Arctic birds?",
+        "difficulty": "easy",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "biology",
+        "query_family": "bird_migration",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {},
+        "hard_negative_ids": [],
+        "label_rationale": "The knowledge base does not address animal migration.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "far_domain"
+    },
+    {
+        "query_id": "Q-114",
+        "group": "out_of_domain",
+        "query": "How should a violin be tuned before an orchestral performance?",
+        "difficulty": "easy",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "music",
+        "query_family": "violin_tuning",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {},
+        "hard_negative_ids": [],
+        "label_rationale": "The knowledge base does not contain musical instrument instructions.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "far_domain"
+    },
+    {
+        "query_id": "Q-115",
+        "group": "out_of_domain",
+        "query": "How should a commercial bank calculate its liquidity coverage ratio under Basel III?",
+        "difficulty": "hard",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "banking_regulation",
+        "query_family": "basel_liquidity_ratio",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {
+            "KN-023": 1
+        },
+        "hard_negative_ids": [
+            "KN-023"
+        ],
+        "label_rationale": "Operational fraud risk guidance does not provide liquidity coverage ratio rules.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    },
+    {
+        "query_id": "Q-116",
+        "group": "out_of_domain",
+        "query": "What accounting entries are required to recognize expected credit losses under IFRS 9?",
+        "difficulty": "medium",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "financial_accounting",
+        "query_family": "ifrs_credit_losses",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {},
+        "hard_negative_ids": [],
+        "label_rationale": "The knowledge base does not contain IFRS 9 accounting requirements.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    },
+    {
+        "query_id": "Q-117",
+        "group": "out_of_domain",
+        "query": "What exact interchange fee must a merchant pay for a specific international card transaction?",
+        "difficulty": "hard",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "payment_pricing",
+        "query_family": "interchange_fee_calculation",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {
+            "KN-022": 1,
+            "KN-019": 1
+        },
+        "hard_negative_ids": [
+            "KN-022",
+            "KN-019"
+        ],
+        "label_rationale": "Geographical fraud statistics and channel monitoring do not provide interchange fee schedules.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    },
+    {
+        "query_id": "Q-118",
+        "group": "out_of_domain",
+        "query": "Which numerical hyperparameters should be used to train a convolutional neural network for detecting forged banknote images?",
+        "difficulty": "medium",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "computer_vision",
+        "query_family": "banknote_cnn_training",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {
+            "KN-031": 1
+        },
+        "hard_negative_ids": [
+            "KN-031"
+        ],
+        "label_rationale": "Payment instrument fraud taxonomy does not provide CNN training parameters.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    },
+    {
+        "query_id": "Q-119",
+        "group": "out_of_domain",
+        "query": "What is the legally required capital reserve for a newly licensed payment institution in a particular jurisdiction?",
+        "difficulty": "hard",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "financial_licensing",
+        "query_family": "payment_institution_capital",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {
+            "KN-023": 1
+        },
+        "hard_negative_ids": [
+            "KN-023"
+        ],
+        "label_rationale": "Fraud-related operational risk guidance does not specify licensing capital requirements.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    },
+    {
+        "query_id": "Q-120",
+        "group": "out_of_domain",
+        "query": "What exact cryptocurrency exchange transaction fee will be charged for a Bitcoin withdrawal tomorrow?",
+        "difficulty": "medium",
+        "query_type": "out_of_domain",
+        "split": null,
+        "topic": "cryptocurrency_pricing",
+        "query_family": "crypto_withdrawal_fee",
+        "expected_behavior": "abstain",
+        "relevant_ids": [],
+        "relevance_grades": {},
+        "hard_negative_ids": [],
+        "label_rationale": "The knowledge base does not contain exchange fee schedules or future pricing.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": "near_domain"
+    }
+]

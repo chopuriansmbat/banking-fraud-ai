@@ -1,0 +1,140 @@
+{
+  "full_dataset": {
+    "queries": 120,
+    "in_domain_queries": 108,
+    "out_of_domain_queries": 12,
+    "query_families": 82,
+    "split_blocks": 69,
+    "group_counts": {
+      "source_based": 54,
+      "project_derived": 36,
+      "combined": 18,
+      "out_of_domain": 12
+    },
+    "difficulty_counts": {
+      "easy": 29,
+      "medium": 49,
+      "hard": 42
+    },
+    "total_query_document_pairs": 5280,
+    "assessed_pairs": 270,
+    "unassessed_pairs": 5010,
+    "assessment_coverage_percent": 5.1136,
+    "grade_distribution": {
+      "0": 0,
+      "1": 28,
+      "2": 90,
+      "3": 152
+    },
+    "positive_pairs": 242,
+    "covered_documents": 44,
+    "uncovered_documents": [],
+    "document_coverage_percent": 100.0,
+    "queries_with_hard_negatives": 27
+  },
+  "development": {
+    "queries": 84,
+    "in_domain_queries": 76,
+    "out_of_domain_queries": 8,
+    "query_families": 49,
+    "split_blocks": 36,
+    "group_counts": {
+      "source_based": 39,
+      "project_derived": 25,
+      "combined": 12,
+      "out_of_domain": 8
+    },
+    "difficulty_counts": {
+      "easy": 23,
+      "medium": 37,
+      "hard": 24
+    },
+    "total_query_document_pairs": 3696,
+    "assessed_pairs": 193,
+    "unassessed_pairs": 3503,
+    "assessment_coverage_percent": 5.2219,
+    "grade_distribution": {
+      "0": 0,
+      "1": 18,
+      "2": 66,
+      "3": 109
+    },
+    "positive_pairs": 175,
+    "covered_documents": 43,
+    "uncovered_documents": [
+      "KN-015"
+    ],
+    "document_coverage_percent": 97.7273,
+    "queries_with_hard_negatives": 17
+  },
+  "holdout": {
+    "queries": 36,
+    "in_domain_queries": 32,
+    "out_of_domain_queries": 4,
+    "query_families": 33,
+    "split_blocks": 33,
+    "group_counts": {
+      "source_based": 15,
+      "project_derived": 11,
+      "combined": 6,
+      "out_of_domain": 4
+    },
+    "difficulty_counts": {
+      "easy": 6,
+      "medium": 12,
+      "hard": 18
+    },
+    "total_query_document_pairs": 1584,
+    "assessed_pairs": 77,
+    "unassessed_pairs": 1507,
+    "assessment_coverage_percent": 4.8611,
+    "grade_distribution": {
+      "0": 0,
+      "1": 10,
+      "2": 24,
+      "3": 43
+    },
+    "positive_pairs": 67,
+    "covered_documents": 34,
+    "uncovered_documents": [
+      "KN-002",
+      "KN-003",
+      "KN-004",
+      "KN-011",
+      "KN-012",
+      "KN-017",
+      "KN-020",
+      "KN-023",
+      "KN-024",
+      "PB-007"
+    ],
+    "document_coverage_percent": 77.2727,
+    "queries_with_hard_negatives": 10
+  },
+  "label_status": "proposed",
+  "label_completeness": "partial",
+  "holdout_type": "internal_model_assisted",
+  "binary_relevance_threshold": 2,
+  "limitations": [
+    "Unassessed pairs are not confirmed negatives.",
+    "Relevance labels are not independently approved.",
+    "Family separation does not prove complete semantic independence.",
+    "Holdout must not be used for parameter selection.",
+    "Document coverage is not retrieval performance."
+  ],
+  "input_sha256": {
+    "knowledge_base\\evaluation\\frozen_split\\development_queries.json": "6223d330bf5cf3b84f240ddc784caec217a497eb3f05cc1b7737b3987e65123c",
+    "knowledge_base\\evaluation\\frozen_split\\holdout_queries.json": "aae40e6508661197682340fcede444ae3926760c6f82dc4f614f7afe25373761",
+    "knowledge_base\\evaluation\\frozen_split\\evaluation_queries.json": "936f9528bd2a3fa7e91c01444ae848b490a91d9ecbecfd4d76bef00702ddc404",
+    "knowledge_base\\evaluation\\frozen_split\\split_manifest.json": "ce58cc7eb622efc2413f0e486dc56b409dc831a81fefd06b6f542567b22bfc6a",
+    "knowledge_base\\processed\\knowledge_documents.json": "e7e69aa6567b77a00866bb519aded38ee0cede393dc720adfbea1ecd10d81217",
+    "results\\rag\\evaluation_audit\\query_revision\\revised_queries.json": "ef3d6a0af5eda90f63c9ce08fc96d8b4bcb1519a1206a7f07878db64ad133220",
+    "knowledge_base\\evaluation\\knowledge_evaluation.json": "96aa7b777ce84ad78fced7b44592329506fee0ce200c31bc2785e26b3e797974"
+  },
+  "validation": {
+    "status": "passed",
+    "total_checks": 1678,
+    "passed_checks": 1678,
+    "failed_checks": 0
+  }
+}

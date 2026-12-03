@@ -1,0 +1,419 @@
+[
+    {
+        "query_id": "Q-097",
+        "group": "combined",
+        "query": "A customer makes repeated small card payments within a short interval. How should the investigator assess the activity without assuming that authentication exemptions were applied?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "low_value_payment",
+        "query_family": "repeated_low_value_payments",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-004",
+            "KN-020",
+            "PB-002",
+            "PB-003"
+        ],
+        "relevance_grades": {
+            "PB-002": 3,
+            "PB-003": 3,
+            "KN-004": 3,
+            "KN-020": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Behavioral patterns and authentication exemption eligibility require separate assessment.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-098",
+        "group": "combined",
+        "query": "A transaction has an unusually large amount and was approved by the issuer. Does the approval eliminate the need to investigate the spending anomaly?",
+        "difficulty": "medium",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "transaction_amount",
+        "query_family": "amount_vs_authorization",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-010",
+            "PB-001",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-001": 3,
+            "KN-010": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Issuer authorization does not establish genuine cardholder participation or normal spending behavior.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-099",
+        "group": "combined",
+        "query": "Several payments occur within minutes for one customer. How does this individual behavioral pattern differ from merchant-level monitoring of fraud and dispute trends?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "transaction_velocity",
+        "query_family": "customer_vs_merchant_monitoring",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-016",
+            "KN-019",
+            "PB-003"
+        ],
+        "relevance_grades": {
+            "PB-003": 3,
+            "KN-016": 3,
+            "KN-019": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Individual transaction velocity and merchant-level fraud monitoring operate at different analytical levels.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-100",
+        "group": "combined",
+        "query": "A nighttime payment was made in a merchant category commonly associated with online shopping. Can these observations establish that the payment was remote?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "transaction_time",
+        "query_family": "time_category_vs_channel",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-001",
+            "KN-021",
+            "PB-004",
+            "PB-006"
+        ],
+        "relevance_grades": {
+            "PB-004": 3,
+            "PB-006": 3,
+            "KN-001": 2,
+            "KN-021": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Time and category are behavioral context, not verified payment channel information.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-101",
+        "group": "combined",
+        "query": "A transaction has a large distance between registered customer and merchant coordinates. Can published cross-border fraud statistics establish that this transaction was international?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "geographical_context",
+        "query_family": "distance_vs_cross_border",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-022",
+            "PB-005"
+        ],
+        "relevance_grades": {
+            "PB-005": 3,
+            "KN-022": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Reference coordinate distance cannot establish cross-border payment status.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-102",
+        "group": "combined",
+        "query": "A customer makes a purchase in an unfamiliar merchant category and later disputes the transaction. What should be examined before concluding that unauthorized fraud occurred?",
+        "difficulty": "medium",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "merchant_category",
+        "query_family": "category_and_dispute",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-006",
+            "KN-007",
+            "PB-006",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-006": 3,
+            "KN-006": 3,
+            "KN-007": 2,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "An unfamiliar category and a dispute do not independently establish fraud.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-103",
+        "group": "combined",
+        "query": "A customer has no previous recorded payments with a merchant. Can this absence of history establish whether the merchant has qualifying prior evidence under Visa CE3.0?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "new_merchant",
+        "query_family": "merchant_history_vs_ce3",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-002",
+            "PB-007",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-007": 3,
+            "PB-008": 2,
+            "KN-002": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Observed project history is not equivalent to verified CE3.0 evidence.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-104",
+        "group": "combined",
+        "query": "A customer has very limited transaction history. Can similar transactions from other customers replace the same-cardholder evidence required for a qualifying payment dispute response?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "limited_history",
+        "query_family": "historical_similarity_vs_identity",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-002",
+            "PB-008",
+            "PB-010"
+        ],
+        "relevance_grades": {
+            "PB-008": 3,
+            "PB-010": 3,
+            "KN-002": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Similarity across unrelated customers cannot replace verified cardholder linkage.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-105",
+        "group": "combined",
+        "query": "A model assigns positive SHAP contributions to a payment that was approved by the issuer. Can either observation establish who actually participated in the purchase?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "conflicting_indicators",
+        "query_family": "shap_and_authorization",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-010",
+            "PB-009"
+        ],
+        "relevance_grades": {
+            "PB-009": 3,
+            "KN-010": 3,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Model attribution and issuer approval do not independently prove participation.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-106",
+        "group": "combined",
+        "query": "A historical transaction has a legitimate dataset label and is highly similar to the disputed payment. Can it be treated as verified undisputed evidence under card network dispute rules?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "historical_similarity",
+        "query_family": "historical_label_vs_dispute_evidence",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-002",
+            "KN-007",
+            "PB-010"
+        ],
+        "relevance_grades": {
+            "PB-010": 3,
+            "KN-002": 3,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Synthetic historical labels do not establish verified dispute status or network eligibility.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-107",
+        "group": "combined",
+        "query": "An unflagged transaction is disputed because a purchased service was not provided. How should the investigator distinguish the model decision from the nature of the dispute?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "below_threshold",
+        "query_family": "below_threshold_fulfillment_dispute",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-006",
+            "KN-007",
+            "KN-014",
+            "PB-011"
+        ],
+        "relevance_grades": {
+            "PB-011": 3,
+            "KN-006": 3,
+            "KN-014": 2,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "A fulfillment dispute does not automatically establish fraud or a false-negative model prediction.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-108",
+        "group": "combined",
+        "query": "An investigation report contains a full card number and a stored card verification code. Which source-based and project privacy rules are relevant?",
+        "difficulty": "medium",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "data_security",
+        "query_family": "pan_cvv_report_privacy",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-005",
+            "KN-025",
+            "PB-012"
+        ],
+        "relevance_grades": {
+            "PB-012": 3,
+            "KN-005": 3,
+            "KN-025": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "CVV retention restrictions, PAN masking and project privacy controls are relevant.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-109",
+        "group": "combined",
+        "query": "A suspicious transaction is associated with a previously unseen merchant. Can this behavioral indicator establish that the customer's account was taken over?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "account_takeover",
+        "query_family": "merchant_novelty_vs_account_control",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-024",
+            "KN-030",
+            "PB-007",
+            "PB-008"
+        ],
+        "relevance_grades": {
+            "PB-007": 3,
+            "KN-024": 3,
+            "KN-030": 3,
+            "PB-008": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Merchant novelty does not establish unauthorized account access or control.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-110",
+        "group": "combined",
+        "query": "An analyst observes an unusually high transaction amount and suspects the customer was manipulated into making the payment. What additional evidence is required to support that interpretation?",
+        "difficulty": "hard",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "amount_vs_payer_manipulation",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-028",
+            "KN-029",
+            "PB-001",
+            "PB-009"
+        ],
+        "relevance_grades": {
+            "PB-001": 3,
+            "KN-028": 3,
+            "KN-029": 2,
+            "PB-009": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "An amount anomaly does not establish payer manipulation or fraudulent intent.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    },
+    {
+        "query_id": "Q-111",
+        "group": "combined",
+        "query": "A retrieved historical case and a merchant delivery receipt both appear to support a disputed transaction. Do these observations guarantee a successful dispute outcome?",
+        "difficulty": "medium",
+        "query_type": "multi_topic",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "similarity_and_dispute_outcome",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-013",
+            "KN-015",
+            "PB-010"
+        ],
+        "relevance_grades": {
+            "PB-010": 3,
+            "KN-013": 3,
+            "KN-015": 3,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Historical similarity and fulfillment evidence do not guarantee a successful dispute outcome.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new",
+        "ood_type": null
+    }
+]

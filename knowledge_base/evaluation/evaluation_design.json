@@ -1,0 +1,92 @@
+
+{
+    "dataset_name": "Fraud Investigation Retrieval Evaluation",
+    "version": "2.0",
+    "status": "design_proposed",
+    "knowledge_version": "retrieval-semantic-v1",
+    "target_queries": 120,
+    "original_queries": 36,
+    "new_queries": 84,
+    "target_document_coverage": 1.0,
+    "groups": {
+        "source_based": {
+            "original": 18,
+            "new": 36,
+            "total": 54,
+            "development": 38,
+            "holdout": 16
+        },
+        "project_derived": {
+            "original": 12,
+            "new": 24,
+            "total": 36,
+            "development": 25,
+            "holdout": 11
+        },
+        "combined": {
+            "original": 3,
+            "new": 15,
+            "total": 18,
+            "development": 13,
+            "holdout": 5
+        },
+        "out_of_domain": {
+            "original": 3,
+            "new": 9,
+            "total": 12,
+            "development": 8,
+            "holdout": 4
+        }
+    },
+    "difficulty_targets": {
+        "easy": 36,
+        "medium": 48,
+        "hard": 36
+    },
+    "split_targets": {
+        "development": 84,
+        "holdout": 36
+    },
+    "relevance_policy": {
+        "grades": {
+            "0": "irrelevant",
+            "1": "weak_relevance",
+            "2": "supporting_relevance",
+            "3": "direct_relevance"
+        },
+        "binary_relevance_minimum_grade": 2,
+        "unassessed_pairs_are_negative": false,
+        "label_completeness": "partial",
+        "independent_expert_validation": false
+    },
+    "query_types": [
+        "conceptual",
+        "scenario_based",
+        "comparative",
+        "multi_topic",
+        "boundary_case",
+        "out_of_domain"
+    ],
+    "expected_behaviors": [
+        "retrieve",
+        "abstain"
+    ],
+    "evaluation_rules": {
+        "preserve_original_dataset": true,
+        "original_queries_in_development_only": true,
+        "holdout_queries_must_be_new": true,
+        "prevent_exact_query_duplicates": true,
+        "prevent_query_family_split_leakage": true,
+        "freeze_holdout_before_optimization": true,
+        "allow_holdout_tuning": false,
+        "require_valid_document_ids": true,
+        "require_empty_positive_labels_for_ood": true,
+        "require_hard_negatives": true,
+        "require_near_domain_ood": true,
+        "report_unjudged_retrievals": true
+    },
+    "protected_files": {
+        "knowledge_evaluation.json": "96AA7B777CE84AD78FCED7B44592329506FEE0CE200C31BC2785E26B3E797974",
+        "knowledge_documents.json": "E7E69AA6567B77A00866BB519ADED38EE0CEDE393DC720ADFBEA1ECD10D81217"
+    }
+}

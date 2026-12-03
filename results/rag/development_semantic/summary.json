@@ -1,0 +1,51 @@
+{
+  "evaluation_split": "development",
+  "queries": 84,
+  "in_domain_queries": 76,
+  "ood_queries": 8,
+  "embedding_model": "BAAI/bge-base-en-v1.5",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "index_documents": 44,
+  "embedding_dimension": 768,
+  "binary_relevance_threshold": 2,
+  "ndcg_gain": "2**grade - 1",
+  "label_status": "proposed",
+  "label_completeness": "partial",
+  "holdout_evaluated": false,
+  "mean_ood_score_gap": 0.22210500350123963,
+  "strict_ood_score_separation": 0.0024470090866088867,
+  "incomplete_top5_queries": 32,
+  "latency": {
+    "mean_ms": 94.33407024092351,
+    "median_ms": 90.50280001247302,
+    "p95_ms": 116.68119000678416,
+    "max_ms": 132.07069999771193
+  },
+  "input_sha256": {
+    "knowledge_base\\evaluation\\frozen_split\\development_queries.json": "6223d330bf5cf3b84f240ddc784caec217a497eb3f05cc1b7737b3987e65123c",
+    "knowledge_base\\evaluation\\frozen_split\\split_manifest.json": "ce58cc7eb622efc2413f0e486dc56b409dc831a81fefd06b6f542567b22bfc6a",
+    "knowledge_base\\processed\\knowledge_documents.json": "e7e69aa6567b77a00866bb519aded38ee0cede393dc720adfbea1ecd10d81217",
+    "indexes\\knowledge\\config.json": "bf7b770171ab793f467868c376a3c1189c98c199576b9b038f0f587f4b5d4b53",
+    "indexes\\knowledge\\knowledge.faiss": "e9c7b6ca884b7bbfc83e5909a63c75b37abd28764c8134ddb5132d8c80b4e441",
+    "indexes\\knowledge\\metadata.json": "6353f7bb8af1af0b4674e216d2159f37902a2e80d543faa0e12d39c0028b8254"
+  },
+  "output_sha256": {
+    "full_rankings.csv": "a8c02f95135ad7e531bf6839b7e4368b9779b0115df7ccc02ad60cec711b3ce4",
+    "query_metrics.csv": "da2c2475f13ec3b612bd49f4050a73f22cd9d87d7557abc4eb1acd45c07e1191",
+    "query_summary.csv": "ace5c5e0ac9ce113d8acee71c99e6edfb315165ac1f5a739400f8f0c24be0528",
+    "aggregate_metrics.csv": "b0fb052b73a0d1a4fb981a3559f71973a73fdc72fda645fc751d563286bf6c35",
+    "metrics_by_group.csv": "977f2d94d5da0889cc40f0615773a4e331551cf4818c52d53c27a4a7157527a5",
+    "metrics_by_difficulty.csv": "5e0ea11d5a9ea95a8fcb03b528051dd87f3a2683bd4490e6f20f62974599d430",
+    "ood_scores.csv": "9f74894bfde8ad8f201023f9b14fd832728ac378e94da9ca0ba6693e5b99c725",
+    "score_distribution.csv": "7aeef6fd0a2ddd46332494827f49f0c9b31ef97ef523e237dafaa8e0e0ac271d",
+    "incomplete_top5.csv": "6392b5946df9ccbde317156fadb7f46dc0e8322a62ccd0477223ba1eb3f1c6d3"
+  },
+  "limitations": [
+    "Metrics are based on known proposed labels.",
+    "Unjudged documents are not confirmed negatives.",
+    "Known nDCG uses zero gain for unjudged documents.",
+    "Grade 1 receives weak graded gain.",
+    "No OOD rejection threshold was applied.",
+    "This is a development-only evaluation."
+  ]
+}

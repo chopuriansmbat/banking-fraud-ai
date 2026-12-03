@@ -1,0 +1,894 @@
+[
+    {
+        "query_id": "Q-037",
+        "group": "source_based",
+        "query": "Does submitting relevant supporting evidence guarantee a successful outcome in a card payment dispute?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "dispute_outcome",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-015"
+        ],
+        "relevance_grades": {
+            "KN-015": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Evidence does not guarantee dispute acceptance.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-038",
+        "group": "source_based",
+        "query": "What should an investigator consider when deciding whether documentation addresses the specific claim raised by a cardholder?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "claim_specific_evidence",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007"
+        ],
+        "relevance_grades": {
+            "KN-007": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Evidence must address the specific dispute claim.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-039",
+        "group": "source_based",
+        "query": "Why must dispute eligibility, submission timing and permitted documentation be checked before proceeding with a dispute response?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "dispute",
+        "query_family": "dispute_procedure",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-009"
+        ],
+        "relevance_grades": {
+            "KN-009": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Review depends on eligibility, timing and stage.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-040",
+        "group": "source_based",
+        "query": "How does verification of a PIN by the payment card chip differ from verification performed by the card issuer?",
+        "difficulty": "easy",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "authentication",
+        "query_family": "pin_verification",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-027"
+        ],
+        "relevance_grades": {
+            "KN-027": 3,
+            "KN-012": 1
+        },
+        "hard_negative_ids": [
+            "KN-012"
+        ],
+        "label_rationale": "KN-027 directly distinguishes online and offline PIN.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-041",
+        "group": "source_based",
+        "query": "A remote purchase was made using stolen card credentials. What authentication and customer linkage information should be examined?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "card_not_present_fraud",
+        "query_family": "remote_payment_risk",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-001",
+            "KN-017",
+            "KN-018"
+        ],
+        "relevance_grades": {
+            "KN-001": 3,
+            "KN-018": 2,
+            "KN-017": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Remote fraud review requires authentication and cardholder linkage evidence.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-042",
+        "group": "source_based",
+        "query": "Two earlier purchases resemble a disputed payment. What additional eligibility and timing conditions must be satisfied before using them under Visa Compelling Evidence 3.0?",
+        "difficulty": "hard",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "historical_evidence",
+        "query_family": "ce3_historical_evidence",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-002",
+            "KN-009"
+        ],
+        "relevance_grades": {
+            "KN-002": 3,
+            "KN-009": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Historical similarity alone does not establish CE3.0 eligibility.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-043",
+        "group": "source_based",
+        "query": "Can the fraud rates observed for authenticated and unauthenticated card payments establish whether a particular payment was fraudulent?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "authentication",
+        "query_family": "sca_fraud_risk",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-003"
+        ],
+        "relevance_grades": {
+            "KN-003": 3,
+            "KN-018": 1
+        },
+        "hard_negative_ids": [
+            "KN-018"
+        ],
+        "label_rationale": "Aggregate fraud observations do not establish individual transaction outcomes.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-044",
+        "group": "source_based",
+        "query": "What conditions beyond the amount of a payment must be considered when assessing eligibility for a European authentication exemption?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "low_value_fraud",
+        "query_family": "sca_exemption_conditions",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-004"
+        ],
+        "relevance_grades": {
+            "KN-004": 3,
+            "KN-020": 1
+        },
+        "hard_negative_ids": [
+            "KN-020"
+        ],
+        "label_rationale": "Exemption eligibility depends on multiple conditions, not amount alone.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-045",
+        "group": "source_based",
+        "query": "Does encrypting a stored card verification code make its retention permissible after payment authorization?",
+        "difficulty": "medium",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "data_security",
+        "query_family": "cvv_retention",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-005"
+        ],
+        "relevance_grades": {
+            "KN-005": 3,
+            "KN-025": 1
+        },
+        "hard_negative_ids": [
+            "KN-025"
+        ],
+        "label_rationale": "Encryption does not remove the CVV retention prohibition.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-046",
+        "group": "source_based",
+        "query": "A customer recognizes a merchant but disputes a purchase because the goods were not delivered. Why should the dispute not automatically be classified as unauthorized payment fraud?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "dispute",
+        "query_family": "dispute_vs_fraud",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-006",
+            "KN-007",
+            "KN-013"
+        ],
+        "relevance_grades": {
+            "KN-006": 3,
+            "KN-007": 2,
+            "KN-013": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Fulfillment disputes are not necessarily unauthorized payment fraud.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-047",
+        "group": "source_based",
+        "query": "Which records can establish a connection between a disputed purchase and a refund issued by the merchant?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "refund",
+        "query_family": "refund_evidence",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-008",
+            "KN-009"
+        ],
+        "relevance_grades": {
+            "KN-008": 3,
+            "KN-009": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Refund documentation must link the refund to the original transaction.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-048",
+        "group": "source_based",
+        "query": "An issuer approved a card payment, but the customer denies participating in the purchase. What evidence is still necessary?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "authorization",
+        "query_family": "authorization_vs_participation",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-010",
+            "KN-017",
+            "KN-026"
+        ],
+        "relevance_grades": {
+            "KN-010": 3,
+            "KN-007": 2,
+            "KN-017": 2,
+            "KN-026": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Authorization alone does not prove cardholder participation.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-049",
+        "group": "source_based",
+        "query": "Why can a counterfeit card-present payment involving an improperly read chip remain subject to a fraud dispute despite authorization?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "emv",
+        "query_family": "emv_counterfeit",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-010",
+            "KN-011"
+        ],
+        "relevance_grades": {
+            "KN-011": 3,
+            "KN-010": 2,
+            "KN-012": 1
+        },
+        "hard_negative_ids": [
+            "KN-012"
+        ],
+        "label_rationale": "Authorization does not remove applicable counterfeit dispute conditions.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-050",
+        "group": "source_based",
+        "query": "What distinguishes unauthorized use of a genuine PIN-preferring chip card from a counterfeit chip card dispute?",
+        "difficulty": "medium",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "emv",
+        "query_family": "emv_fraud_distinction",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-011",
+            "KN-012",
+            "KN-027"
+        ],
+        "relevance_grades": {
+            "KN-012": 3,
+            "KN-011": 3,
+            "KN-027": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Genuine card misuse and counterfeit card fraud have distinct conditions.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-051",
+        "group": "source_based",
+        "query": "A merchant provides a delivery receipt. Why is delivery to an address insufficient on its own to establish cardholder authorization?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "delivery_linkage",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-013",
+            "KN-026"
+        ],
+        "relevance_grades": {
+            "KN-013": 3,
+            "KN-007": 2,
+            "KN-026": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Delivery records require appropriate linkage to the purchase and cardholder.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-052",
+        "group": "source_based",
+        "query": "What customer profile, service access and device records may support the review of a disputed digital subscription purchase?",
+        "difficulty": "medium",
+        "query_type": "scenario_based",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "digital_fulfillment",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-014",
+            "KN-026"
+        ],
+        "relevance_grades": {
+            "KN-014": 3,
+            "KN-026": 2,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Digital fulfillment review can use verified profile and service access records.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-053",
+        "group": "source_based",
+        "query": "Which merchant-level changes in transaction volume and repeated disputes may indicate a need for stronger fraud prevention controls?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "monitoring",
+        "query_family": "merchant_fraud_monitoring",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-016",
+            "KN-019"
+        ],
+        "relevance_grades": {
+            "KN-016": 3,
+            "KN-019": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Merchant monitoring identifies recurring fraud and dispute exposure.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-054",
+        "group": "source_based",
+        "query": "Why should address verification and card verification results be interpreted in the context of market and implementation support?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "authentication",
+        "query_family": "avs_verification",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-017"
+        ],
+        "relevance_grades": {
+            "KN-017": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Verification usefulness depends on implementation and market support.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-055",
+        "group": "source_based",
+        "query": "Does using Visa Secure automatically establish that a merchant qualifies for protection against every fraud dispute?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "authentication",
+        "query_family": "visa_secure_eligibility",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-018"
+        ],
+        "relevance_grades": {
+            "KN-018": 3,
+            "KN-003": 1
+        },
+        "hard_negative_ids": [
+            "KN-003"
+        ],
+        "label_rationale": "Protection depends on qualifying processing and authentication data.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-056",
+        "group": "source_based",
+        "query": "How can grouping disputes by sales channel and dispute reason help identify recurring merchant operational problems?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "monitoring",
+        "query_family": "channel_monitoring",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-016",
+            "KN-019"
+        ],
+        "relevance_grades": {
+            "KN-019": 3,
+            "KN-016": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Channel-level dispute tracking supports operational monitoring.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-057",
+        "group": "source_based",
+        "query": "Why might small payment authentication exemptions be considered a possible fraud mechanism rather than proof of fraud?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "low_value_fraud",
+        "query_family": "low_value_fraud_hypothesis",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-004",
+            "KN-020"
+        ],
+        "relevance_grades": {
+            "KN-020": 3,
+            "KN-004": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "The reported mechanism is a hypothesis and requires independent verification.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-058",
+        "group": "source_based",
+        "query": "What difference between remote and non-remote card payments was observed in the reported distribution of card fraud?",
+        "difficulty": "easy",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "channel_risk",
+        "query_family": "remote_payment_risk",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-001",
+            "KN-021"
+        ],
+        "relevance_grades": {
+            "KN-021": 3,
+            "KN-001": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Reported card fraud predominantly involved remote payments.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-059",
+        "group": "source_based",
+        "query": "Can the distance between a merchant and a customer's registered coordinates establish that the payment involved a counterparty outside the EEA?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "geography",
+        "query_family": "distance_vs_cross_border",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-022",
+            "PB-005"
+        ],
+        "relevance_grades": {
+            "KN-022": 3,
+            "PB-005": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Merchant distance is not verified cross-border payment status.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-060",
+        "group": "source_based",
+        "query": "Which reported fraud drivers contribute to banks treating payment fraud as an important operational risk?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "operational_risk",
+        "query_family": "fraud_operational_risk",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-023",
+            "KN-028",
+            "KN-032"
+        ],
+        "relevance_grades": {
+            "KN-023": 3,
+            "KN-028": 2,
+            "KN-032": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Credential compromise and social engineering are reported operational risk drivers.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-061",
+        "group": "source_based",
+        "query": "Why does unauthorized use of a lost payment card not necessarily demonstrate that an existing customer account was taken over?",
+        "difficulty": "medium",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "account_takeover",
+        "query_family": "account_control_distinction",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-024",
+            "KN-030"
+        ],
+        "relevance_grades": {
+            "KN-024": 3,
+            "KN-030": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Account takeover requires unauthorized account access or control.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-062",
+        "group": "source_based",
+        "query": "How many final PAN digits does the cited Mastercard guidance recommend displaying in supporting dispute documentation?",
+        "difficulty": "easy",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "data_security",
+        "query_family": "pan_masking",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-025"
+        ],
+        "relevance_grades": {
+            "KN-025": 3,
+            "KN-005": 1
+        },
+        "hard_negative_ids": [
+            "KN-005"
+        ],
+        "label_rationale": "The guidance recommends displaying only the final four PAN digits.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-063",
+        "group": "source_based",
+        "query": "What merchant records may support an eligible Mastercard remote transaction second-presentment response concerning cardholder participation?",
+        "difficulty": "medium",
+        "query_type": "conceptual",
+        "split": null,
+        "topic": "evidence",
+        "query_family": "mastercard_second_presentment",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-007",
+            "KN-026"
+        ],
+        "relevance_grades": {
+            "KN-026": 3,
+            "KN-007": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Relevant merchant records depend on the applicable dispute scenario.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-064",
+        "group": "source_based",
+        "query": "A legitimate account holder is deceived into initiating a payment. How should this situation be distinguished from intentional fraud by an authorized payer?",
+        "difficulty": "medium",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "authorized_payer_distinction",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-028",
+            "KN-029"
+        ],
+        "relevance_grades": {
+            "KN-028": 3,
+            "KN-029": 3
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Manipulation and deliberate fraudulent intent are distinct mechanisms.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-065",
+        "group": "source_based",
+        "query": "Can a payment be fraudulent even when the person initiating it is entitled to use the payment account?",
+        "difficulty": "medium",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "fraudulent_authorized_payer",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-028",
+            "KN-029"
+        ],
+        "relevance_grades": {
+            "KN-029": 3,
+            "KN-028": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "An authorized initiator may act fraudulently or be manipulated into making a payment.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-066",
+        "group": "source_based",
+        "query": "An unauthorized person initiates a payment using valid account information without gaining control of the account. How does this differ from account takeover?",
+        "difficulty": "hard",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "account_control_distinction",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-024",
+            "KN-030",
+            "KN-031"
+        ],
+        "relevance_grades": {
+            "KN-030": 3,
+            "KN-024": 2,
+            "KN-031": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Instrument misuse does not necessarily involve account control.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-067",
+        "group": "source_based",
+        "query": "How does the unauthorized electronic use of genuine payment information differ from creating an imitation physical payment instrument?",
+        "difficulty": "easy",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "digital_vs_counterfeit",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-011",
+            "KN-031"
+        ],
+        "relevance_grades": {
+            "KN-031": 3,
+            "KN-011": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "The taxonomy distinguishes digital misuse from physical instrument imitation.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-068",
+        "group": "source_based",
+        "query": "What distinguishes unauthorized acquisition of login credentials from impersonation using other authentication information?",
+        "difficulty": "medium",
+        "query_type": "comparative",
+        "split": null,
+        "topic": "fraud_taxonomy",
+        "query_family": "credential_vs_impersonation",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-032"
+        ],
+        "relevance_grades": {
+            "KN-032": 3,
+            "KN-030": 1
+        },
+        "hard_negative_ids": [
+            "KN-030"
+        ],
+        "label_rationale": "Credential acquisition and impersonation are distinct authentication mechanisms.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-069",
+        "group": "source_based",
+        "query": "Can an investigator assume that a payment was exempt from strong customer authentication solely because its amount was small?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "low_value_fraud",
+        "query_family": "sca_exemption_conditions",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-004",
+            "KN-020"
+        ],
+        "relevance_grades": {
+            "KN-004": 3,
+            "KN-020": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Small amount alone cannot establish authentication exemption eligibility.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-070",
+        "group": "source_based",
+        "query": "Does a merchant's successful refund establish that the original payment was fraudulent?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "refund",
+        "query_family": "refund_vs_fraud",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-006",
+            "KN-008"
+        ],
+        "relevance_grades": {
+            "KN-008": 3,
+            "KN-006": 2,
+            "KN-015": 1
+        },
+        "hard_negative_ids": [
+            "KN-015"
+        ],
+        "label_rationale": "A refund does not determine the fraud status of the original transaction.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-071",
+        "group": "source_based",
+        "query": "Can a merchant category label be treated as verified evidence that a card payment was made remotely?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "channel_risk",
+        "query_family": "category_vs_channel",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-021",
+            "PB-006"
+        ],
+        "relevance_grades": {
+            "KN-021": 3,
+            "PB-006": 2,
+            "KN-019": 1
+        },
+        "hard_negative_ids": [
+            "KN-019"
+        ],
+        "label_rationale": "Merchant category does not establish the actual payment channel.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    },
+    {
+        "query_id": "Q-072",
+        "group": "source_based",
+        "query": "Does evidence that login credentials were compromised establish that an attacker successfully gained account control and initiated an unauthorized payment?",
+        "difficulty": "hard",
+        "query_type": "boundary_case",
+        "split": null,
+        "topic": "account_takeover",
+        "query_family": "credential_compromise_vs_control",
+        "expected_behavior": "retrieve",
+        "relevant_ids": [
+            "KN-024",
+            "KN-030",
+            "KN-032"
+        ],
+        "relevance_grades": {
+            "KN-032": 3,
+            "KN-030": 2,
+            "KN-024": 2
+        },
+        "hard_negative_ids": [],
+        "label_rationale": "Credential compromise alone does not establish successful account takeover.",
+        "label_status": "proposed",
+        "label_completeness": "partial",
+        "origin": "new"
+    }
+]

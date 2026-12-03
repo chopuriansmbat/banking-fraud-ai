@@ -1,0 +1,2426 @@
+[
+  {
+    "query_id": "Q-001",
+    "group": "source_based",
+    "query": "What risks arise when card details are used for purchases without the physical card being present?",
+    "relevant_ids": [
+      "KN-001",
+      "KN-021"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-001",
+      "KN-021"
+    ],
+    "relevance_grades": {
+      "KN-001": 3,
+      "KN-021": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "remote_payment_risk",
+    "difficulty": "easy",
+    "topic": "card_not_present_fraud",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-001",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-001"
+  },
+  {
+    "query_id": "Q-002",
+    "group": "source_based",
+    "query": "Can previous undisputed purchases linked to the same cardholder support a payment dispute investigation?",
+    "relevant_ids": [
+      "KN-002",
+      "KN-007"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-002"
+    ],
+    "relevance_grades": {
+      "KN-002": 3,
+      "KN-007": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "ce3_historical_evidence",
+    "difficulty": "medium",
+    "topic": "historical_evidence",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-002",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-003",
+    "group": "source_based",
+    "query": "How does strong customer authentication affect card payment fraud risk?",
+    "relevant_ids": [
+      "KN-003",
+      "KN-004",
+      "KN-018",
+      "KN-020"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-003",
+      "KN-018"
+    ],
+    "relevance_grades": {
+      "KN-003": 3,
+      "KN-004": 2,
+      "KN-018": 2,
+      "KN-020": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "sca_fraud_risk",
+    "difficulty": "easy",
+    "topic": "authentication",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-003",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-003"
+  },
+  {
+    "query_id": "Q-004",
+    "group": "source_based",
+    "query": "Can exemptions from authentication requirements create opportunities for fraudulent small payments?",
+    "relevant_ids": [
+      "KN-004",
+      "KN-020"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-004",
+      "KN-020"
+    ],
+    "relevance_grades": {
+      "KN-004": 3,
+      "KN-020": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "low_value_fraud_hypothesis",
+    "difficulty": "medium",
+    "topic": "low_value_fraud",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-004",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-005",
+    "group": "source_based",
+    "query": "Is it permitted to retain a customer's CVV after payment authorization?",
+    "relevant_ids": [
+      "KN-005"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-005"
+    ],
+    "relevance_grades": {
+      "KN-005": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "cvv_retention",
+    "difficulty": "easy",
+    "topic": "data_security",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-005",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-006",
+    "group": "source_based",
+    "query": "Does a customer disputing a card payment necessarily mean that fraud occurred?",
+    "relevant_ids": [
+      "KN-006",
+      "KN-007"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-006",
+      "KN-015"
+    ],
+    "relevance_grades": {
+      "KN-006": 3,
+      "KN-007": 2,
+      "KN-015": 1
+    },
+    "hard_negative_ids": [
+      "KN-015"
+    ],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "dispute_vs_fraud",
+    "difficulty": "easy",
+    "topic": "dispute",
+    "query_type": "boundary_case",
+    "previous_split_block": "BLOCK-006",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-006"
+  },
+  {
+    "query_id": "Q-007",
+    "group": "source_based",
+    "query": "What documentation should be reviewed when a merchant has already returned money to a customer?",
+    "relevant_ids": [
+      "KN-008",
+      "KN-009"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-008"
+    ],
+    "relevance_grades": {
+      "KN-008": 3,
+      "KN-009": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "refund_evidence",
+    "difficulty": "easy",
+    "topic": "refund",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-007",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-007"
+  },
+  {
+    "query_id": "Q-008",
+    "group": "source_based",
+    "query": "Does approval of a payment by the card issuer prove that the genuine cardholder made the purchase?",
+    "relevant_ids": [
+      "KN-010",
+      "KN-011",
+      "KN-017"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-010",
+      "KN-015"
+    ],
+    "relevance_grades": {
+      "KN-010": 3,
+      "KN-011": 2,
+      "KN-015": 1,
+      "KN-017": 2
+    },
+    "hard_negative_ids": [
+      "KN-015"
+    ],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "authorization_vs_participation",
+    "difficulty": "medium",
+    "topic": "authorization",
+    "query_type": "boundary_case",
+    "previous_split_block": "BLOCK-008",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-008"
+  },
+  {
+    "query_id": "Q-009",
+    "group": "source_based",
+    "query": "How should fraud involving counterfeit and non-counterfeit chip cards be distinguished?",
+    "relevant_ids": [
+      "KN-011",
+      "KN-012",
+      "KN-027",
+      "KN-031"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-011",
+      "KN-012"
+    ],
+    "relevance_grades": {
+      "KN-011": 3,
+      "KN-012": 3,
+      "KN-027": 2,
+      "KN-031": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "emv_fraud_distinction",
+    "difficulty": "medium",
+    "topic": "emv",
+    "query_type": "comparative",
+    "previous_split_block": "BLOCK-009",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-009"
+  },
+  {
+    "query_id": "Q-010",
+    "group": "source_based",
+    "query": "What evidence can demonstrate that physical goods or digital services were received by a customer?",
+    "relevant_ids": [
+      "KN-007",
+      "KN-013",
+      "KN-014",
+      "KN-026"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-013",
+      "KN-014",
+      "KN-026"
+    ],
+    "relevance_grades": {
+      "KN-007": 2,
+      "KN-013": 3,
+      "KN-014": 3,
+      "KN-026": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "fulfillment_evidence",
+    "difficulty": "medium",
+    "topic": "evidence",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-010",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-010"
+  },
+  {
+    "query_id": "Q-011",
+    "group": "source_based",
+    "query": "How can billing address checks and card verification results support payment investigations?",
+    "relevant_ids": [
+      "KN-017"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-017"
+    ],
+    "relevance_grades": {
+      "KN-017": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "avs_verification",
+    "difficulty": "easy",
+    "topic": "authentication",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-011",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-011"
+  },
+  {
+    "query_id": "Q-012",
+    "group": "source_based",
+    "query": "What recurring patterns and payment channels should be monitored to identify emerging fraud trends?",
+    "relevant_ids": [
+      "KN-016",
+      "KN-019"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-016",
+      "KN-019"
+    ],
+    "relevance_grades": {
+      "KN-016": 3,
+      "KN-019": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "merchant_fraud_monitoring",
+    "difficulty": "easy",
+    "topic": "monitoring",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-012",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-012"
+  },
+  {
+    "query_id": "Q-013",
+    "group": "source_based",
+    "query": "How does the geographical relationship between domestic and international payments affect fraud risk?",
+    "relevant_ids": [
+      "KN-022"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-022"
+    ],
+    "relevance_grades": {
+      "KN-022": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "cross_border_fraud_risk",
+    "difficulty": "medium",
+    "topic": "geography",
+    "query_type": "comparative",
+    "previous_split_block": "BLOCK-013",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-013"
+  },
+  {
+    "query_id": "Q-014",
+    "group": "source_based",
+    "query": "Why should financial institutions consider payment fraud when assessing operational resilience?",
+    "relevant_ids": [
+      "KN-023"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-023"
+    ],
+    "relevance_grades": {
+      "KN-023": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "fraud_operational_risk",
+    "difficulty": "easy",
+    "topic": "operational_risk",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-014",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-014"
+  },
+  {
+    "query_id": "Q-015",
+    "group": "source_based",
+    "query": "How can investigators distinguish unauthorized control of an existing customer account from misuse of payment credentials?",
+    "relevant_ids": [
+      "KN-024",
+      "KN-030",
+      "KN-031",
+      "KN-032"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-024",
+      "KN-030",
+      "KN-032"
+    ],
+    "relevance_grades": {
+      "KN-024": 3,
+      "KN-030": 3,
+      "KN-031": 2,
+      "KN-032": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "account_control_distinction",
+    "difficulty": "medium",
+    "topic": "account_takeover",
+    "query_type": "comparative",
+    "previous_split_block": "BLOCK-015",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-015"
+  },
+  {
+    "query_id": "Q-016",
+    "group": "source_based",
+    "query": "How should payment card numbers be displayed in investigation documentation to reduce unnecessary exposure?",
+    "relevant_ids": [
+      "KN-025",
+      "PB-012"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-025"
+    ],
+    "relevance_grades": {
+      "KN-025": 3,
+      "PB-012": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "pan_masking",
+    "difficulty": "easy",
+    "topic": "data_security",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-005",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-017",
+    "group": "source_based",
+    "query": "What is the difference between a legitimate payer deceived into making a payment and a payer intentionally committing fraud?",
+    "relevant_ids": [
+      "KN-028",
+      "KN-029"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-028",
+      "KN-029"
+    ],
+    "relevance_grades": {
+      "KN-028": 3,
+      "KN-029": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "authorized_payer_distinction",
+    "difficulty": "medium",
+    "topic": "fraud_taxonomy",
+    "query_type": "comparative",
+    "previous_split_block": "BLOCK-017",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-017"
+  },
+  {
+    "query_id": "Q-018",
+    "group": "source_based",
+    "query": "How should investigators distinguish digital payment instrument misuse from counterfeit payment instruments?",
+    "relevant_ids": [
+      "KN-031"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-031"
+    ],
+    "relevance_grades": {
+      "KN-031": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "digital_vs_counterfeit",
+    "difficulty": "medium",
+    "topic": "fraud_taxonomy",
+    "query_type": "comparative",
+    "previous_split_block": "BLOCK-018",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-018"
+  },
+  {
+    "query_id": "Q-019",
+    "group": "project_derived",
+    "query": "A customer spends substantially more than their usual purchase amount. What should the analyst examine?",
+    "relevant_ids": [
+      "PB-001",
+      "PB-008"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-001"
+    ],
+    "relevance_grades": {
+      "PB-001": 3,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "unusual_transaction_amount",
+    "difficulty": "easy",
+    "topic": "transaction_amount",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-019",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-019"
+  },
+  {
+    "query_id": "Q-020",
+    "group": "project_derived",
+    "query": "A series of inexpensive purchases appears suspicious despite the small financial value of each payment. What should be checked?",
+    "relevant_ids": [
+      "PB-002",
+      "PB-003"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-002"
+    ],
+    "relevance_grades": {
+      "PB-002": 3,
+      "PB-003": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "repeated_low_value_payments",
+    "difficulty": "medium",
+    "topic": "low_value_payment",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-004",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-021",
+    "group": "project_derived",
+    "query": "Several card payments occur within a few minutes. How should the analyst examine this burst of activity?",
+    "relevant_ids": [
+      "PB-003"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-003"
+    ],
+    "relevance_grades": {
+      "PB-003": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "transaction_velocity",
+    "difficulty": "easy",
+    "topic": "transaction_velocity",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-021",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-021"
+  },
+  {
+    "query_id": "Q-022",
+    "group": "project_derived",
+    "query": "A purchase occurs at 3 AM, when the customer rarely makes payments. What should be investigated?",
+    "relevant_ids": [
+      "PB-004"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-004"
+    ],
+    "relevance_grades": {
+      "PB-004": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "unusual_transaction_time",
+    "difficulty": "easy",
+    "topic": "transaction_time",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-022",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-022"
+  },
+  {
+    "query_id": "Q-023",
+    "group": "project_derived",
+    "query": "The merchant location is unusually far from the customer's registered location. What additional information is needed?",
+    "relevant_ids": [
+      "PB-005"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-005"
+    ],
+    "relevance_grades": {
+      "KN-022": 1,
+      "PB-005": 3
+    },
+    "hard_negative_ids": [
+      "KN-022"
+    ],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "registered_coordinate_distance",
+    "difficulty": "medium",
+    "topic": "geographical_context",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-023",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-023"
+  },
+  {
+    "query_id": "Q-024",
+    "group": "project_derived",
+    "query": "A customer suddenly makes purchases in a business sector that is uncommon in their spending history. How should this be reviewed?",
+    "relevant_ids": [
+      "PB-001",
+      "PB-006"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-006"
+    ],
+    "relevance_grades": {
+      "PB-001": 2,
+      "PB-006": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "unusual_merchant_category",
+    "difficulty": "medium",
+    "topic": "merchant_category",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-019",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-019"
+  },
+  {
+    "query_id": "Q-025",
+    "group": "project_derived",
+    "query": "The customer has no previous recorded purchases with this seller. What should the analyst verify?",
+    "relevant_ids": [
+      "PB-007",
+      "PB-008"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-007"
+    ],
+    "relevance_grades": {
+      "PB-007": 3,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "new_merchant",
+    "difficulty": "easy",
+    "topic": "new_merchant",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-025",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-025"
+  },
+  {
+    "query_id": "Q-026",
+    "group": "project_derived",
+    "query": "Only a few previous payments are available for a customer. How reliable are comparisons with their normal spending behavior?",
+    "relevant_ids": [
+      "PB-001",
+      "PB-007",
+      "PB-008"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-001": 2,
+      "PB-007": 2,
+      "PB-008": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "limited_history",
+    "difficulty": "medium",
+    "topic": "limited_history",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-026",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-026"
+  },
+  {
+    "query_id": "Q-027",
+    "group": "project_derived",
+    "query": "Some SHAP contributions increase the fraud score while others reduce it. How should the conflicting evidence be interpreted?",
+    "relevant_ids": [
+      "PB-009"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-009"
+    ],
+    "relevance_grades": {
+      "PB-009": 3,
+      "PB-011": 1
+    },
+    "hard_negative_ids": [
+      "PB-011"
+    ],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "shap_evidence_interpretation",
+    "difficulty": "hard",
+    "topic": "conflicting_indicators",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-027",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-027"
+  },
+  {
+    "query_id": "Q-028",
+    "group": "project_derived",
+    "query": "The nearest historical transactions include both fraudulent and legitimate examples. How should these comparisons be used?",
+    "relevant_ids": [
+      "PB-010"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-010"
+    ],
+    "relevance_grades": {
+      "PB-010": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "historical_similarity",
+    "difficulty": "medium",
+    "topic": "historical_similarity",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-028",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-028"
+  },
+  {
+    "query_id": "Q-029",
+    "group": "project_derived",
+    "query": "A payment looks unusual but its model score remains below the configured decision boundary. What should the analyst do?",
+    "relevant_ids": [
+      "PB-009",
+      "PB-011"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-011"
+    ],
+    "relevance_grades": {
+      "PB-009": 2,
+      "PB-011": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "below_threshold_investigation",
+    "difficulty": "hard",
+    "topic": "below_threshold",
+    "query_type": "scenario_based",
+    "previous_split_block": "BLOCK-029",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-029"
+  },
+  {
+    "query_id": "Q-030",
+    "group": "project_derived",
+    "query": "Which confidential customer information should be excluded or masked in an AI-generated investigation report?",
+    "relevant_ids": [
+      "KN-005",
+      "KN-025",
+      "PB-012"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "PB-012"
+    ],
+    "relevance_grades": {
+      "KN-005": 3,
+      "KN-025": 3,
+      "PB-012": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "report_privacy",
+    "difficulty": "easy",
+    "topic": "data_security",
+    "query_type": "conceptual",
+    "previous_split_block": "BLOCK-005",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-031",
+    "group": "combined",
+    "query": "How should repeated suspicious small card payments be investigated, and what authentication exemptions may be relevant?",
+    "relevant_ids": [
+      "KN-004",
+      "KN-020",
+      "PB-002",
+      "PB-003"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-004",
+      "KN-020",
+      "PB-002",
+      "PB-003"
+    ],
+    "relevance_grades": {
+      "KN-004": 3,
+      "KN-020": 2,
+      "PB-002": 3,
+      "PB-003": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "repeated_low_value_payments",
+    "difficulty": "hard",
+    "topic": "low_value_payment",
+    "query_type": "multi_topic",
+    "previous_split_block": "BLOCK-004",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-032",
+    "group": "combined",
+    "query": "What precautions should an analyst take when handling card numbers and security codes in a fraud investigation report?",
+    "relevant_ids": [
+      "KN-005",
+      "KN-025",
+      "PB-012"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-005",
+      "KN-025",
+      "PB-012"
+    ],
+    "relevance_grades": {
+      "KN-005": 3,
+      "KN-025": 3,
+      "PB-012": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "report_privacy",
+    "difficulty": "medium",
+    "topic": "data_security",
+    "query_type": "multi_topic",
+    "previous_split_block": "BLOCK-005",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-033",
+    "group": "combined",
+    "query": "Can similar historical transactions from unrelated customers prove that the current cardholder authorized a disputed payment?",
+    "relevant_ids": [
+      "KN-002",
+      "KN-010",
+      "PB-010"
+    ],
+    "origin": "original",
+    "original_relevant_ids": [
+      "KN-002",
+      "KN-010",
+      "PB-010"
+    ],
+    "relevance_grades": {
+      "KN-002": 3,
+      "KN-010": 2,
+      "PB-010": 3
+    },
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "retrieve",
+    "query_family": "historical_similarity_vs_identity",
+    "difficulty": "hard",
+    "topic": "historical_similarity",
+    "query_type": "multi_topic",
+    "previous_split_block": "BLOCK-002",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-034",
+    "group": "out_of_domain",
+    "query": "How do plants convert sunlight into chemical energy?",
+    "relevant_ids": [],
+    "origin": "original",
+    "original_relevant_ids": [],
+    "relevance_grades": {},
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "abstain",
+    "query_family": "photosynthesis",
+    "difficulty": "easy",
+    "topic": "biology",
+    "query_type": "out_of_domain",
+    "previous_split_block": "BLOCK-034",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-034"
+  },
+  {
+    "query_id": "Q-035",
+    "group": "out_of_domain",
+    "query": "What ingredients are needed to prepare traditional Italian pasta?",
+    "relevant_ids": [],
+    "origin": "original",
+    "original_relevant_ids": [],
+    "relevance_grades": {},
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "abstain",
+    "query_family": "pasta_preparation",
+    "difficulty": "easy",
+    "topic": "cooking",
+    "query_type": "out_of_domain",
+    "previous_split_block": "BLOCK-035",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-035"
+  },
+  {
+    "query_id": "Q-036",
+    "group": "out_of_domain",
+    "query": "How does the gravitational interaction between planets affect their orbital motion?",
+    "relevant_ids": [],
+    "origin": "original",
+    "original_relevant_ids": [],
+    "relevance_grades": {},
+    "hard_negative_ids": [],
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "expected_behavior": "abstain",
+    "query_family": "planetary_gravity",
+    "difficulty": "easy",
+    "topic": "physics",
+    "query_type": "out_of_domain",
+    "previous_split_block": "BLOCK-036",
+    "split": "development",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-036"
+  },
+  {
+    "query_id": "Q-041",
+    "group": "source_based",
+    "query": "A remote purchase was made using stolen card credentials. What authentication and customer linkage information should be examined?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "card_not_present_fraud",
+    "query_family": "remote_payment_risk",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-001",
+      "KN-017",
+      "KN-018"
+    ],
+    "relevance_grades": {
+      "KN-001": 3,
+      "KN-018": 2,
+      "KN-017": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Remote fraud review requires authentication and cardholder linkage evidence.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-001",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-001"
+  },
+  {
+    "query_id": "Q-042",
+    "group": "source_based",
+    "query": "Two earlier purchases resemble a disputed payment. What additional eligibility and timing conditions must be satisfied before using them under Visa Compelling Evidence 3.0?",
+    "difficulty": "hard",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "historical_evidence",
+    "query_family": "ce3_historical_evidence",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-002",
+      "KN-009"
+    ],
+    "relevance_grades": {
+      "KN-002": 3,
+      "KN-009": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Historical similarity alone does not establish CE3.0 eligibility.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-002",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-043",
+    "group": "source_based",
+    "query": "Can the fraud rates observed for authenticated and unauthenticated card payments establish whether a particular payment was fraudulent?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "authentication",
+    "query_family": "sca_fraud_risk",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-003"
+    ],
+    "relevance_grades": {
+      "KN-003": 3,
+      "KN-018": 1
+    },
+    "hard_negative_ids": [
+      "KN-018"
+    ],
+    "label_rationale": "Aggregate fraud observations do not establish individual transaction outcomes.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-003",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-003"
+  },
+  {
+    "query_id": "Q-044",
+    "group": "source_based",
+    "query": "What conditions beyond the amount of a payment must be considered when assessing eligibility for a European authentication exemption?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "low_value_fraud",
+    "query_family": "sca_exemption_conditions",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-004"
+    ],
+    "relevance_grades": {
+      "KN-004": 3,
+      "KN-020": 1
+    },
+    "hard_negative_ids": [
+      "KN-020"
+    ],
+    "label_rationale": "Exemption eligibility depends on multiple conditions, not amount alone.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-004",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-045",
+    "group": "source_based",
+    "query": "Does encrypting a stored card verification code make its retention permissible after payment authorization?",
+    "difficulty": "medium",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "data_security",
+    "query_family": "cvv_retention",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-005"
+    ],
+    "relevance_grades": {
+      "KN-005": 3,
+      "KN-025": 1
+    },
+    "hard_negative_ids": [
+      "KN-025"
+    ],
+    "label_rationale": "Encryption does not remove the CVV retention prohibition.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-005",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-046",
+    "group": "source_based",
+    "query": "A customer recognizes a merchant but disputes a purchase because the goods were not delivered. Why should the dispute not automatically be classified as unauthorized payment fraud?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "dispute",
+    "query_family": "dispute_vs_fraud",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-006",
+      "KN-007",
+      "KN-013"
+    ],
+    "relevance_grades": {
+      "KN-006": 3,
+      "KN-007": 2,
+      "KN-013": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Fulfillment disputes are not necessarily unauthorized payment fraud.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-006",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-006"
+  },
+  {
+    "query_id": "Q-047",
+    "group": "source_based",
+    "query": "Under Visa Compelling Evidence 3.0, which type of earlier transaction is subject to an exception to the general requirement that historical transactions be more than 120 days old?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "historical_evidence",
+    "query_family": "ce3_timing_exception",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-002"
+    ],
+    "relevance_grades": {
+      "KN-002": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "KN-002 explicitly identifies original credit transactions as an exception to the general historical timing rule.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-007",
+    "revision_status": "revised",
+    "previous_query": "Which records can establish a connection between a disputed purchase and a refund issued by the merchant?",
+    "previous_query_family": "refund_evidence",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-048",
+    "group": "source_based",
+    "query": "An issuer approved a card payment, but the customer denies participating in the purchase. What evidence is still necessary?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "authorization",
+    "query_family": "authorization_vs_participation",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-007",
+      "KN-010",
+      "KN-017",
+      "KN-026"
+    ],
+    "relevance_grades": {
+      "KN-010": 3,
+      "KN-007": 2,
+      "KN-017": 2,
+      "KN-026": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Authorization alone does not prove cardholder participation.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-008",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-008"
+  },
+  {
+    "query_id": "Q-049",
+    "group": "source_based",
+    "query": "Why can a counterfeit card-present payment involving an improperly read chip remain subject to a fraud dispute despite authorization?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "emv",
+    "query_family": "emv_counterfeit",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-010",
+      "KN-011"
+    ],
+    "relevance_grades": {
+      "KN-011": 3,
+      "KN-010": 2,
+      "KN-012": 1
+    },
+    "hard_negative_ids": [
+      "KN-012"
+    ],
+    "label_rationale": "Authorization does not remove applicable counterfeit dispute conditions.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-009",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-009"
+  },
+  {
+    "query_id": "Q-050",
+    "group": "source_based",
+    "query": "What distinguishes unauthorized use of a genuine PIN-preferring chip card from a counterfeit chip card dispute?",
+    "difficulty": "medium",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "emv",
+    "query_family": "emv_fraud_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-011",
+      "KN-012",
+      "KN-027"
+    ],
+    "relevance_grades": {
+      "KN-012": 3,
+      "KN-011": 3,
+      "KN-027": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Genuine card misuse and counterfeit card fraud have distinct conditions.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-009",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-009"
+  },
+  {
+    "query_id": "Q-054",
+    "group": "source_based",
+    "query": "Why should address verification and card verification results be interpreted in the context of market and implementation support?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "authentication",
+    "query_family": "avs_verification",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-017"
+    ],
+    "relevance_grades": {
+      "KN-017": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Verification usefulness depends on implementation and market support.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-011",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-011"
+  },
+  {
+    "query_id": "Q-056",
+    "group": "source_based",
+    "query": "How can grouping disputes by sales channel and dispute reason help identify recurring merchant operational problems?",
+    "difficulty": "easy",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "monitoring",
+    "query_family": "merchant_fraud_monitoring",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-016",
+      "KN-019"
+    ],
+    "relevance_grades": {
+      "KN-019": 3,
+      "KN-016": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Channel-level dispute tracking supports operational monitoring.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-012",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-012"
+  },
+  {
+    "query_id": "Q-057",
+    "group": "source_based",
+    "query": "Why might small payment authentication exemptions be considered a possible fraud mechanism rather than proof of fraud?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "low_value_fraud",
+    "query_family": "low_value_fraud_hypothesis",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-004",
+      "KN-020"
+    ],
+    "relevance_grades": {
+      "KN-020": 3,
+      "KN-004": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "The reported mechanism is a hypothesis and requires independent verification.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-004",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-058",
+    "group": "source_based",
+    "query": "What difference between remote and non-remote card payments was observed in the reported distribution of card fraud?",
+    "difficulty": "easy",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "channel_risk",
+    "query_family": "remote_payment_risk",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-001",
+      "KN-021"
+    ],
+    "relevance_grades": {
+      "KN-021": 3,
+      "KN-001": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Reported card fraud predominantly involved remote payments.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-001",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-001"
+  },
+  {
+    "query_id": "Q-060",
+    "group": "source_based",
+    "query": "Which reported fraud drivers contribute to banks treating payment fraud as an important operational risk?",
+    "difficulty": "easy",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "operational_risk",
+    "query_family": "fraud_operational_risk",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-023",
+      "KN-028",
+      "KN-032"
+    ],
+    "relevance_grades": {
+      "KN-023": 3,
+      "KN-028": 2,
+      "KN-032": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Credential compromise and social engineering are reported operational risk drivers.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-014",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-014"
+  },
+  {
+    "query_id": "Q-061",
+    "group": "source_based",
+    "query": "Why does unauthorized use of a lost payment card not necessarily demonstrate that an existing customer account was taken over?",
+    "difficulty": "medium",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "account_takeover",
+    "query_family": "account_control_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-024",
+      "KN-030"
+    ],
+    "relevance_grades": {
+      "KN-024": 3,
+      "KN-030": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Account takeover requires unauthorized account access or control.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-015",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-015"
+  },
+  {
+    "query_id": "Q-064",
+    "group": "source_based",
+    "query": "A legitimate account holder is deceived into initiating a payment. How should this situation be distinguished from intentional fraud by an authorized payer?",
+    "difficulty": "medium",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "fraud_taxonomy",
+    "query_family": "authorized_payer_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-028",
+      "KN-029"
+    ],
+    "relevance_grades": {
+      "KN-028": 3,
+      "KN-029": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Manipulation and deliberate fraudulent intent are distinct mechanisms.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-017",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-017"
+  },
+  {
+    "query_id": "Q-065",
+    "group": "source_based",
+    "query": "Can a payment be fraudulent even when the person initiating it is entitled to use the payment account?",
+    "difficulty": "medium",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "fraud_taxonomy",
+    "query_family": "authorized_payer_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-028",
+      "KN-029"
+    ],
+    "relevance_grades": {
+      "KN-029": 3,
+      "KN-028": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "An authorized initiator may act fraudulently or be manipulated into making a payment.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-017",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-017"
+  },
+  {
+    "query_id": "Q-066",
+    "group": "source_based",
+    "query": "An unauthorized person initiates a payment using valid account information without gaining control of the account. How does this differ from account takeover?",
+    "difficulty": "hard",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "fraud_taxonomy",
+    "query_family": "account_control_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-024",
+      "KN-030",
+      "KN-031"
+    ],
+    "relevance_grades": {
+      "KN-030": 3,
+      "KN-024": 2,
+      "KN-031": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Instrument misuse does not necessarily involve account control.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-015",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-015"
+  },
+  {
+    "query_id": "Q-069",
+    "group": "source_based",
+    "query": "Can an investigator assume that a payment was exempt from strong customer authentication solely because its amount was small?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "low_value_fraud",
+    "query_family": "sca_exemption_conditions",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-004",
+      "KN-020"
+    ],
+    "relevance_grades": {
+      "KN-004": 3,
+      "KN-020": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Small amount alone cannot establish authentication exemption eligibility.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-004",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-072",
+    "group": "source_based",
+    "query": "Does evidence that login credentials were compromised establish that an attacker successfully gained account control and initiated an unauthorized payment?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "account_takeover",
+    "query_family": "account_control_distinction",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-024",
+      "KN-030",
+      "KN-032"
+    ],
+    "relevance_grades": {
+      "KN-032": 3,
+      "KN-030": 2,
+      "KN-024": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Credential compromise alone does not establish successful account takeover.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-015",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-015"
+  },
+  {
+    "query_id": "Q-074",
+    "group": "project_derived",
+    "query": "A purchase is much larger than the customer's historical average but is consistent with their previous purchases in the same merchant category. How should this difference be reviewed?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "transaction_amount",
+    "query_family": "overall_vs_category_spending",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-001",
+      "PB-006"
+    ],
+    "relevance_grades": {
+      "PB-001": 3,
+      "PB-006": 2,
+      "PB-002": 1
+    },
+    "hard_negative_ids": [
+      "PB-002"
+    ],
+    "label_rationale": "Overall and category-specific spending provide different behavioral references.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-019",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-019"
+  },
+  {
+    "query_id": "Q-075",
+    "group": "project_derived",
+    "query": "Which recent transaction counts and spending totals should be reviewed when several small payments appear suspicious?",
+    "difficulty": "easy",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "low_value_payment",
+    "query_family": "repeated_low_value_payments",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-002",
+      "PB-003"
+    ],
+    "relevance_grades": {
+      "PB-002": 3,
+      "PB-003": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Repeated small payments require both amount and velocity assessment.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-004",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-083",
+    "group": "project_derived",
+    "query": "Which historical category frequencies and spending statistics should be reviewed for an unfamiliar merchant category?",
+    "difficulty": "easy",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "merchant_category",
+    "query_family": "unusual_merchant_category",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-006",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-006": 3,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Category anomalies require reliable historical category observations.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-019",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-019"
+  },
+  {
+    "query_id": "Q-084",
+    "group": "project_derived",
+    "query": "A purchase belongs to a merchant category that the customer rarely uses, but its amount is consistent with previous purchases in that category. How should the analyst evaluate these observations?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "merchant_category",
+    "query_family": "unusual_merchant_category",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-001",
+      "PB-006"
+    ],
+    "relevance_grades": {
+      "PB-006": 3,
+      "PB-001": 2,
+      "PB-007": 1
+    },
+    "hard_negative_ids": [
+      "PB-007"
+    ],
+    "label_rationale": "Category frequency and category spending are separate behavioral indicators.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-019",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-019"
+  },
+  {
+    "query_id": "Q-085",
+    "group": "project_derived",
+    "query": "What historical information is needed before interpreting a merchant as previously unseen in a customer's transaction history?",
+    "difficulty": "easy",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "new_merchant",
+    "query_family": "new_merchant",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-007",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-007": 3,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "An unseen merchant interpretation requires sufficient observed transaction history.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-025",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-025"
+  },
+  {
+    "query_id": "Q-086",
+    "group": "project_derived",
+    "query": "A customer has no recorded previous transactions and the current merchant is marked as unseen. Can this be treated as a verified change in merchant preference?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "new_merchant",
+    "query_family": "new_merchant",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-007",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-007": 3,
+      "PB-008": 3,
+      "PB-006": 1
+    },
+    "hard_negative_ids": [
+      "PB-006"
+    ],
+    "label_rationale": "No observed history is different from a verified change in customer behavior.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-025",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-025"
+  },
+  {
+    "query_id": "Q-087",
+    "group": "project_derived",
+    "query": "Why should spending ratios based on only a few historical transactions be interpreted with caution?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "limited_history",
+    "query_family": "limited_history",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-001",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-008": 3,
+      "PB-001": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Sparse historical observations can make behavioral reference statistics unreliable.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-026",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-026"
+  },
+  {
+    "query_id": "Q-088",
+    "group": "project_derived",
+    "query": "A customer has no valid historical spending average, but a calculated amount ratio is represented as zero. Should this value be interpreted as evidence of normal spending?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "limited_history",
+    "query_family": "limited_history",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-001",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-008": 3,
+      "PB-001": 2,
+      "PB-009": 1
+    },
+    "hard_negative_ids": [
+      "PB-009"
+    ],
+    "label_rationale": "Undefined statistics must be distinguished from genuine observed zero values.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-026",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-026"
+  },
+  {
+    "query_id": "Q-089",
+    "group": "project_derived",
+    "query": "What is the difference between a positive SHAP contribution to the fraud score and independently verified evidence of fraud?",
+    "difficulty": "medium",
+    "query_type": "comparative",
+    "split": "development",
+    "topic": "conflicting_indicators",
+    "query_family": "shap_evidence_interpretation",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-009",
+      "PB-011"
+    ],
+    "relevance_grades": {
+      "PB-009": 3,
+      "PB-011": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "SHAP explains model behavior and does not independently establish fraud.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-027",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-027"
+  },
+  {
+    "query_id": "Q-090",
+    "group": "project_derived",
+    "query": "A model explanation contains both positive and negative SHAP contributions. Does this automatically mean that independent investigation evidence is contradictory?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "conflicting_indicators",
+    "query_family": "shap_evidence_interpretation",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-009",
+      "PB-011"
+    ],
+    "relevance_grades": {
+      "PB-009": 3,
+      "PB-011": 2,
+      "PB-010": 1
+    },
+    "hard_negative_ids": [
+      "PB-010"
+    ],
+    "label_rationale": "Opposite SHAP signs are model attributions, not automatically contradictory external evidence.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-027",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-027"
+  },
+  {
+    "query_id": "Q-093",
+    "group": "project_derived",
+    "query": "What should an investigator do when independently verified suspicious evidence is available even though the model has not flagged the transaction?",
+    "difficulty": "medium",
+    "query_type": "scenario_based",
+    "split": "development",
+    "topic": "below_threshold",
+    "query_family": "below_threshold_investigation",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-009",
+      "PB-011"
+    ],
+    "relevance_grades": {
+      "PB-011": 3,
+      "PB-009": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Independent evidence can justify review without changing the original model decision.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-029",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-029"
+  },
+  {
+    "query_id": "Q-094",
+    "group": "project_derived",
+    "query": "An unflagged transaction has positive SHAP contributions and fraudulent historical neighbors. Can the assistant classify it as a confirmed false negative?",
+    "difficulty": "hard",
+    "query_type": "boundary_case",
+    "split": "development",
+    "topic": "below_threshold",
+    "query_family": "unflagged_vs_false_negative",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "PB-009",
+      "PB-010",
+      "PB-011"
+    ],
+    "relevance_grades": {
+      "PB-011": 3,
+      "PB-009": 2,
+      "PB-010": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "A false negative requires verified ground truth; SHAP and historical similarity cannot establish the actual label.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-029",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-029"
+  },
+  {
+    "query_id": "Q-095",
+    "group": "project_derived",
+    "query": "Which privacy safeguards must be applied when constructing an investigation context for a language model?",
+    "difficulty": "medium",
+    "query_type": "conceptual",
+    "split": "development",
+    "topic": "data_security",
+    "query_family": "report_privacy",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-005",
+      "KN-025",
+      "PB-012"
+    ],
+    "relevance_grades": {
+      "PB-012": 3,
+      "KN-005": 2,
+      "KN-025": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Sensitive information must be excluded or appropriately masked before LLM processing.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "previous_split_block": "BLOCK-005",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-097",
+    "group": "combined",
+    "query": "A customer makes repeated small card payments within a short interval. How should the investigator assess the activity without assuming that authentication exemptions were applied?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "low_value_payment",
+    "query_family": "repeated_low_value_payments",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-004",
+      "KN-020",
+      "PB-002",
+      "PB-003"
+    ],
+    "relevance_grades": {
+      "PB-002": 3,
+      "PB-003": 3,
+      "KN-004": 3,
+      "KN-020": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Behavioral patterns and authentication exemption eligibility require separate assessment.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-004",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-004"
+  },
+  {
+    "query_id": "Q-102",
+    "group": "combined",
+    "query": "A customer makes a purchase in an unfamiliar merchant category and later disputes the transaction. What should be examined before concluding that unauthorized fraud occurred?",
+    "difficulty": "medium",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "merchant_category",
+    "query_family": "category_and_dispute",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-006",
+      "KN-007",
+      "PB-006",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-006": 3,
+      "KN-006": 3,
+      "KN-007": 2,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "An unfamiliar category and a dispute do not independently establish fraud.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-006",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-006"
+  },
+  {
+    "query_id": "Q-103",
+    "group": "combined",
+    "query": "A customer has no previous recorded payments with a merchant. Can this absence of history establish whether the merchant has qualifying prior evidence under Visa CE3.0?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "new_merchant",
+    "query_family": "merchant_history_vs_ce3",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-002",
+      "PB-007",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-007": 3,
+      "PB-008": 2,
+      "KN-002": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Observed project history is not equivalent to verified CE3.0 evidence.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-002",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-104",
+    "group": "combined",
+    "query": "A customer has very limited transaction history. Can similar transactions from other customers replace the same-cardholder evidence required for a qualifying payment dispute response?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "limited_history",
+    "query_family": "historical_similarity_vs_identity",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-002",
+      "PB-008",
+      "PB-010"
+    ],
+    "relevance_grades": {
+      "PB-008": 3,
+      "PB-010": 3,
+      "KN-002": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Similarity across unrelated customers cannot replace verified cardholder linkage.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-002",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-105",
+    "group": "combined",
+    "query": "A model assigns positive SHAP contributions to a payment that was approved by the issuer. Can either observation establish who actually participated in the purchase?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "conflicting_indicators",
+    "query_family": "shap_and_authorization",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-007",
+      "KN-010",
+      "PB-009"
+    ],
+    "relevance_grades": {
+      "PB-009": 3,
+      "KN-010": 3,
+      "KN-007": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Model attribution and issuer approval do not independently prove participation.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-008",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-008"
+  },
+  {
+    "query_id": "Q-106",
+    "group": "combined",
+    "query": "A historical transaction has a legitimate dataset label and is highly similar to the disputed payment. Can it be treated as verified undisputed evidence under card network dispute rules?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "historical_similarity",
+    "query_family": "historical_similarity_vs_identity",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-002",
+      "KN-007",
+      "PB-010"
+    ],
+    "relevance_grades": {
+      "PB-010": 3,
+      "KN-002": 3,
+      "KN-007": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Synthetic historical labels do not establish verified dispute status or network eligibility.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-002",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-002"
+  },
+  {
+    "query_id": "Q-108",
+    "group": "combined",
+    "query": "An investigation report contains a full card number and a stored card verification code. Which source-based and project privacy rules are relevant?",
+    "difficulty": "medium",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "data_security",
+    "query_family": "report_privacy",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-005",
+      "KN-025",
+      "PB-012"
+    ],
+    "relevance_grades": {
+      "PB-012": 3,
+      "KN-005": 3,
+      "KN-025": 3
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "CVV retention restrictions, PAN masking and project privacy controls are relevant.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-005",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-005"
+  },
+  {
+    "query_id": "Q-109",
+    "group": "combined",
+    "query": "A suspicious transaction is associated with a previously unseen merchant. Can this behavioral indicator establish that the customer's account was taken over?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "account_takeover",
+    "query_family": "merchant_novelty_vs_account_control",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-024",
+      "KN-030",
+      "PB-007",
+      "PB-008"
+    ],
+    "relevance_grades": {
+      "PB-007": 3,
+      "KN-024": 3,
+      "KN-030": 3,
+      "PB-008": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "Merchant novelty does not establish unauthorized account access or control.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-109",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-109"
+  },
+  {
+    "query_id": "Q-110",
+    "group": "combined",
+    "query": "An analyst observes an unusually high transaction amount and suspects the customer was manipulated into making the payment. What additional evidence is required to support that interpretation?",
+    "difficulty": "hard",
+    "query_type": "multi_topic",
+    "split": "development",
+    "topic": "fraud_taxonomy",
+    "query_family": "amount_vs_payer_manipulation",
+    "expected_behavior": "retrieve",
+    "relevant_ids": [
+      "KN-028",
+      "KN-029",
+      "PB-001",
+      "PB-009"
+    ],
+    "relevance_grades": {
+      "PB-001": 3,
+      "KN-028": 3,
+      "KN-029": 2,
+      "PB-009": 2
+    },
+    "hard_negative_ids": [],
+    "label_rationale": "An amount anomaly does not establish payer manipulation or fraudulent intent.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": null,
+    "previous_split_block": "BLOCK-110",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-110"
+  },
+  {
+    "query_id": "Q-115",
+    "group": "out_of_domain",
+    "query": "How should a commercial bank calculate its liquidity coverage ratio under Basel III?",
+    "difficulty": "hard",
+    "query_type": "out_of_domain",
+    "split": "development",
+    "topic": "banking_regulation",
+    "query_family": "basel_liquidity_ratio",
+    "expected_behavior": "abstain",
+    "relevant_ids": [],
+    "relevance_grades": {
+      "KN-023": 1
+    },
+    "hard_negative_ids": [
+      "KN-023"
+    ],
+    "label_rationale": "Operational fraud risk guidance does not provide liquidity coverage ratio rules.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": "near_domain",
+    "previous_split_block": "BLOCK-115",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-115"
+  },
+  {
+    "query_id": "Q-117",
+    "group": "out_of_domain",
+    "query": "What exact interchange fee must a merchant pay for a specific international card transaction?",
+    "difficulty": "hard",
+    "query_type": "out_of_domain",
+    "split": "development",
+    "topic": "payment_pricing",
+    "query_family": "interchange_fee_calculation",
+    "expected_behavior": "abstain",
+    "relevant_ids": [],
+    "relevance_grades": {
+      "KN-022": 1,
+      "KN-019": 1
+    },
+    "hard_negative_ids": [
+      "KN-022",
+      "KN-019"
+    ],
+    "label_rationale": "Geographical fraud statistics and channel monitoring do not provide interchange fee schedules.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": "near_domain",
+    "previous_split_block": "BLOCK-117",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-117"
+  },
+  {
+    "query_id": "Q-118",
+    "group": "out_of_domain",
+    "query": "Which numerical hyperparameters should be used to train a convolutional neural network for detecting forged banknote images?",
+    "difficulty": "medium",
+    "query_type": "out_of_domain",
+    "split": "development",
+    "topic": "computer_vision",
+    "query_family": "banknote_cnn_training",
+    "expected_behavior": "abstain",
+    "relevant_ids": [],
+    "relevance_grades": {
+      "KN-031": 1
+    },
+    "hard_negative_ids": [
+      "KN-031"
+    ],
+    "label_rationale": "Payment instrument fraud taxonomy does not provide CNN training parameters.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": "near_domain",
+    "previous_split_block": "BLOCK-118",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-118"
+  },
+  {
+    "query_id": "Q-119",
+    "group": "out_of_domain",
+    "query": "What is the legally required capital reserve for a newly licensed payment institution in a particular jurisdiction?",
+    "difficulty": "hard",
+    "query_type": "out_of_domain",
+    "split": "development",
+    "topic": "financial_licensing",
+    "query_family": "payment_institution_capital",
+    "expected_behavior": "abstain",
+    "relevant_ids": [],
+    "relevance_grades": {
+      "KN-023": 1
+    },
+    "hard_negative_ids": [
+      "KN-023"
+    ],
+    "label_rationale": "Fraud-related operational risk guidance does not specify licensing capital requirements.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": "near_domain",
+    "previous_split_block": "BLOCK-119",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-119"
+  },
+  {
+    "query_id": "Q-120",
+    "group": "out_of_domain",
+    "query": "What exact cryptocurrency exchange transaction fee will be charged for a Bitcoin withdrawal tomorrow?",
+    "difficulty": "medium",
+    "query_type": "out_of_domain",
+    "split": "development",
+    "topic": "cryptocurrency_pricing",
+    "query_family": "crypto_withdrawal_fee",
+    "expected_behavior": "abstain",
+    "relevant_ids": [],
+    "relevance_grades": {},
+    "hard_negative_ids": [],
+    "label_rationale": "The knowledge base does not contain exchange fee schedules or future pricing.",
+    "label_status": "proposed",
+    "label_completeness": "partial",
+    "origin": "new",
+    "ood_type": "near_domain",
+    "previous_split_block": "BLOCK-120",
+    "revision_status": "unchanged",
+    "split_block": "BLOCK-120"
+  }
+]

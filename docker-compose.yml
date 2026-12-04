@@ -1,0 +1,14 @@
+services:
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: fraud-investigation-dashboard:1.0
+    container_name: fraud-investigation-dashboard
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true

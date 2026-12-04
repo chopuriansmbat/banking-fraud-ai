@@ -1,0 +1,3 @@
+
+# Preserve exact bytes of integrity-protected artifacts
+results/rag/hybrid_context_v2/*.json -text

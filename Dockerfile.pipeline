@@ -1,0 +1,31 @@
+FROM python:3.14-slim-bookworm
+
+LABEL org.opencontainers.image.title="Fraud Investigation Pipeline"
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    CUDA_VISIBLE_DEVICES="" \
+    HF_HOME=/app/.cache/huggingface \
+    OMP_NUM_THREADS=4 \
+    MKL_NUM_THREADS=4
+
+WORKDIR /app
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    libgomp1 \
+    ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+
+RUN python -m pip install --no-cache-dir \
+    torch --index-url https://download.pytorch.org/whl/cpu
+
+COPY requirements.txt requirements-pipeline.txt ./
+
+RUN python -m pip install --no-cache-dir \
+    -r requirements-pipeline.txt
+
+COPY . .
+
+ENTRYPOINT ["python", "-m", "src.main"]

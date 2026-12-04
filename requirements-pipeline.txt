@@ -1,0 +1,7 @@
+-r requirements.txt
+faiss-cpu
+sentence-transformers
+transformers
+huggingface-hub
+safetensors
+pyarrow

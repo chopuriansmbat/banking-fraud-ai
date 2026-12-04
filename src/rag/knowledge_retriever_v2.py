@@ -475,7 +475,7 @@ class KnowledgeRetrieverV2:
         ):
 
             if (
-                digest(ROOT / relative_path)
+                digest(ROOT / Path(relative_path.replace("\\", "/")))
                 != expected_hash
             ):
 

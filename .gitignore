@@ -93,3 +93,4 @@ kaggle.json
 # Local generated folders
 modal_download/
 modal_results/
+/docker_pipeline_data.tar.gz

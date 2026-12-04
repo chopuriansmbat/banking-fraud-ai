@@ -1,3 +1,9 @@
 
 # Preserve exact bytes of integrity-protected artifacts
 results/rag/hybrid_context_v2/*.json -text
+"knowledge_base/processed/knowledge_documents.json" -text
+"knowledge_base/evaluation/frozen_split/development_queries.json" -text
+"knowledge_base/evaluation/frozen_split/split_manifest.json" -text
+"indexes/knowledge/config.json" -text
+"indexes/knowledge/knowledge.faiss" -text
+"indexes/knowledge/metadata.json" -text

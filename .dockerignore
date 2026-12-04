@@ -30,3 +30,4 @@ knowledge_base/audit/semantic_backup
 **/sample_features.csv
 app_backup.py
 project_audit.txt
+docker_pipeline_data.tar.gz

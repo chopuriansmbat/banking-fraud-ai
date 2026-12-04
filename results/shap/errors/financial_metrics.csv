@@ -1,0 +1,2 @@
+Total_Fraud_Amount,Detected_Fraud_Amount,Missed_Fraud_Amount,False_Alert_Amount,Count_Recall,Amount_Weighted_Recall,Missed_Amount_Rate
+816266.27,804323.88,11942.39,44537.87999999999,0.9525357607282184,0.9853694922368897,0.01463050776311019

@@ -1,0 +1,102 @@
+Case,Check,Passed
+TP,All result count,True
+TP,Fraud result count,True
+TP,Legitimate result count,True
+TP,Fraud label consistency,True
+TP,Legitimate label consistency,True
+TP,Strict historical timestamps,True
+TP,Valid historical IDs,True
+TP,Unique IDs within groups,True
+TP,Finite nonnegative distances,True
+TP,Sorted distances,True
+TP,Distance reconstruction,True
+TP,Metadata consistency,True
+TP,Repeatable retrieval,True
+TP,Unique case count,True
+TP,Overlap count,True
+TP,Sensitive data exclusion,True
+TP,Correct case ID,True
+TP,Query timestamp consistency,True
+TP,Correct vector dimension,True
+TP,Query feature consistency,True
+TP,Strict JSON compatibility,True
+TP,JSON round trip,True
+TP,Nonempty output file,True
+TN,All result count,True
+TN,Fraud result count,True
+TN,Legitimate result count,True
+TN,Fraud label consistency,True
+TN,Legitimate label consistency,True
+TN,Strict historical timestamps,True
+TN,Valid historical IDs,True
+TN,Unique IDs within groups,True
+TN,Finite nonnegative distances,True
+TN,Sorted distances,True
+TN,Distance reconstruction,True
+TN,Metadata consistency,True
+TN,Repeatable retrieval,True
+TN,Unique case count,True
+TN,Overlap count,True
+TN,Sensitive data exclusion,True
+TN,Correct case ID,True
+TN,Query timestamp consistency,True
+TN,Correct vector dimension,True
+TN,Query feature consistency,True
+TN,Strict JSON compatibility,True
+TN,JSON round trip,True
+TN,Nonempty output file,True
+FP,All result count,True
+FP,Fraud result count,True
+FP,Legitimate result count,True
+FP,Fraud label consistency,True
+FP,Legitimate label consistency,True
+FP,Strict historical timestamps,True
+FP,Valid historical IDs,True
+FP,Unique IDs within groups,True
+FP,Finite nonnegative distances,True
+FP,Sorted distances,True
+FP,Distance reconstruction,True
+FP,Metadata consistency,True
+FP,Repeatable retrieval,True
+FP,Unique case count,True
+FP,Overlap count,True
+FP,Sensitive data exclusion,True
+FP,Correct case ID,True
+FP,Query timestamp consistency,True
+FP,Correct vector dimension,True
+FP,Query feature consistency,True
+FP,Strict JSON compatibility,True
+FP,JSON round trip,True
+FP,Nonempty output file,True
+FN,All result count,True
+FN,Fraud result count,True
+FN,Legitimate result count,True
+FN,Fraud label consistency,True
+FN,Legitimate label consistency,True
+FN,Strict historical timestamps,True
+FN,Valid historical IDs,True
+FN,Unique IDs within groups,True
+FN,Finite nonnegative distances,True
+FN,Sorted distances,True
+FN,Distance reconstruction,True
+FN,Metadata consistency,True
+FN,Repeatable retrieval,True
+FN,Unique case count,True
+FN,Overlap count,True
+FN,Sensitive data exclusion,True
+FN,Correct case ID,True
+FN,Query timestamp consistency,True
+FN,Correct vector dimension,True
+FN,Query feature consistency,True
+FN,Strict JSON compatibility,True
+FN,JSON round trip,True
+FN,Nonempty output file,True
+Invalid_Input,Pre-cutoff query rejected,True
+Invalid_Input,Missing timestamp rejected,True
+Invalid_Input,Wrong query hour rejected,True
+Invalid_Input,Missing feature rejected,True
+Invalid_Input,Negative amount rejected,True
+Invalid_Input,Unknown category rejected,True
+Invalid_Input,Multiple transactions rejected,True
+Invalid_Input,Invalid top-k rejected,True
+Invalid_Input,Infinite feature rejected,True

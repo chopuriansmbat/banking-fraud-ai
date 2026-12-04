@@ -1,0 +1,14 @@
+Check,Passed
+All test transactions predicted,True
+Unique test indices,True
+Test index alignment,True
+Finite scores,True
+Valid score range,True
+Correct adaptive thresholds,True
+Prediction consistency,True
+Confusion matrix totals,True
+Fraud count consistency,True
+Metric consistency,True
+Validation metrics reproduced,True
+Fraud amount consistency,True
+Model and config unchanged,True

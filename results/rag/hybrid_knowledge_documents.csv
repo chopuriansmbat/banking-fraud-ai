@@ -1,0 +1,71 @@
+﻿case,case_id,rank,document_id,title,knowledge_type,best_similarity_score,retrieval_count,matched_query_count,matched_topics
+TP,CASE-001,1,PB-010,Historical transaction similarity assessment,project_derived,0.8111882209777832,4,3,historical_similarity|transaction_velocity|merchant_category
+TP,CASE-001,2,PB-006,Unusual merchant category,project_derived,0.7576593160629272,3,2,merchant_category|transaction_amount
+TP,CASE-001,3,PB-001,Unusual transaction amount,project_derived,0.6996631622314453,3,2,transaction_velocity|transaction_amount
+TP,CASE-001,4,PB-003,High transaction velocity,project_derived,0.6943719387054443,8,4,historical_similarity|transaction_velocity|merchant_category|transaction_amount
+TP,CASE-001,5,PB-008,Limited transaction history,project_derived,0.6915779709815979,5,3,historical_similarity|transaction_velocity|transaction_amount
+TP,CASE-001,6,PB-007,Previously unseen merchant activity,project_derived,0.6689293384552002,6,3,transaction_velocity|merchant_category|transaction_amount
+TP,CASE-001,7,KN-031,Digital misuse and counterfeit instruments,source_based,0.662774920463562,3,2,historical_similarity|merchant_category
+TP,CASE-001,8,KN-002,Cardholder-linked historical evidence,source_based,0.649410605430603,3,2,historical_similarity|transaction_velocity
+TP,CASE-001,9,KN-006,Dispute versus fraud,source_based,0.6407861709594727,1,1,historical_similarity
+TP,CASE-001,10,KN-016,Merchant fraud and dispute pattern monitoring,source_based,0.6241212487220764,4,3,transaction_velocity|merchant_category|transaction_amount
+TP,CASE-001,11,KN-019,Channel monitoring,source_based,0.5990566611289978,2,2,transaction_velocity|transaction_amount
+TP,CASE-001,12,KN-020,Small payment fraud hypothesis,source_based,0.5965969562530518,1,1,transaction_amount
+TP,CASE-001,13,KN-014,Digital purchase evidence,source_based,0.5915690660476685,1,1,merchant_category
+TN,CASE-002,1,PB-010,Historical transaction similarity assessment,project_derived,0.8111882209777832,2,1,historical_similarity
+TN,CASE-002,2,PB-009,Competing model contributions and evidence,project_derived,0.7949767112731934,4,2,below_threshold|conflicting_indicators
+TN,CASE-002,3,KN-020,Small payment fraud hypothesis,source_based,0.717789888381958,4,2,conflicting_indicators|low_value_payment
+TN,CASE-002,4,PB-004,Unusual transaction time,project_derived,0.7113312482833862,2,1,transaction_time
+TN,CASE-002,5,PB-011,Suspicious activity below model threshold,project_derived,0.7090667486190796,5,3,below_threshold|conflicting_indicators|low_value_payment
+TN,CASE-002,6,PB-002,Low-value suspicious payment,project_derived,0.7035106420516968,6,3,below_threshold|conflicting_indicators|low_value_payment
+TN,CASE-002,7,KN-031,Digital misuse and counterfeit instruments,source_based,0.662774920463562,2,1,historical_similarity
+TN,CASE-002,8,PB-008,Limited transaction history,project_derived,0.6526807546615601,3,2,below_threshold|historical_similarity
+TN,CASE-002,9,KN-002,Cardholder-linked historical evidence,source_based,0.649410605430603,2,1,historical_similarity
+TN,CASE-002,10,PB-003,High transaction velocity,project_derived,0.6476449966430664,4,2,historical_similarity|transaction_time
+TN,CASE-002,11,KN-001,Card-not-present fraud,source_based,0.6467448472976685,4,2,low_value_payment|transaction_time
+TN,CASE-002,12,KN-006,Dispute versus fraud,source_based,0.6407861709594727,5,4,historical_similarity|conflicting_indicators|low_value_payment|transaction_time
+TN,CASE-002,13,KN-003,Strong customer authentication,source_based,0.6275028586387634,3,2,below_threshold|low_value_payment
+TN,CASE-002,14,KN-016,Merchant fraud and dispute pattern monitoring,source_based,0.6206424236297607,2,1,below_threshold
+TN,CASE-002,15,KN-029,Fraudulent authorized payer,source_based,0.615536093711853,2,1,conflicting_indicators
+TN,CASE-002,16,KN-009,Dispute review stages,source_based,0.601119875907898,3,2,below_threshold|transaction_time
+TN,CASE-002,17,PB-007,Previously unseen merchant activity,project_derived,0.589393138885498,1,1,transaction_time
+TN,CASE-002,18,PB-001,Unusual transaction amount,project_derived,0.5785438418388367,1,1,low_value_payment
+FP,CASE-003,1,PB-010,Historical transaction similarity assessment,project_derived,0.8111882209777832,3,2,historical_similarity|merchant_category
+FP,CASE-003,2,PB-009,Competing model contributions and evidence,project_derived,0.7949767112731934,2,1,conflicting_indicators
+FP,CASE-003,3,PB-006,Unusual merchant category,project_derived,0.7576593160629272,3,2,transaction_amount|merchant_category
+FP,CASE-003,4,KN-020,Small payment fraud hypothesis,source_based,0.717789888381958,5,3,low_value_payment|conflicting_indicators|transaction_amount
+FP,CASE-003,5,PB-004,Unusual transaction time,project_derived,0.7113312482833862,2,1,transaction_time
+FP,CASE-003,6,PB-002,Low-value suspicious payment,project_derived,0.7035106420516968,4,2,low_value_payment|conflicting_indicators
+FP,CASE-003,7,PB-001,Unusual transaction amount,project_derived,0.6996631622314453,3,2,low_value_payment|transaction_amount
+FP,CASE-003,8,PB-003,High transaction velocity,project_derived,0.6778164505958557,8,4,historical_similarity|transaction_amount|merchant_category|transaction_time
+FP,CASE-003,9,PB-007,Previously unseen merchant activity,project_derived,0.6689293384552002,5,3,transaction_amount|merchant_category|transaction_time
+FP,CASE-003,10,KN-031,Digital misuse and counterfeit instruments,source_based,0.662774920463562,3,2,historical_similarity|merchant_category
+FP,CASE-003,11,PB-008,Limited transaction history,project_derived,0.6595919132232666,3,2,historical_similarity|transaction_amount
+FP,CASE-003,12,KN-002,Cardholder-linked historical evidence,source_based,0.649410605430603,2,1,historical_similarity
+FP,CASE-003,13,KN-001,Card-not-present fraud,source_based,0.6467448472976685,4,2,low_value_payment|transaction_time
+FP,CASE-003,14,KN-006,Dispute versus fraud,source_based,0.6407861709594727,5,4,low_value_payment|historical_similarity|conflicting_indicators|transaction_time
+FP,CASE-003,15,KN-003,Strong customer authentication,source_based,0.6275028586387634,2,1,low_value_payment
+FP,CASE-003,16,KN-016,Merchant fraud and dispute pattern monitoring,source_based,0.6241212487220764,3,2,transaction_amount|merchant_category
+FP,CASE-003,17,KN-029,Fraudulent authorized payer,source_based,0.615536093711853,2,1,conflicting_indicators
+FP,CASE-003,18,PB-011,Suspicious activity below model threshold,project_derived,0.6056504249572754,3,2,low_value_payment|conflicting_indicators
+FP,CASE-003,19,KN-019,Channel monitoring,source_based,0.5990566611289978,1,1,transaction_amount
+FP,CASE-003,20,KN-009,Dispute review stages,source_based,0.5953367352485657,2,1,transaction_time
+FP,CASE-003,21,KN-014,Digital purchase evidence,source_based,0.5915690660476685,1,1,merchant_category
+FN,CASE-004,1,PB-010,Historical transaction similarity assessment,project_derived,0.8111882209777832,2,1,historical_similarity
+FN,CASE-004,2,PB-009,Competing model contributions and evidence,project_derived,0.7949767112731934,4,2,below_threshold|conflicting_indicators
+FN,CASE-004,3,KN-020,Small payment fraud hypothesis,source_based,0.717789888381958,4,2,conflicting_indicators|low_value_payment
+FN,CASE-004,4,PB-004,Unusual transaction time,project_derived,0.7113312482833862,2,1,transaction_time
+FN,CASE-004,5,PB-011,Suspicious activity below model threshold,project_derived,0.7090667486190796,5,3,below_threshold|conflicting_indicators|low_value_payment
+FN,CASE-004,6,PB-002,Low-value suspicious payment,project_derived,0.7035106420516968,8,4,below_threshold|conflicting_indicators|low_value_payment|new_merchant
+FN,CASE-004,7,KN-006,Dispute versus fraud,source_based,0.6842055320739746,7,5,historical_similarity|conflicting_indicators|low_value_payment|new_merchant|transaction_time
+FN,CASE-004,8,KN-001,Card-not-present fraud,source_based,0.675167441368103,6,3,low_value_payment|new_merchant|transaction_time
+FN,CASE-004,9,KN-031,Digital misuse and counterfeit instruments,source_based,0.662774920463562,2,1,historical_similarity
+FN,CASE-004,10,PB-008,Limited transaction history,project_derived,0.6526807546615601,3,2,below_threshold|historical_similarity
+FN,CASE-004,11,KN-002,Cardholder-linked historical evidence,source_based,0.649410605430603,2,1,historical_similarity
+FN,CASE-004,12,PB-003,High transaction velocity,project_derived,0.6476449966430664,4,2,historical_similarity|transaction_time
+FN,CASE-004,13,KN-016,Merchant fraud and dispute pattern monitoring,source_based,0.645233154296875,4,2,below_threshold|new_merchant
+FN,CASE-004,14,PB-007,Previously unseen merchant activity,project_derived,0.6420280337333679,3,2,new_merchant|transaction_time
+FN,CASE-004,15,PB-001,Unusual transaction amount,project_derived,0.6349339485168457,2,2,low_value_payment|new_merchant
+FN,CASE-004,16,KN-003,Strong customer authentication,source_based,0.6275028586387634,3,2,below_threshold|low_value_payment
+FN,CASE-004,17,KN-029,Fraudulent authorized payer,source_based,0.615536093711853,2,1,conflicting_indicators
+FN,CASE-004,18,KN-009,Dispute review stages,source_based,0.601119875907898,3,2,below_threshold|transaction_time

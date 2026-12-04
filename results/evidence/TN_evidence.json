@@ -1,0 +1,169 @@
+{
+    "schema_version": "1.0",
+    "case_id": "CASE-002",
+    "transaction": {
+        "amount": 7.29,
+        "currency": "USD",
+        "category": "kids_pets",
+        "hour": 22,
+        "day_of_week": 1,
+        "month": 6,
+        "is_weekend": false,
+        "distance_km": 77.4389572744712
+    },
+    "model_prediction": {
+        "model_name": "XGBoost V2 Baseline Adaptive",
+        "fraud_score": 2.857352956198156e-05,
+        "threshold": 0.044701606035232544,
+        "threshold_type": "Small",
+        "score_margin": -0.04467303250567056,
+        "prediction": 0,
+        "decision": "Not flagged",
+        "score_calibrated": false
+    },
+    "behavioral_context": {
+        "previous_tx_count": 1992,
+        "previous_avg_amt": 66.09207329317269,
+        "previous_std_amt": 181.56571041709773,
+        "previous_max_amt": 6934.27,
+        "amount_ratio": 0.11030067051555269,
+        "amount_zscore": -0.3238611142935026,
+        "amount_to_max_ratio": 0.001051300281067798,
+        "minutes_since_last_tx": 24.466666666666665,
+        "tx_count_last_1h": 1,
+        "tx_count_last_24h": 9,
+        "tx_count_last_7d": 31,
+        "amount_sum_last_1h": 83.69000000000233,
+        "amount_sum_last_24h": 469.5799999999581,
+        "amount_sum_last_7d": 1858.9399999999587,
+        "previous_category_count": 193,
+        "category_frequency": 0.09688755020080321,
+        "category_avg_amt": 51.25481865284974,
+        "category_amount_ratio": 0.14223052956982182,
+        "previous_merchant_count": 4,
+        "merchant_frequency": 0.002008032128514056,
+        "is_new_merchant": 0,
+        "hour_frequency": 0.043674698795180725
+    },
+    "risk_indicators": [
+        {
+            "feature": "hour",
+            "description": "Transaction hour",
+            "value": 22,
+            "unit": "hour",
+            "shap_value": 0.6272228360176086,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "city_pop",
+            "description": "Customer city population",
+            "value": 695,
+            "unit": null,
+            "shap_value": 0.11356192827224731,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "previous_max_amt",
+            "description": "Maximum previous transaction amount",
+            "value": 6934.27,
+            "unit": "USD",
+            "shap_value": 0.10507792234420776,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "category_avg_amt",
+            "description": "Historical average amount in this category",
+            "value": 51.25481865284974,
+            "unit": "USD",
+            "shap_value": 0.04165467247366905,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "category_frequency",
+            "description": "Historical category frequency",
+            "value": 0.09688755020080321,
+            "unit": "fraction",
+            "shap_value": 0.03889378905296326,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        }
+    ],
+    "score_reducing_indicators": [
+        {
+            "feature": "category",
+            "description": "Transaction category",
+            "value": "kids_pets",
+            "unit": null,
+            "shap_value": -1.0293558835983276,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "tx_count_last_24h",
+            "description": "Previous transactions within 24 hours",
+            "value": 9,
+            "unit": null,
+            "shap_value": -0.9227808713912964,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "tx_count_last_7d",
+            "description": "Previous transactions within seven days",
+            "value": 31,
+            "unit": null,
+            "shap_value": -0.6679491996765137,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amount_sum_last_1h",
+            "description": "Previous spending within one hour",
+            "value": 83.69000000000233,
+            "unit": "USD",
+            "shap_value": -0.6468389630317688,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amount_sum_last_7d",
+            "description": "Previous spending within seven days",
+            "value": 1858.9399999999587,
+            "unit": "USD",
+            "shap_value": -0.48050811886787415,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        }
+    ],
+    "explanation": {
+        "method": "TreeSHAP",
+        "contribution_scale": "raw_log_odds",
+        "feature_count": 32,
+        "base_value": -5.895378589630127,
+        "raw_margin": -10.463001251220703,
+        "reconstructed_margin": -10.462998973292997,
+        "reconstructed_score": 2.857359417281495e-05,
+        "margin_reconstruction_error": 2.2779277060180902e-06,
+        "score_reconstruction_error": 6.461083339016709e-11,
+        "missing_features": []
+    },
+    "investigation_required": false,
+    "limitations": [
+        "The fraud score is not a calibrated probability.",
+        "A flagged transaction is not confirmed fraud.",
+        "An unflagged transaction is not guaranteed legitimate.",
+        "SHAP contributions explain model behavior, not causality.",
+        "Score-reducing indicators do not establish legitimacy.",
+        "Missing historical values do not imply zero activity.",
+        "Demographic attributes must not be used as standalone fraud evidence.",
+        "Human verification is required before adverse action."
+    ],
+    "data_source": {
+        "type": "synthetic_card_payment_dataset",
+        "historical_context": "strictly_prior_transactions"
+    }
+}

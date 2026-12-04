@@ -1,0 +1,3 @@
+Group,Errors,Min_Score,Mean_Score,Median_Score,Max_Score,Within_1pp,Within_5pp,Beyond_10pp
+FP,78,0.18294764,0.40679824,0.32449496,0.96358734,0,13,49
+FN,73,0.00017301674,0.039555196,0.021658728,0.16652574,1,5,59

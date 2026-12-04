@@ -1,0 +1,26 @@
+check,passed
+Expected knowledge count,True
+Expected playbook count,True
+Unique knowledge IDs,True
+Unique playbook IDs,True
+Globally unique document IDs,True
+Knowledge type consistency,True
+Playbook type consistency,True
+Registered source IDs,True
+All registered sources represented,True
+Source URL consistency,True
+Publication date consistency,True
+Source page and article references,True
+Non-empty titles,True
+Non-empty topics,True
+Non-empty document content,True
+Valid limitations,True
+No duplicate limitations,True
+Valid keywords,True
+No duplicate keywords,True
+Valid investigation steps,True
+No duplicate investigation steps,True
+Expected investigation step count,True
+Valid playbook triggers,True
+Valid source applicability,True
+No duplicate document content,True

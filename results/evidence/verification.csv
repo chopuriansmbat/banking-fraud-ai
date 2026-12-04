@@ -1,0 +1,105 @@
+Case,Check,Passed
+TP,Valid fraud score,True
+TP,Valid threshold,True
+TP,Correct adaptive threshold,True
+TP,Prediction consistency,True
+TP,Investigation decision consistency,True
+TP,SHAP margin reconstruction,True
+TP,SHAP score reconstruction,True
+TP,Positive indicator consistency,True
+TP,Negative indicator consistency,True
+TP,Sensitive indicator exclusion,True
+TP,Correct feature count,True
+TP,Strict JSON compatibility,True
+TP,Reference amount reproduced,True
+TP,Reference fraud score reproduced,True
+TP,Reference threshold reproduced,True
+TP,Reference threshold type reproduced,True
+TP,Reference prediction reproduced,True
+TP,Reference decision reproduced,True
+TP,Reference base value reproduced,True
+TP,Reference raw margin reproduced,True
+TP,No forbidden data fields,True
+TP,Positive indicator limit,True
+TP,Negative indicator limit,True
+TP,Score calibration disclosed,True
+TP,JSON round-trip consistency,True
+TP,JSON file saved,True
+TN,Valid fraud score,True
+TN,Valid threshold,True
+TN,Correct adaptive threshold,True
+TN,Prediction consistency,True
+TN,Investigation decision consistency,True
+TN,SHAP margin reconstruction,True
+TN,SHAP score reconstruction,True
+TN,Positive indicator consistency,True
+TN,Negative indicator consistency,True
+TN,Sensitive indicator exclusion,True
+TN,Correct feature count,True
+TN,Strict JSON compatibility,True
+TN,Reference amount reproduced,True
+TN,Reference fraud score reproduced,True
+TN,Reference threshold reproduced,True
+TN,Reference threshold type reproduced,True
+TN,Reference prediction reproduced,True
+TN,Reference decision reproduced,True
+TN,Reference base value reproduced,True
+TN,Reference raw margin reproduced,True
+TN,No forbidden data fields,True
+TN,Positive indicator limit,True
+TN,Negative indicator limit,True
+TN,Score calibration disclosed,True
+TN,JSON round-trip consistency,True
+TN,JSON file saved,True
+FP,Valid fraud score,True
+FP,Valid threshold,True
+FP,Correct adaptive threshold,True
+FP,Prediction consistency,True
+FP,Investigation decision consistency,True
+FP,SHAP margin reconstruction,True
+FP,SHAP score reconstruction,True
+FP,Positive indicator consistency,True
+FP,Negative indicator consistency,True
+FP,Sensitive indicator exclusion,True
+FP,Correct feature count,True
+FP,Strict JSON compatibility,True
+FP,Reference amount reproduced,True
+FP,Reference fraud score reproduced,True
+FP,Reference threshold reproduced,True
+FP,Reference threshold type reproduced,True
+FP,Reference prediction reproduced,True
+FP,Reference decision reproduced,True
+FP,Reference base value reproduced,True
+FP,Reference raw margin reproduced,True
+FP,No forbidden data fields,True
+FP,Positive indicator limit,True
+FP,Negative indicator limit,True
+FP,Score calibration disclosed,True
+FP,JSON round-trip consistency,True
+FP,JSON file saved,True
+FN,Valid fraud score,True
+FN,Valid threshold,True
+FN,Correct adaptive threshold,True
+FN,Prediction consistency,True
+FN,Investigation decision consistency,True
+FN,SHAP margin reconstruction,True
+FN,SHAP score reconstruction,True
+FN,Positive indicator consistency,True
+FN,Negative indicator consistency,True
+FN,Sensitive indicator exclusion,True
+FN,Correct feature count,True
+FN,Strict JSON compatibility,True
+FN,Reference amount reproduced,True
+FN,Reference fraud score reproduced,True
+FN,Reference threshold reproduced,True
+FN,Reference threshold type reproduced,True
+FN,Reference prediction reproduced,True
+FN,Reference decision reproduced,True
+FN,Reference base value reproduced,True
+FN,Reference raw margin reproduced,True
+FN,No forbidden data fields,True
+FN,Positive indicator limit,True
+FN,Negative indicator limit,True
+FN,Score calibration disclosed,True
+FN,JSON round-trip consistency,True
+FN,JSON file saved,True

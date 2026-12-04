@@ -1,0 +1,106 @@
+{
+    "schema_version": "1.0",
+    "case_id": "CASE-004",
+    "generation_method": "Rule-based query generation",
+    "model_decision": "Not flagged",
+    "configuration": {
+        "max_queries": 6,
+        "min_history_count": 10,
+        "min_shap_contribution": 0.25
+    },
+    "queries": [
+        {
+            "topic": "below_threshold",
+            "query": "How should score-increasing risk indicators be reviewed when a transaction remains below the configured model decision threshold?",
+            "priority": 100,
+            "reasons": [
+                "The transaction remains below the model threshold despite score-increasing indicators."
+            ],
+            "trigger_features": [
+                "hour",
+                "tx_count_last_1h",
+                "tx_count_last_7d",
+                "tx_count_last_24h",
+                "hour_frequency"
+            ],
+            "query_id": "IQ-001"
+        },
+        {
+            "topic": "historical_similarity",
+            "query": "How should similar historical fraudulent and legitimate transactions be compared without treating similarity as proof of fraud?",
+            "priority": 95,
+            "reasons": [
+                "Both fraudulent and legitimate historical comparison cases are available."
+            ],
+            "trigger_features": [],
+            "query_id": "IQ-002"
+        },
+        {
+            "topic": "conflicting_indicators",
+            "query": "How should conflicting score-increasing and score-reducing SHAP contributions be interpreted during fraud investigation?",
+            "priority": 90,
+            "reasons": [
+                "Both score-increasing and score-reducing SHAP contributions are present."
+            ],
+            "trigger_features": [
+                "hour",
+                "amt"
+            ],
+            "query_id": "IQ-003"
+        },
+        {
+            "topic": "low_value_payment",
+            "query": "How should suspicious small card payments be investigated, including possible authentication-related risks?",
+            "priority": 85,
+            "reasons": [
+                "Transaction belongs to the configured small-payment threshold group and has score-increasing indicators or a model alert."
+            ],
+            "trigger_features": [
+                "amt"
+            ],
+            "query_id": "IQ-004"
+        },
+        {
+            "topic": "new_merchant",
+            "query": "What should an investigator verify when reviewing payments to unfamiliar merchants?",
+            "priority": 85,
+            "reasons": [
+                "No previous merchant activity is recorded in the available transaction history."
+            ],
+            "trigger_features": [
+                "is_new_merchant"
+            ],
+            "query_id": "IQ-005"
+        },
+        {
+            "topic": "transaction_time",
+            "query": "How should transaction timing be evaluated against the customer's usual payment hours?",
+            "priority": 64.8532,
+            "reasons": [
+                "hour has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly.",
+                "hour_frequency has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+            ],
+            "trigger_features": [
+                "hour",
+                "hour_frequency"
+            ],
+            "query_id": "IQ-006"
+        }
+    ],
+    "query_summary": {
+        "candidate_topics": 7,
+        "selected_queries": 6,
+        "omitted_topics": [
+            "transaction_velocity"
+        ]
+    },
+    "limitations": [
+        "Query generation rules are project-defined.",
+        "Priority values are heuristic, not probabilities.",
+        "SHAP contributions do not prove anomalies.",
+        "Historical similarity does not establish fraud.",
+        "The original model decision is preserved.",
+        "The current transaction label is not used.",
+        "Human review is required before adverse action."
+    ]
+}

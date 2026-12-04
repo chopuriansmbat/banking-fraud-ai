@@ -61,3 +61,35 @@ results/hyperparameter_tuning_fast/tuned_xgboost.json
 
 # External source documents
 knowledge_base/**/*.pdf
+
+# Local model caches
+.cache/
+
+# Temporary and backup files
+.tmp/
+*.bak
+*_backup.py
+*.before_update.py
+
+# Local audit reports
+/project_audit.txt
+/pipeline_contract.txt
+/knowledge_review.txt
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Authentication credentials
+.modal.toml
+kaggle.json
+*.pem
+*.key
+*.p12
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Local generated folders
+modal_download/
+modal_results/

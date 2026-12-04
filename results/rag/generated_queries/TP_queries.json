@@ -1,0 +1,77 @@
+{
+    "schema_version": "1.0",
+    "case_id": "CASE-001",
+    "generation_method": "Rule-based query generation",
+    "model_decision": "Flagged for investigation",
+    "configuration": {
+        "max_queries": 6,
+        "min_history_count": 10,
+        "min_shap_contribution": 0.25
+    },
+    "queries": [
+        {
+            "topic": "historical_similarity",
+            "query": "How should similar historical fraudulent and legitimate transactions be compared without treating similarity as proof of fraud?",
+            "priority": 95,
+            "reasons": [
+                "Both fraudulent and legitimate historical comparison cases are available."
+            ],
+            "trigger_features": [],
+            "query_id": "IQ-001"
+        },
+        {
+            "topic": "transaction_velocity",
+            "query": "How should transaction frequency, recent spending and intervals between payments be evaluated against historical behavior?",
+            "priority": 85,
+            "reasons": [
+                "amount_sum_last_24h has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly.",
+                "amount_sum_last_1h has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+            ],
+            "trigger_features": [
+                "amount_sum_last_24h",
+                "amount_sum_last_1h"
+            ],
+            "query_id": "IQ-002"
+        },
+        {
+            "topic": "merchant_category",
+            "query": "How should merchant category and category spending patterns be evaluated against previous customer behavior?",
+            "priority": 81.0777,
+            "reasons": [
+                "category has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+            ],
+            "trigger_features": [
+                "category"
+            ],
+            "query_id": "IQ-003"
+        },
+        {
+            "topic": "transaction_amount",
+            "query": "How should transaction amount be evaluated against previous customer spending behavior?",
+            "priority": 74.3425,
+            "reasons": [
+                "amount_to_max_ratio has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly.",
+                "amt has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+            ],
+            "trigger_features": [
+                "amount_to_max_ratio",
+                "amt"
+            ],
+            "query_id": "IQ-004"
+        }
+    ],
+    "query_summary": {
+        "candidate_topics": 4,
+        "selected_queries": 4,
+        "omitted_topics": []
+    },
+    "limitations": [
+        "Query generation rules are project-defined.",
+        "Priority values are heuristic, not probabilities.",
+        "SHAP contributions do not prove anomalies.",
+        "Historical similarity does not establish fraud.",
+        "The original model decision is preserved.",
+        "The current transaction label is not used.",
+        "Human review is required before adverse action."
+    ]
+}

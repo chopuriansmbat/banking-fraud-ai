@@ -1,0 +1,432 @@
+[
+  {
+    "schema_version": "2.0",
+    "case_id": "CASE-001",
+    "generation_method": "topic_registry_v2",
+    "model_decision": {
+      "prediction": 1,
+      "decision": "Flagged for investigation",
+      "fraud_score": 0.9999908208847046,
+      "threshold": 0.12436853349208832,
+      "threshold_type": "Global"
+    },
+    "queries": [
+      {
+        "topic": "transaction_velocity",
+        "query": "How should unusual recent transaction counts, payment intervals and spending totals be compared with normal customer activity?",
+        "priority": 90,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "amount_sum_last_1h",
+          "amount_sum_last_24h"
+        ],
+        "document_hints": [
+          "PB-003",
+          "PB-008"
+        ],
+        "max_shap_strength": 4.973142623901367,
+        "query_id": "QUERY-001"
+      },
+      {
+        "topic": "transaction_amount",
+        "query": "How should unusual transaction amounts be investigated using valid customer spending statistics and independent evidence?",
+        "priority": 80,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "amount_to_max_ratio",
+          "amt"
+        ],
+        "document_hints": [
+          "PB-001",
+          "PB-008"
+        ],
+        "max_shap_strength": 2.4342470169067383,
+        "query_id": "QUERY-002"
+      },
+      {
+        "topic": "merchant_category",
+        "query": "How should unusual merchant categories and category-specific spending patterns be assessed without assuming fraud or payment channel?",
+        "priority": 75,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "category"
+        ],
+        "document_hints": [
+          "PB-006",
+          "KN-021"
+        ],
+        "max_shap_strength": 3.107766628265381,
+        "query_id": "QUERY-003"
+      },
+      {
+        "topic": "historical_similarity",
+        "query": "How should similar historical fraudulent and legitimate transactions be compared while accounting for selection bias, label availability and limitations of historical similarity?",
+        "priority": 55,
+        "reasons": [
+          "Historical candidates are available for cautious comparison."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-010"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-004"
+      },
+      {
+        "topic": "model_explanation",
+        "query": "How should positive and negative SHAP contributions on the raw log-odds scale be interpreted without treating them as independent evidence of fraud?",
+        "priority": 35,
+        "reasons": [
+          "Material model attributions require non-causal interpretation."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-009"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-005"
+      }
+    ],
+    "query_summary": {
+      "generated_queries": 5,
+      "candidate_topics": 5,
+      "selected_topics": [
+        "transaction_velocity",
+        "transaction_amount",
+        "merchant_category",
+        "historical_similarity",
+        "model_explanation"
+      ],
+      "excluded_topics": [],
+      "history_sufficient": true,
+      "verified_suspicious_evidence": false,
+      "historical_candidates_available": true,
+      "mandatory_privacy_policy": "PB-012"
+    }
+  },
+  {
+    "schema_version": "2.0",
+    "case_id": "CASE-002",
+    "generation_method": "topic_registry_v2",
+    "model_decision": {
+      "prediction": 0,
+      "decision": "Not flagged",
+      "fraud_score": 2.857352956198156e-05,
+      "threshold": 0.044701606035232544,
+      "threshold_type": "Small"
+    },
+    "queries": [
+      {
+        "topic": "transaction_time",
+        "query": "How should unusual payment times be assessed using previous customer activity while accounting for timestamp and timezone uncertainty?",
+        "priority": 70,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "hour"
+        ],
+        "document_hints": [
+          "PB-004",
+          "PB-008"
+        ],
+        "max_shap_strength": 0.6272228360176086,
+        "query_id": "QUERY-001"
+      },
+      {
+        "topic": "historical_similarity",
+        "query": "How should similar historical fraudulent and legitimate transactions be compared while accounting for selection bias, label availability and limitations of historical similarity?",
+        "priority": 55,
+        "reasons": [
+          "Historical candidates are available for cautious comparison."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-010"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-002"
+      },
+      {
+        "topic": "model_explanation",
+        "query": "How should positive and negative SHAP contributions on the raw log-odds scale be interpreted without treating them as independent evidence of fraud?",
+        "priority": 35,
+        "reasons": [
+          "Material model attributions require non-causal interpretation."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-009"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-003"
+      }
+    ],
+    "query_summary": {
+      "generated_queries": 3,
+      "candidate_topics": 3,
+      "selected_topics": [
+        "transaction_time",
+        "historical_similarity",
+        "model_explanation"
+      ],
+      "excluded_topics": [],
+      "history_sufficient": true,
+      "verified_suspicious_evidence": false,
+      "historical_candidates_available": true,
+      "mandatory_privacy_policy": "PB-012"
+    }
+  },
+  {
+    "schema_version": "2.0",
+    "case_id": "CASE-003",
+    "generation_method": "topic_registry_v2",
+    "model_decision": {
+      "prediction": 1,
+      "decision": "Flagged for investigation",
+      "fraud_score": 0.087985560297966,
+      "threshold": 0.044701606035232544,
+      "threshold_type": "Small"
+    },
+    "queries": [
+      {
+        "topic": "transaction_velocity",
+        "query": "How should unusual recent transaction counts, payment intervals and spending totals be compared with normal customer activity?",
+        "priority": 90,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "tx_count_last_7d"
+        ],
+        "document_hints": [
+          "PB-003",
+          "PB-008"
+        ],
+        "max_shap_strength": 0.2535688877105713,
+        "query_id": "QUERY-001"
+      },
+      {
+        "topic": "low_value_payment",
+        "query": "How should suspicious low-value card payments be investigated using recent activity, spending history and applicable authentication limitations?",
+        "priority": 90,
+        "reasons": [
+          "A low-value payment is flagged or supported by independently verified suspicious evidence."
+        ],
+        "trigger_features": [
+          "amount"
+        ],
+        "document_hints": [
+          "PB-002",
+          "PB-003",
+          "KN-004",
+          "KN-020"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-002"
+      },
+      {
+        "topic": "transaction_amount",
+        "query": "How should unusual transaction amounts be investigated using valid customer spending statistics and independent evidence?",
+        "priority": 80,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "amt"
+        ],
+        "document_hints": [
+          "PB-001",
+          "PB-008"
+        ],
+        "max_shap_strength": 2.2855875492095947,
+        "query_id": "QUERY-003"
+      },
+      {
+        "topic": "merchant_category",
+        "query": "How should unusual merchant categories and category-specific spending patterns be assessed without assuming fraud or payment channel?",
+        "priority": 75,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "category"
+        ],
+        "document_hints": [
+          "PB-006",
+          "KN-021"
+        ],
+        "max_shap_strength": 1.6161768436431885,
+        "query_id": "QUERY-004"
+      },
+      {
+        "topic": "transaction_time",
+        "query": "How should unusual payment times be assessed using previous customer activity while accounting for timestamp and timezone uncertainty?",
+        "priority": 70,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "hour"
+        ],
+        "document_hints": [
+          "PB-004",
+          "PB-008"
+        ],
+        "max_shap_strength": 1.091982364654541,
+        "query_id": "QUERY-005"
+      },
+      {
+        "topic": "historical_similarity",
+        "query": "How should similar historical fraudulent and legitimate transactions be compared while accounting for selection bias, label availability and limitations of historical similarity?",
+        "priority": 55,
+        "reasons": [
+          "Historical candidates are available for cautious comparison."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-010"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-006"
+      }
+    ],
+    "query_summary": {
+      "generated_queries": 6,
+      "candidate_topics": 7,
+      "selected_topics": [
+        "transaction_velocity",
+        "low_value_payment",
+        "transaction_amount",
+        "merchant_category",
+        "transaction_time",
+        "historical_similarity"
+      ],
+      "excluded_topics": [
+        "model_explanation"
+      ],
+      "history_sufficient": true,
+      "verified_suspicious_evidence": false,
+      "historical_candidates_available": true,
+      "mandatory_privacy_policy": "PB-012"
+    }
+  },
+  {
+    "schema_version": "2.0",
+    "case_id": "CASE-004",
+    "generation_method": "topic_registry_v2",
+    "model_decision": {
+      "prediction": 0,
+      "decision": "Not flagged",
+      "fraud_score": 0.0011264965869486332,
+      "threshold": 0.044701606035232544,
+      "threshold_type": "Small"
+    },
+    "queries": [
+      {
+        "topic": "transaction_velocity",
+        "query": "How should unusual recent transaction counts, payment intervals and spending totals be compared with normal customer activity?",
+        "priority": 90,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "tx_count_last_1h",
+          "tx_count_last_24h",
+          "tx_count_last_7d"
+        ],
+        "document_hints": [
+          "PB-003",
+          "PB-008"
+        ],
+        "max_shap_strength": 0.4476337134838104,
+        "query_id": "QUERY-001"
+      },
+      {
+        "topic": "transaction_time",
+        "query": "How should unusual payment times be assessed using previous customer activity while accounting for timestamp and timezone uncertainty?",
+        "priority": 70,
+        "reasons": [
+          "A material positive SHAP attribution supports reviewing this topic."
+        ],
+        "trigger_features": [
+          "hour",
+          "hour_frequency"
+        ],
+        "document_hints": [
+          "PB-004",
+          "PB-008"
+        ],
+        "max_shap_strength": 1.4853209257125854,
+        "query_id": "QUERY-002"
+      },
+      {
+        "topic": "new_merchant",
+        "query": "How should a previously unseen merchant be investigated using sufficient customer history and complementary behavioral evidence?",
+        "priority": 65,
+        "reasons": [
+          "The merchant is previously unseen within sufficient observed history."
+        ],
+        "trigger_features": [
+          "is_new_merchant"
+        ],
+        "document_hints": [
+          "PB-007",
+          "PB-008"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-003"
+      },
+      {
+        "topic": "historical_similarity",
+        "query": "How should similar historical fraudulent and legitimate transactions be compared while accounting for selection bias, label availability and limitations of historical similarity?",
+        "priority": 55,
+        "reasons": [
+          "Historical candidates are available for cautious comparison."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-010"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-004"
+      },
+      {
+        "topic": "model_explanation",
+        "query": "How should positive and negative SHAP contributions on the raw log-odds scale be interpreted without treating them as independent evidence of fraud?",
+        "priority": 35,
+        "reasons": [
+          "Material model attributions require non-causal interpretation."
+        ],
+        "trigger_features": [],
+        "document_hints": [
+          "PB-009"
+        ],
+        "max_shap_strength": 0.0,
+        "query_id": "QUERY-005"
+      }
+    ],
+    "query_summary": {
+      "generated_queries": 5,
+      "candidate_topics": 5,
+      "selected_topics": [
+        "transaction_velocity",
+        "transaction_time",
+        "new_merchant",
+        "historical_similarity",
+        "model_explanation"
+      ],
+      "excluded_topics": [],
+      "history_sufficient": true,
+      "verified_suspicious_evidence": false,
+      "historical_candidates_available": true,
+      "mandatory_privacy_policy": "PB-012"
+    }
+  }
+]

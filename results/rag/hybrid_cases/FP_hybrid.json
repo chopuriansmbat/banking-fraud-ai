@@ -1,0 +1,2245 @@
+{
+    "schema_version": "1.0",
+    "case_id": "CASE-003",
+    "transaction_time": "2020-05-15T02:37:50",
+    "retrieval_method": "Hybrid historical and knowledge retrieval",
+    "evidence": {
+        "schema_version": "1.0",
+        "case_id": "CASE-003",
+        "transaction": {
+            "amount": 9.37,
+            "currency": "USD",
+            "category": "grocery_net",
+            "hour": 2,
+            "day_of_week": 4,
+            "month": 5,
+            "is_weekend": false,
+            "distance_km": 98.02323186450262
+        },
+        "model_prediction": {
+            "model_name": "XGBoost V2 Baseline Adaptive",
+            "fraud_score": 0.087985560297966,
+            "threshold": 0.044701606035232544,
+            "threshold_type": "Small",
+            "score_margin": 0.04328395426273346,
+            "prediction": 1,
+            "decision": "Flagged for investigation",
+            "score_calibrated": false
+        },
+        "behavioral_context": {
+            "previous_tx_count": 963,
+            "previous_avg_amt": 61.75122533748702,
+            "previous_std_amt": 141.07032283354206,
+            "previous_max_amt": 2430.43,
+            "amount_ratio": 0.1517378796742969,
+            "amount_zscore": -0.37131286216233444,
+            "amount_to_max_ratio": 0.0038552848672868587,
+            "minutes_since_last_tx": 1662.8333333333333,
+            "tx_count_last_1h": 0,
+            "tx_count_last_24h": 0,
+            "tx_count_last_7d": 14,
+            "amount_sum_last_1h": 0.0,
+            "amount_sum_last_24h": 0.0,
+            "amount_sum_last_7d": 385.56000000000495,
+            "previous_category_count": 45,
+            "category_frequency": 0.04672897196261682,
+            "category_avg_amt": 49.45999999999999,
+            "category_amount_ratio": 0.18944601698342098,
+            "previous_merchant_count": 1,
+            "merchant_frequency": 0.0010384215991692627,
+            "is_new_merchant": 0,
+            "hour_frequency": 0.028037383177570093
+        },
+        "risk_indicators": [
+            {
+                "feature": "amt",
+                "description": "Current transaction amount",
+                "value": 9.37,
+                "unit": "USD",
+                "shap_value": 2.2855875492095947,
+                "direction": "increases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "category",
+                "description": "Transaction category",
+                "value": "grocery_net",
+                "unit": null,
+                "shap_value": 1.6161768436431885,
+                "direction": "increases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "hour",
+                "description": "Transaction hour",
+                "value": 2,
+                "unit": "hour",
+                "shap_value": 1.091982364654541,
+                "direction": "increases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "tx_count_last_7d",
+                "description": "Previous transactions within seven days",
+                "value": 14,
+                "unit": null,
+                "shap_value": 0.2535688877105713,
+                "direction": "increases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "minutes_since_last_tx",
+                "description": "Minutes since previous transaction",
+                "value": 1662.8333333333333,
+                "unit": "minutes",
+                "shap_value": 0.23617973923683167,
+                "direction": "increases_model_score",
+                "sensitive_feature": false
+            }
+        ],
+        "score_reducing_indicators": [
+            {
+                "feature": "amount_sum_last_24h",
+                "description": "Previous spending within 24 hours",
+                "value": 0.0,
+                "unit": "USD",
+                "shap_value": -1.0396595001220703,
+                "direction": "decreases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "amount_sum_last_7d",
+                "description": "Previous spending within seven days",
+                "value": 385.56000000000495,
+                "unit": "USD",
+                "shap_value": -0.3395242691040039,
+                "direction": "decreases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "previous_tx_count",
+                "description": "Number of previous transactions",
+                "value": 963,
+                "unit": null,
+                "shap_value": -0.17292489111423492,
+                "direction": "decreases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "amount_zscore",
+                "description": "Amount deviation from historical average",
+                "value": -0.37131286216233444,
+                "unit": "standard deviations",
+                "shap_value": -0.15517638623714447,
+                "direction": "decreases_model_score",
+                "sensitive_feature": false
+            },
+            {
+                "feature": "amount_to_max_ratio",
+                "description": "Amount relative to historical maximum",
+                "value": 0.0038552848672868587,
+                "unit": "ratio",
+                "shap_value": -0.10973038524389267,
+                "direction": "decreases_model_score",
+                "sensitive_feature": false
+            }
+        ],
+        "explanation": {
+            "method": "TreeSHAP",
+            "contribution_scale": "raw_log_odds",
+            "feature_count": 32,
+            "base_value": -5.895378589630127,
+            "raw_margin": -2.3384830951690674,
+            "reconstructed_margin": -2.3384821130384807,
+            "reconstructed_score": 0.08798564025529695,
+            "margin_reconstruction_error": 9.821305866353214e-07,
+            "score_reconstruction_error": 7.995733095067514e-08,
+            "missing_features": []
+        },
+        "investigation_required": true,
+        "limitations": [
+            "The fraud score is not a calibrated probability.",
+            "A flagged transaction is not confirmed fraud.",
+            "An unflagged transaction is not guaranteed legitimate.",
+            "SHAP contributions explain model behavior, not causality.",
+            "Score-reducing indicators do not establish legitimacy.",
+            "Missing historical values do not imply zero activity.",
+            "Demographic attributes must not be used as standalone fraud evidence.",
+            "Human verification is required before adverse action."
+        ],
+        "data_source": {
+            "type": "synthetic_card_payment_dataset",
+            "historical_context": "strictly_prior_transactions"
+        }
+    },
+    "historical_context": {
+        "schema_version": "1.0",
+        "case_id": "CASE-003",
+        "query_time": "2020-05-15T02:37:50",
+        "retrieval_method": "Exact FAISS nearest neighbors",
+        "distance_metric": "squared_l2",
+        "vector_dimension": 42,
+        "historical_corpus": {
+            "transactions": 829872,
+            "start": "2019-01-01 00:00:18",
+            "end": "2019-12-10 17:40:09",
+            "data_type": "synthetic"
+        },
+        "query_features": {
+            "amt": 9.37,
+            "hour": 2,
+            "category": "grocery_net",
+            "distance_km": 98.02323186450262,
+            "previous_tx_count": 963,
+            "previous_avg_amt": 61.75122533748702,
+            "previous_std_amt": 141.07032283354206,
+            "amount_ratio": 0.1517378796742969,
+            "amount_zscore": -0.37131286216233444,
+            "amount_to_max_ratio": 0.0038552848672868587,
+            "minutes_since_last_tx": 1662.8333333333333,
+            "tx_count_last_1h": 0,
+            "tx_count_last_24h": 0,
+            "tx_count_last_7d": 14,
+            "amount_sum_last_1h": 0.0,
+            "amount_sum_last_24h": 0.0,
+            "amount_sum_last_7d": 385.56000000000495,
+            "category_amount_ratio": 0.18944601698342098,
+            "is_new_merchant": 0,
+            "hour_frequency": 0.028037383177570093
+        },
+        "similar_cases": {
+            "all": [
+                {
+                    "rank": 1,
+                    "historical_id": 482789,
+                    "transaction_time": "2019-07-30T03:53:57",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 2.3417930603027344,
+                    "euclidean_distance": 1.5302918219420552,
+                    "features": {
+                        "amt": 28.34,
+                        "hour": 3,
+                        "category": "grocery_net",
+                        "distance_km": 102.14093987071493,
+                        "previous_tx_count": 366,
+                        "previous_avg_amt": 60.52497267759563,
+                        "previous_std_amt": 122.21481182512741,
+                        "amount_ratio": 0.4682364773787092,
+                        "amount_zscore": -0.26334756153491357,
+                        "amount_to_max_ratio": 0.01681489963866359,
+                        "minutes_since_last_tx": 1578.85,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 13,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 496.2799999999952,
+                        "category_amount_ratio": 0.5587768950814554,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.02185792349726776
+                    }
+                },
+                {
+                    "rank": 2,
+                    "historical_id": 676675,
+                    "transaction_time": "2019-10-15T03:38:01",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 2.9102859497070312,
+                    "euclidean_distance": 1.7059560222077916,
+                    "features": {
+                        "amt": 30.73,
+                        "hour": 3,
+                        "category": "grocery_net",
+                        "distance_km": 73.70208213280411,
+                        "previous_tx_count": 537,
+                        "previous_avg_amt": 63.499515828677836,
+                        "previous_std_amt": 127.6957824713062,
+                        "amount_ratio": 0.4839406977985433,
+                        "amount_zscore": -0.2566217551941568,
+                        "amount_to_max_ratio": 0.027533128455080595,
+                        "minutes_since_last_tx": 1917.05,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 9,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 526.1399999999994,
+                        "category_amount_ratio": 0.6155541088687466,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.020484171322160148
+                    }
+                },
+                {
+                    "rank": 3,
+                    "historical_id": 713663,
+                    "transaction_time": "2019-11-01T04:53:25",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 3.1744422912597656,
+                    "euclidean_distance": 1.781696464401208,
+                    "features": {
+                        "amt": 8.09,
+                        "hour": 4,
+                        "category": "shopping_pos",
+                        "distance_km": 72.30582001083964,
+                        "previous_tx_count": 865,
+                        "previous_avg_amt": 65.71197687861272,
+                        "previous_std_amt": 171.72509247839236,
+                        "amount_ratio": 0.1231130211611858,
+                        "amount_zscore": -0.33554779937511525,
+                        "amount_to_max_ratio": 0.002007643438554695,
+                        "minutes_since_last_tx": 2404.9,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 12,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 450.8400000000038,
+                        "category_amount_ratio": 0.15935527035242097,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.03699421965317919
+                    }
+                },
+                {
+                    "rank": 4,
+                    "historical_id": 622692,
+                    "transaction_time": "2019-09-22T02:30:25",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 3.2119903564453125,
+                    "euclidean_distance": 1.7922026549598995,
+                    "features": {
+                        "amt": 9.8,
+                        "hour": 2,
+                        "category": "misc_net",
+                        "distance_km": 112.11760021153297,
+                        "previous_tx_count": 484,
+                        "previous_avg_amt": 57.2730785123967,
+                        "previous_std_amt": 110.08598919577013,
+                        "amount_ratio": 0.17111006173483062,
+                        "amount_zscore": -0.43123633497059743,
+                        "amount_to_max_ratio": 0.005814608908218178,
+                        "minutes_since_last_tx": 1734.7333333333333,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 15,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 647.0799999999908,
+                        "category_amount_ratio": 0.19145214140463357,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.024793388429752067
+                    }
+                },
+                {
+                    "rank": 5,
+                    "historical_id": 683533,
+                    "transaction_time": "2019-10-19T01:38:22",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 3.2558822631835938,
+                    "euclidean_distance": 1.8044063464706595,
+                    "features": {
+                        "amt": 4.99,
+                        "hour": 1,
+                        "category": "misc_net",
+                        "distance_km": 93.71208362517908,
+                        "previous_tx_count": 786,
+                        "previous_avg_amt": 62.577277353689574,
+                        "previous_std_amt": 118.50488679957587,
+                        "amount_ratio": 0.07974140472421477,
+                        "amount_zscore": -0.4859485453210498,
+                        "amount_to_max_ratio": 0.0024233770901020343,
+                        "minutes_since_last_tx": 2442.0666666666666,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 20,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 526.7999999999884,
+                        "category_amount_ratio": 0.07603772544976478,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.039440203562340966
+                    }
+                }
+            ],
+            "fraud": [
+                {
+                    "rank": 1,
+                    "historical_id": 662250,
+                    "transaction_time": "2019-10-09T03:57:34",
+                    "historical_label": "fraud",
+                    "squared_l2_distance": 3.3491392135620117,
+                    "euclidean_distance": 1.8300653577296118,
+                    "features": {
+                        "amt": 10.16,
+                        "hour": 3,
+                        "category": "grocery_net",
+                        "distance_km": 110.42681931736531,
+                        "previous_tx_count": 541,
+                        "previous_avg_amt": 69.50560073937153,
+                        "previous_std_amt": 114.27432912959094,
+                        "amount_ratio": 0.14617527065333105,
+                        "amount_zscore": -0.519325741760178,
+                        "amount_to_max_ratio": 0.0070073314895407295,
+                        "minutes_since_last_tx": 1862.9666666666667,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 11,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 567.0400000000081,
+                        "category_amount_ratio": 0.10381503534504377,
+                        "is_new_merchant": 1,
+                        "hour_frequency": 0.053604436229205174
+                    }
+                },
+                {
+                    "rank": 2,
+                    "historical_id": 435675,
+                    "transaction_time": "2019-07-14T01:12:32",
+                    "historical_label": "fraud",
+                    "squared_l2_distance": 5.6004252433776855,
+                    "euclidean_distance": 2.366521760596696,
+                    "features": {
+                        "amt": 13.04,
+                        "hour": 1,
+                        "category": "grocery_net",
+                        "distance_km": 99.08056276944092,
+                        "previous_tx_count": 323,
+                        "previous_avg_amt": 62.734922600619186,
+                        "previous_std_amt": 80.71750122466392,
+                        "amount_ratio": 0.20785870866558295,
+                        "amount_zscore": -0.6156647795910025,
+                        "amount_to_max_ratio": 0.017045974457182447,
+                        "minutes_since_last_tx": 1484.45,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 10,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 639.5099999999984,
+                        "category_amount_ratio": 0.4395011796427367,
+                        "is_new_merchant": 1,
+                        "hour_frequency": 0.05572755417956656
+                    }
+                },
+                {
+                    "rank": 3,
+                    "historical_id": 236806,
+                    "transaction_time": "2019-04-29T00:54:47",
+                    "historical_label": "fraud",
+                    "squared_l2_distance": 6.633154392242432,
+                    "euclidean_distance": 2.5754910972943454,
+                    "features": {
+                        "amt": 18.55,
+                        "hour": 0,
+                        "category": "gas_transport",
+                        "distance_km": 124.57104638693536,
+                        "previous_tx_count": 181,
+                        "previous_avg_amt": 68.38883977900554,
+                        "previous_std_amt": 159.66573110471128,
+                        "amount_ratio": 0.2712430867367135,
+                        "amount_zscore": -0.31214487563596505,
+                        "amount_to_max_ratio": 0.009004198723393928,
+                        "minutes_since_last_tx": 1735.0833333333333,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 9,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 393.8199999999997,
+                        "category_amount_ratio": 0.29888020623539835,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.049723756906077346
+                    }
+                }
+            ],
+            "legitimate": [
+                {
+                    "rank": 1,
+                    "historical_id": 482789,
+                    "transaction_time": "2019-07-30T03:53:57",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 2.3417930603027344,
+                    "euclidean_distance": 1.5302918219420552,
+                    "features": {
+                        "amt": 28.34,
+                        "hour": 3,
+                        "category": "grocery_net",
+                        "distance_km": 102.14093987071493,
+                        "previous_tx_count": 366,
+                        "previous_avg_amt": 60.52497267759563,
+                        "previous_std_amt": 122.21481182512741,
+                        "amount_ratio": 0.4682364773787092,
+                        "amount_zscore": -0.26334756153491357,
+                        "amount_to_max_ratio": 0.01681489963866359,
+                        "minutes_since_last_tx": 1578.85,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 13,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 496.2799999999952,
+                        "category_amount_ratio": 0.5587768950814554,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.02185792349726776
+                    }
+                },
+                {
+                    "rank": 2,
+                    "historical_id": 676675,
+                    "transaction_time": "2019-10-15T03:38:01",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 2.9102859497070312,
+                    "euclidean_distance": 1.7059560222077916,
+                    "features": {
+                        "amt": 30.73,
+                        "hour": 3,
+                        "category": "grocery_net",
+                        "distance_km": 73.70208213280411,
+                        "previous_tx_count": 537,
+                        "previous_avg_amt": 63.499515828677836,
+                        "previous_std_amt": 127.6957824713062,
+                        "amount_ratio": 0.4839406977985433,
+                        "amount_zscore": -0.2566217551941568,
+                        "amount_to_max_ratio": 0.027533128455080595,
+                        "minutes_since_last_tx": 1917.05,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 9,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 526.1399999999994,
+                        "category_amount_ratio": 0.6155541088687466,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.020484171322160148
+                    }
+                },
+                {
+                    "rank": 3,
+                    "historical_id": 713663,
+                    "transaction_time": "2019-11-01T04:53:25",
+                    "historical_label": "legitimate",
+                    "squared_l2_distance": 3.1744422912597656,
+                    "euclidean_distance": 1.781696464401208,
+                    "features": {
+                        "amt": 8.09,
+                        "hour": 4,
+                        "category": "shopping_pos",
+                        "distance_km": 72.30582001083964,
+                        "previous_tx_count": 865,
+                        "previous_avg_amt": 65.71197687861272,
+                        "previous_std_amt": 171.72509247839236,
+                        "amount_ratio": 0.1231130211611858,
+                        "amount_zscore": -0.33554779937511525,
+                        "amount_to_max_ratio": 0.002007643438554695,
+                        "minutes_since_last_tx": 2404.9,
+                        "tx_count_last_1h": 0,
+                        "tx_count_last_24h": 0,
+                        "tx_count_last_7d": 12,
+                        "amount_sum_last_1h": 0.0,
+                        "amount_sum_last_24h": 0.0,
+                        "amount_sum_last_7d": 450.8400000000038,
+                        "category_amount_ratio": 0.15935527035242097,
+                        "is_new_merchant": 0,
+                        "hour_frequency": 0.03699421965317919
+                    }
+                }
+            ]
+        },
+        "retrieval_summary": {
+            "all_count": 5,
+            "fraud_count": 3,
+            "legitimate_count": 3,
+            "total_retrieved": 11,
+            "unique_historical_cases": 8,
+            "overlapping_results": 3,
+            "retrieval_time_ms": 141.64509996771812
+        },
+        "limitations": [
+            "Historical labels are synthetic.",
+            "Label adjudication timestamps are unavailable.",
+            "Class-specific results are not representative samples.",
+            "Similarity does not establish fraud.",
+            "Distance is not a calibrated probability.",
+            "The same case may appear in multiple retrieval groups.",
+            "Queries must follow the historical corpus cutoff."
+        ]
+    },
+    "generated_queries": {
+        "schema_version": "1.0",
+        "case_id": "CASE-003",
+        "generation_method": "Rule-based query generation",
+        "model_decision": "Flagged for investigation",
+        "configuration": {
+            "max_queries": 6,
+            "min_history_count": 10,
+            "min_shap_contribution": 0.25
+        },
+        "queries": [
+            {
+                "topic": "low_value_payment",
+                "query": "How should suspicious small card payments be investigated, including possible authentication-related risks?",
+                "priority": 100,
+                "reasons": [
+                    "Transaction belongs to the configured small-payment threshold group and has score-increasing indicators or a model alert."
+                ],
+                "trigger_features": [
+                    "amt"
+                ],
+                "query_id": "IQ-001"
+            },
+            {
+                "topic": "historical_similarity",
+                "query": "How should similar historical fraudulent and legitimate transactions be compared without treating similarity as proof of fraud?",
+                "priority": 95,
+                "reasons": [
+                    "Both fraudulent and legitimate historical comparison cases are available."
+                ],
+                "trigger_features": [],
+                "query_id": "IQ-002"
+            },
+            {
+                "topic": "conflicting_indicators",
+                "query": "How should conflicting score-increasing and score-reducing SHAP contributions be interpreted during fraud investigation?",
+                "priority": 90,
+                "reasons": [
+                    "Both score-increasing and score-reducing SHAP contributions are present."
+                ],
+                "trigger_features": [
+                    "amt",
+                    "amount_sum_last_24h"
+                ],
+                "query_id": "IQ-003"
+            },
+            {
+                "topic": "transaction_amount",
+                "query": "How should transaction amount be evaluated against previous customer spending behavior?",
+                "priority": 72.8559,
+                "reasons": [
+                    "amt has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+                ],
+                "trigger_features": [
+                    "amt"
+                ],
+                "query_id": "IQ-004"
+            },
+            {
+                "topic": "merchant_category",
+                "query": "How should merchant category and category spending patterns be evaluated against previous customer behavior?",
+                "priority": 66.1618,
+                "reasons": [
+                    "category has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+                ],
+                "trigger_features": [
+                    "category"
+                ],
+                "query_id": "IQ-005"
+            },
+            {
+                "topic": "transaction_time",
+                "query": "How should transaction timing be evaluated against the customer's usual payment hours?",
+                "priority": 60.9198,
+                "reasons": [
+                    "hour has a positive SHAP contribution. Review this feature without assuming that it represents a confirmed anomaly."
+                ],
+                "trigger_features": [
+                    "hour"
+                ],
+                "query_id": "IQ-006"
+            }
+        ],
+        "query_summary": {
+            "candidate_topics": 7,
+            "selected_queries": 6,
+            "omitted_topics": [
+                "transaction_velocity"
+            ]
+        },
+        "limitations": [
+            "Query generation rules are project-defined.",
+            "Priority values are heuristic, not probabilities.",
+            "SHAP contributions do not prove anomalies.",
+            "Historical similarity does not establish fraud.",
+            "The original model decision is preserved.",
+            "The current transaction label is not used.",
+            "Human review is required before adverse action."
+        ]
+    },
+    "knowledge_context": {
+        "documents": [
+            {
+                "document_id": "PB-010",
+                "knowledge_type": "project_derived",
+                "topic": "similar_historical_fraud_cases",
+                "title": "Historical transaction similarity assessment",
+                "content": "Historical nearest-neighbor candidates are available for comparative investigation. Verify that candidate transactions precede the investigated transaction. Compare available fraud and legitimate candidates using distances, relevant features and data quality. Consider selection bias and missing evidence without changing the original model decision.",
+                "keywords": [
+                    "similar",
+                    "historical",
+                    "fraud",
+                    "cases"
+                ],
+                "limitations": [
+                    "Nearest neighbors are not necessarily sufficiently similar.",
+                    "No validated similarity acceptance threshold has been established.",
+                    "Class-specific retrieval counts do not represent fraud prevalence.",
+                    "Synthetic historical labels are not verified real-world fraud adjudications.",
+                    "Historical label availability at the investigation date is unverified.",
+                    "Similarity does not establish identity, authorization or fraud."
+                ],
+                "trigger": "Historical nearest-neighbor candidates are available for comparative investigation.",
+                "relevant_fields": [
+                    "similar_cases",
+                    "squared_l2_distance",
+                    "historical_label"
+                ],
+                "investigation_steps": [
+                    "Verify that candidate transactions precede the investigated transaction.",
+                    "Compare available fraud and legitimate candidates using distances, relevant features and data quality.",
+                    "Consider selection bias and missing evidence without changing the original model decision."
+                ],
+                "best_similarity_score": 0.8111882209777832,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-002",
+                    "IQ-005"
+                ],
+                "matched_topics": [
+                    "historical_similarity",
+                    "merchant_category"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.8111882209777832
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.8111882209777832
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.5971315503120422
+                    }
+                ],
+                "merged_rank": 1,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "PB-009",
+                "knowledge_type": "project_derived",
+                "topic": "conflicting_risk_indicators",
+                "title": "Competing model contributions and evidence",
+                "content": "Material positive and negative model contributions or independently verified conflicting evidence require balanced review. Review material score-increasing and score-reducing SHAP contributions. Distinguish model attribution from independently verified evidence. Preserve the original model decision and describe unresolved uncertainty.",
+                "keywords": [
+                    "conflicting",
+                    "risk",
+                    "indicators"
+                ],
+                "limitations": [
+                    "Opposite SHAP contribution signs are normal and do not necessarily indicate conflict.",
+                    "SHAP contributions are non-causal model attributions on the raw log-odds scale.",
+                    "Negative contributions do not prove legitimacy."
+                ],
+                "trigger": "Material positive and negative model contributions or independently verified conflicting evidence require balanced review.",
+                "relevant_fields": [
+                    "risk_indicators",
+                    "score_reducing_indicators",
+                    "fraud_score",
+                    "threshold"
+                ],
+                "investigation_steps": [
+                    "Review material score-increasing and score-reducing SHAP contributions.",
+                    "Distinguish model attribution from independently verified evidence.",
+                    "Preserve the original model decision and describe unresolved uncertainty."
+                ],
+                "best_similarity_score": 0.7949767112731934,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-003"
+                ],
+                "matched_topics": [
+                    "conflicting_indicators"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.7949767112731934
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.7949767112731934
+                    }
+                ],
+                "merged_rank": 2,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "PB-006",
+                "knowledge_type": "project_derived",
+                "topic": "unusual_merchant_category",
+                "title": "Unusual merchant category",
+                "content": "Category or category spending differs from prior behavior. Compare category frequency and amounts. Check merchant description and purchase purpose. Consider legitimate changes in spending.",
+                "keywords": [
+                    "unusual",
+                    "merchant",
+                    "category"
+                ],
+                "limitations": [
+                    "Category alone does not establish fraud or payment channel.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Category or category spending differs from prior behavior.",
+                "relevant_fields": [
+                    "category",
+                    "category_frequency",
+                    "category_amount_ratio",
+                    "previous_category_count"
+                ],
+                "investigation_steps": [
+                    "Compare category frequency and amounts.",
+                    "Check merchant description and purchase purpose.",
+                    "Consider legitimate changes in spending."
+                ],
+                "best_similarity_score": 0.7576593160629272,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-004",
+                    "IQ-005"
+                ],
+                "matched_topics": [
+                    "transaction_amount",
+                    "merchant_category"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.6598983407020569
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.7576593160629272
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.7576593160629272
+                    }
+                ],
+                "merged_rank": 3,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "KN-020",
+                "knowledge_type": "source_based",
+                "topic": "low_value_fraud",
+                "title": "Small payment fraud hypothesis",
+                "content": "The report suggests that fraudsters may exploit low-value payments where SCA exemptions apply.",
+                "keywords": [
+                    "small amount",
+                    "SCA",
+                    "fraud"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "Hypothesis, not proof of mechanism in this dataset.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    12
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Small payment investigation",
+                "best_similarity_score": 0.717789888381958,
+                "retrieval_count": 5,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-003",
+                    "IQ-004"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "conflicting_indicators",
+                    "transaction_amount"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.717789888381958
+                    },
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.717789888381958
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6186972856521606
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.6186972856521606
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.5965969562530518
+                    }
+                ],
+                "merged_rank": 4,
+                "matched_query_count": 3
+            },
+            {
+                "document_id": "PB-004",
+                "knowledge_type": "project_derived",
+                "topic": "unusual_transaction_time",
+                "title": "Unusual transaction time",
+                "content": "Transaction time differs from established behavior. Compare hour with prior activity. Check timestamp and time-zone interpretation. Review other independent indicators.",
+                "keywords": [
+                    "unusual",
+                    "transaction",
+                    "time"
+                ],
+                "limitations": [
+                    "Night-time activity is not inherently fraudulent.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Transaction time differs from established behavior.",
+                "relevant_fields": [
+                    "hour",
+                    "hour_frequency"
+                ],
+                "investigation_steps": [
+                    "Compare hour with prior activity.",
+                    "Check timestamp and time-zone interpretation.",
+                    "Review other independent indicators."
+                ],
+                "best_similarity_score": 0.7113312482833862,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.7113312482833862
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.7113312482833862
+                    }
+                ],
+                "merged_rank": 5,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "PB-002",
+                "knowledge_type": "project_derived",
+                "topic": "low_value_suspicious_payment",
+                "title": "Low-value suspicious payment",
+                "content": "A payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence. Verify the project amount segment and the applicable model threshold. Review recent transaction counts, cumulative spending and historical observation sufficiency. Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate.",
+                "keywords": [
+                    "low-value",
+                    "suspicious",
+                    "payment"
+                ],
+                "limitations": [
+                    "The project USD 250 segment boundary is not a regulatory authentication exemption.",
+                    "Positive SHAP contributions alone are not independent suspicious evidence.",
+                    "Authentication and payment channel are not verified in the dataset."
+                ],
+                "trigger": "A payment in the project low-value segment is flagged by the model or has independently corroborated suspicious evidence.",
+                "relevant_fields": [
+                    "amt",
+                    "fraud_score",
+                    "threshold",
+                    "tx_count_last_1h",
+                    "tx_count_last_24h",
+                    "amount_sum_last_1h",
+                    "minutes_since_last_tx",
+                    "previous_tx_count"
+                ],
+                "investigation_steps": [
+                    "Verify the project amount segment and the applicable model threshold.",
+                    "Review recent transaction counts, cumulative spending and historical observation sufficiency.",
+                    "Distinguish model evidence from independent evidence and request authorized authentication or channel verification where appropriate."
+                ],
+                "best_similarity_score": 0.7035106420516968,
+                "retrieval_count": 4,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-003"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "conflicting_indicators"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.7035106420516968
+                    },
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.7035106420516968
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.6672544479370117
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.6672544479370117
+                    }
+                ],
+                "merged_rank": 6,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "PB-001",
+                "knowledge_type": "project_derived",
+                "topic": "unusual_transaction_amount",
+                "title": "Unusual transaction amount",
+                "content": "Transaction amount appears unusual relative to sufficiently established prior spending. Check historical observation count and the validity of reference statistics. Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation. Review complementary evidence and request transaction purpose verification where appropriate.",
+                "keywords": [
+                    "unusual",
+                    "transaction",
+                    "amount"
+                ],
+                "limitations": [
+                    "Unusual spending does not establish fraud.",
+                    "Ratios and standardized deviations require valid reference statistics."
+                ],
+                "trigger": "Transaction amount appears unusual relative to sufficiently established prior spending.",
+                "relevant_fields": [
+                    "amt",
+                    "previous_avg_amt",
+                    "amount_ratio",
+                    "amount_zscore",
+                    "amount_to_max_ratio",
+                    "previous_tx_count",
+                    "previous_std_amt",
+                    "previous_category_count",
+                    "category_amount_ratio"
+                ],
+                "investigation_steps": [
+                    "Check historical observation count and the validity of reference statistics.",
+                    "Compare the amount with overall and category spending history, distinguishing absolute amount from relative deviation.",
+                    "Review complementary evidence and request transaction purpose verification where appropriate."
+                ],
+                "best_similarity_score": 0.6996631622314453,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-004"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "transaction_amount"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.5785438418388367
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "all",
+                        "rank": 1,
+                        "similarity_score": 0.6996631622314453
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "project_derived",
+                        "rank": 1,
+                        "similarity_score": 0.6996631622314453
+                    }
+                ],
+                "merged_rank": 7,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "PB-003",
+                "knowledge_type": "project_derived",
+                "topic": "high_transaction_velocity",
+                "title": "High transaction velocity",
+                "content": "Recent activity appears unusually concentrated. Compare recent counts and spending with prior behavior. Check for duplicate or recurring legitimate purchases. Review chronological transaction records.",
+                "keywords": [
+                    "high",
+                    "transaction",
+                    "velocity"
+                ],
+                "limitations": [
+                    "Counts alone do not prove unauthorized use.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Recent activity appears unusually concentrated.",
+                "relevant_fields": [
+                    "tx_count_last_1h",
+                    "tx_count_last_24h",
+                    "tx_count_last_7d",
+                    "amount_sum_last_1h",
+                    "amount_sum_last_24h",
+                    "minutes_since_last_tx"
+                ],
+                "investigation_steps": [
+                    "Compare recent counts and spending with prior behavior.",
+                    "Check for duplicate or recurring legitimate purchases.",
+                    "Review chronological transaction records."
+                ],
+                "best_similarity_score": 0.6778164505958557,
+                "retrieval_count": 8,
+                "matched_query_ids": [
+                    "IQ-002",
+                    "IQ-004",
+                    "IQ-005",
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "historical_similarity",
+                    "transaction_amount",
+                    "merchant_category",
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.6476449966430664
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.6476449966430664
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.6778164505958557
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.6778164505958557
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.6239789724349976
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.6239789724349976
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.6056647896766663
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.6056647896766663
+                    }
+                ],
+                "merged_rank": 8,
+                "matched_query_count": 4
+            },
+            {
+                "document_id": "PB-007",
+                "knowledge_type": "project_derived",
+                "topic": "new_merchant_activity",
+                "title": "Previously unseen merchant activity",
+                "content": "The merchant is absent from observed prior transactions and sufficient history exists. Check whether sufficient prior observations exist. Distinguish an unseen merchant from a known but infrequently used merchant. Compare merchant novelty with category and other behavioral evidence.",
+                "keywords": [
+                    "new",
+                    "merchant",
+                    "activity"
+                ],
+                "limitations": [
+                    "No observed history does not establish that the merchant is genuinely new.",
+                    "Merchant novelty alone does not establish fraud."
+                ],
+                "trigger": "The merchant is absent from observed prior transactions and sufficient history exists.",
+                "relevant_fields": [
+                    "is_new_merchant",
+                    "previous_merchant_count",
+                    "merchant_frequency",
+                    "previous_tx_count",
+                    "previous_category_count"
+                ],
+                "investigation_steps": [
+                    "Check whether sufficient prior observations exist.",
+                    "Distinguish an unseen merchant from a known but infrequently used merchant.",
+                    "Compare merchant novelty with category and other behavioral evidence."
+                ],
+                "best_similarity_score": 0.6689293384552002,
+                "retrieval_count": 5,
+                "matched_query_ids": [
+                    "IQ-004",
+                    "IQ-005",
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "transaction_amount",
+                    "merchant_category",
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6689293384552002
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.6689293384552002
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.6596013307571411
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.6596013307571411
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.589393138885498
+                    }
+                ],
+                "merged_rank": 9,
+                "matched_query_count": 3
+            },
+            {
+                "document_id": "KN-031",
+                "knowledge_type": "source_based",
+                "topic": "fraud_taxonomy",
+                "title": "Digital misuse and counterfeit instruments",
+                "content": "The taxonomy distinguishes unauthorized electronic payments using legitimate account information from imitation of physical payment instruments.",
+                "keywords": [
+                    "digital payment",
+                    "counterfeit"
+                ],
+                "limitations": [
+                    "Voluntary taxonomy; not a legal classification or liability determination.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-006",
+                "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+                "source_pages": [
+                    3
+                ],
+                "article_number": null,
+                "publication_date": null,
+                "applicability": "Fraud hypothesis",
+                "best_similarity_score": 0.662774920463562,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-002",
+                    "IQ-005"
+                ],
+                "matched_topics": [
+                    "historical_similarity",
+                    "merchant_category"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "all",
+                        "rank": 2,
+                        "similarity_score": 0.662774920463562
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.662774920463562
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.581514835357666
+                    }
+                ],
+                "merged_rank": 10,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "PB-008",
+                "knowledge_type": "project_derived",
+                "topic": "limited_transaction_history",
+                "title": "Limited transaction history",
+                "content": "Historical observations are insufficient for reliable behavioral comparison. Check historical observation count. Distinguish genuine zero values, missing values and undefined reference statistics. Reduce reliance on history-dependent comparisons and request additional evidence.",
+                "keywords": [
+                    "limited",
+                    "transaction",
+                    "history"
+                ],
+                "limitations": [
+                    "Limited observed history does not establish that a customer is new.",
+                    "Missing information is not evidence of fraud.",
+                    "The minimum history count of ten is a project heuristic, not a validated universal threshold."
+                ],
+                "trigger": "Historical observations are insufficient for reliable behavioral comparison.",
+                "relevant_fields": [
+                    "previous_tx_count",
+                    "previous_avg_amt",
+                    "previous_std_amt"
+                ],
+                "investigation_steps": [
+                    "Check historical observation count.",
+                    "Distinguish genuine zero values, missing values and undefined reference statistics.",
+                    "Reduce reliance on history-dependent comparisons and request additional evidence."
+                ],
+                "best_similarity_score": 0.6595919132232666,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-002",
+                    "IQ-004"
+                ],
+                "matched_topics": [
+                    "historical_similarity",
+                    "transaction_amount"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6526807546615601
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.6526807546615601
+                    },
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.6595919132232666
+                    }
+                ],
+                "merged_rank": 11,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "KN-002",
+                "knowledge_type": "source_based",
+                "topic": "historical_evidence",
+                "title": "Cardholder-linked historical evidence",
+                "content": "Visa Compelling Evidence 3.0 allows historical transaction evidence in limited eligible card-absent disputes. The disputed payment and at least two earlier undisputed transactions must satisfy applicable linkage, timing and eligibility criteria. Earlier transactions must not have been reported as fraud before the disputed transaction and must fall within the preceding 365 days. They generally must be more than 120 days old, with an exception for original credit transactions.",
+                "keywords": [
+                    "history",
+                    "CE3.0",
+                    "cardholder linkage"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "FAISS similarity does not establish identity or CE3.0 eligibility.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "The dataset lacks verified dispute reporting history and qualifying linkage records.",
+                    "Historical fraud labels do not establish undisputed transaction status."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    30
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Eligible Visa CE3.0 dispute evidence review",
+                "best_similarity_score": 0.649410605430603,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-002"
+                ],
+                "matched_topics": [
+                    "historical_similarity"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.649410605430603
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.649410605430603
+                    }
+                ],
+                "merged_rank": 12,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "KN-001",
+                "knowledge_type": "source_based",
+                "topic": "card_not_present_fraud",
+                "title": "Card-not-present fraud",
+                "content": "Unauthorized remote purchases may involve compromised payment credentials. Authentication records and cardholder linkage are relevant to reviewing a fraud claim.",
+                "keywords": [
+                    "CNP",
+                    "remote payment",
+                    "unauthorized transaction"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Channel must be independently verified.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    29
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Remote payment review",
+                "best_similarity_score": 0.6467448472976685,
+                "retrieval_count": 4,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6467448472976685
+                    },
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.6467448472976685
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6050593256950378
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.6050593256950378
+                    }
+                ],
+                "merged_rank": 13,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "KN-006",
+                "knowledge_type": "source_based",
+                "topic": "dispute",
+                "title": "Dispute versus fraud",
+                "content": "A disputed payment can reflect nonrecognition, fulfillment problems or other issues rather than unauthorized use.",
+                "keywords": [
+                    "dispute",
+                    "nonrecognition"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    12
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Investigation context",
+                "best_similarity_score": 0.6407861709594727,
+                "retrieval_count": 5,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-002",
+                    "IQ-003",
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "historical_similarity",
+                    "conflicting_indicators",
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.6112729907035828
+                    },
+                    {
+                        "query_id": "IQ-002",
+                        "topic": "historical_similarity",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.6407861709594727
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.5979889035224915
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.5925006866455078
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.5925006866455078
+                    }
+                ],
+                "merged_rank": 14,
+                "matched_query_count": 4
+            },
+            {
+                "document_id": "KN-003",
+                "knowledge_type": "source_based",
+                "topic": "authentication",
+                "title": "Strong customer authentication",
+                "content": "The report observes lower fraud rates for SCA-authenticated card payments than for non-SCA card payments.",
+                "keywords": [
+                    "SCA",
+                    "authentication",
+                    "payment security"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "SCA status is unavailable in the dataset.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    6,
+                    7
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Authentication review",
+                "best_similarity_score": 0.6275028586387634,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-001"
+                ],
+                "matched_topics": [
+                    "low_value_payment"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.6275028586387634
+                    },
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "source_based",
+                        "rank": 3,
+                        "similarity_score": 0.6275028586387634
+                    }
+                ],
+                "merged_rank": 15,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "KN-016",
+                "knowledge_type": "source_based",
+                "topic": "monitoring",
+                "title": "Merchant fraud and dispute pattern monitoring",
+                "content": "Visa merchant guidance recommends monitoring fraud and dispute activity, including sudden changes in transaction volume and repeated fraud disputes across transaction types or channels, to identify exposure requiring stronger prevention controls.",
+                "keywords": [
+                    "velocity",
+                    "monitoring"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Merchant-level dispute monitoring is distinct from individual cardholder transaction velocity.",
+                    "The dataset does not contain verified Visa monitoring program notifications."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    35
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Merchant-level operational risk monitoring",
+                "best_similarity_score": 0.6241212487220764,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-004",
+                    "IQ-005"
+                ],
+                "matched_topics": [
+                    "transaction_amount",
+                    "merchant_category"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.6108306646347046
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "all",
+                        "rank": 3,
+                        "similarity_score": 0.6241212487220764
+                    },
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "source_based",
+                        "rank": 1,
+                        "similarity_score": 0.6241212487220764
+                    }
+                ],
+                "merged_rank": 16,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "KN-029",
+                "knowledge_type": "source_based",
+                "topic": "fraud_taxonomy",
+                "title": "Fraudulent authorized payer",
+                "content": "The authorized initiator may deliberately initiate a payment with fraudulent intent.",
+                "keywords": [
+                    "authorized party",
+                    "intent"
+                ],
+                "limitations": [
+                    "Voluntary taxonomy; not a legal classification or liability determination.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-006",
+                "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+                "source_pages": [
+                    2
+                ],
+                "article_number": null,
+                "publication_date": null,
+                "applicability": "Fraud hypothesis",
+                "best_similarity_score": 0.615536093711853,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-003"
+                ],
+                "matched_topics": [
+                    "conflicting_indicators"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.615536093711853
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.615536093711853
+                    }
+                ],
+                "merged_rank": 17,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "PB-011",
+                "knowledge_type": "project_derived",
+                "topic": "suspicious_activity_below_model_threshold",
+                "title": "Suspicious activity below model threshold",
+                "content": "Independent suspicious evidence exists despite an unflagged model result. Preserve the original model decision. Review corroborating evidence and competing explanations. Refer unresolved concerns for human review.",
+                "keywords": [
+                    "suspicious",
+                    "activity",
+                    "below",
+                    "model",
+                    "threshold"
+                ],
+                "limitations": [
+                    "An unflagged transaction is not guaranteed legitimate; do not infer the actual label.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Independent suspicious evidence exists despite an unflagged model result.",
+                "relevant_fields": [
+                    "fraud_score",
+                    "threshold",
+                    "risk_indicators",
+                    "similar_cases"
+                ],
+                "investigation_steps": [
+                    "Preserve the original model decision.",
+                    "Review corroborating evidence and competing explanations.",
+                    "Refer unresolved concerns for human review."
+                ],
+                "best_similarity_score": 0.6056504249572754,
+                "retrieval_count": 3,
+                "matched_query_ids": [
+                    "IQ-001",
+                    "IQ-003"
+                ],
+                "matched_topics": [
+                    "low_value_payment",
+                    "conflicting_indicators"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-001",
+                        "topic": "low_value_payment",
+                        "scope": "project_derived",
+                        "rank": 2,
+                        "similarity_score": 0.5818191766738892
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "all",
+                        "rank": 5,
+                        "similarity_score": 0.6056504249572754
+                    },
+                    {
+                        "query_id": "IQ-003",
+                        "topic": "conflicting_indicators",
+                        "scope": "project_derived",
+                        "rank": 3,
+                        "similarity_score": 0.6056504249572754
+                    }
+                ],
+                "merged_rank": 18,
+                "matched_query_count": 2
+            },
+            {
+                "document_id": "KN-019",
+                "knowledge_type": "source_based",
+                "topic": "monitoring",
+                "title": "Channel monitoring",
+                "content": "Tracking disputes by channel, reason and sales volume helps identify recurring operational issues.",
+                "keywords": [
+                    "channel",
+                    "monitoring"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    105
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Investigation context",
+                "best_similarity_score": 0.5990566611289978,
+                "retrieval_count": 1,
+                "matched_query_ids": [
+                    "IQ-004"
+                ],
+                "matched_topics": [
+                    "transaction_amount"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-004",
+                        "topic": "transaction_amount",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.5990566611289978
+                    }
+                ],
+                "merged_rank": 19,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "KN-009",
+                "knowledge_type": "source_based",
+                "topic": "dispute",
+                "title": "Dispute review stages",
+                "content": "Review depends on eligibility, timing and the documentation permitted for the applicable stage.",
+                "keywords": [
+                    "eligibility",
+                    "timing"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    18
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Investigation context",
+                "best_similarity_score": 0.5953367352485657,
+                "retrieval_count": 2,
+                "matched_query_ids": [
+                    "IQ-006"
+                ],
+                "matched_topics": [
+                    "transaction_time"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "all",
+                        "rank": 4,
+                        "similarity_score": 0.5953367352485657
+                    },
+                    {
+                        "query_id": "IQ-006",
+                        "topic": "transaction_time",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.5953367352485657
+                    }
+                ],
+                "merged_rank": 20,
+                "matched_query_count": 1
+            },
+            {
+                "document_id": "KN-014",
+                "knowledge_type": "source_based",
+                "topic": "evidence",
+                "title": "Digital purchase evidence",
+                "content": "For eligible digital purchase disputes, merchant records may describe the purchased service, fulfillment date and identifiers linking activity to a customer profile. Verified login activity, device identifiers and service access records may support review.",
+                "keywords": [
+                    "device",
+                    "login",
+                    "IP"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Profile or device linkage alone does not prove cardholder authorization.",
+                    "Login, device and service access records are unavailable in the dataset."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    32
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Eligible digital goods and account-based disputes",
+                "best_similarity_score": 0.5915690660476685,
+                "retrieval_count": 1,
+                "matched_query_ids": [
+                    "IQ-005"
+                ],
+                "matched_topics": [
+                    "merchant_category"
+                ],
+                "retrieval_references": [
+                    {
+                        "query_id": "IQ-005",
+                        "topic": "merchant_category",
+                        "scope": "source_based",
+                        "rank": 2,
+                        "similarity_score": 0.5915690660476685
+                    }
+                ],
+                "merged_rank": 21,
+                "matched_query_count": 1
+            }
+        ]
+    },
+    "knowledge_retrieval_audit": [
+        {
+            "query_id": "IQ-001",
+            "topic": "low_value_payment",
+            "query": "How should suspicious small card payments be investigated, including possible authentication-related risks?",
+            "retrieved_document_ids": {
+                "all": [
+                    "KN-020",
+                    "PB-002",
+                    "KN-001",
+                    "KN-003",
+                    "KN-006"
+                ],
+                "source_based": [
+                    "KN-020",
+                    "KN-001",
+                    "KN-003"
+                ],
+                "project_derived": [
+                    "PB-002",
+                    "PB-011",
+                    "PB-001"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 7,
+                "overlapping_results": 4,
+                "retrieval_time_ms": 121.36049999389797
+            }
+        },
+        {
+            "query_id": "IQ-002",
+            "topic": "historical_similarity",
+            "query": "How should similar historical fraudulent and legitimate transactions be compared without treating similarity as proof of fraud?",
+            "retrieved_document_ids": {
+                "all": [
+                    "PB-010",
+                    "KN-031",
+                    "PB-008",
+                    "KN-002",
+                    "PB-003"
+                ],
+                "source_based": [
+                    "KN-031",
+                    "KN-002",
+                    "KN-006"
+                ],
+                "project_derived": [
+                    "PB-010",
+                    "PB-008",
+                    "PB-003"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 6,
+                "overlapping_results": 5,
+                "retrieval_time_ms": 111.08039994724095
+            }
+        },
+        {
+            "query_id": "IQ-003",
+            "topic": "conflicting_indicators",
+            "query": "How should conflicting score-increasing and score-reducing SHAP contributions be interpreted during fraud investigation?",
+            "retrieved_document_ids": {
+                "all": [
+                    "PB-009",
+                    "PB-002",
+                    "KN-020",
+                    "KN-029",
+                    "PB-011"
+                ],
+                "source_based": [
+                    "KN-020",
+                    "KN-029",
+                    "KN-006"
+                ],
+                "project_derived": [
+                    "PB-009",
+                    "PB-002",
+                    "PB-011"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 6,
+                "overlapping_results": 5,
+                "retrieval_time_ms": 102.61279996484518
+            }
+        },
+        {
+            "query_id": "IQ-004",
+            "topic": "transaction_amount",
+            "query": "How should transaction amount be evaluated against previous customer spending behavior?",
+            "retrieved_document_ids": {
+                "all": [
+                    "PB-001",
+                    "PB-003",
+                    "PB-007",
+                    "PB-006",
+                    "PB-008"
+                ],
+                "source_based": [
+                    "KN-016",
+                    "KN-019",
+                    "KN-020"
+                ],
+                "project_derived": [
+                    "PB-001",
+                    "PB-003",
+                    "PB-007"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 8,
+                "overlapping_results": 3,
+                "retrieval_time_ms": 104.69169996213168
+            }
+        },
+        {
+            "query_id": "IQ-005",
+            "topic": "merchant_category",
+            "query": "How should merchant category and category spending patterns be evaluated against previous customer behavior?",
+            "retrieved_document_ids": {
+                "all": [
+                    "PB-006",
+                    "PB-007",
+                    "KN-016",
+                    "PB-003",
+                    "PB-010"
+                ],
+                "source_based": [
+                    "KN-016",
+                    "KN-014",
+                    "KN-031"
+                ],
+                "project_derived": [
+                    "PB-006",
+                    "PB-007",
+                    "PB-003"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 7,
+                "overlapping_results": 4,
+                "retrieval_time_ms": 98.81419996963814
+            }
+        },
+        {
+            "query_id": "IQ-006",
+            "topic": "transaction_time",
+            "query": "How should transaction timing be evaluated against the customer's usual payment hours?",
+            "retrieved_document_ids": {
+                "all": [
+                    "PB-004",
+                    "PB-003",
+                    "KN-001",
+                    "KN-009",
+                    "KN-006"
+                ],
+                "source_based": [
+                    "KN-001",
+                    "KN-009",
+                    "KN-006"
+                ],
+                "project_derived": [
+                    "PB-004",
+                    "PB-003",
+                    "PB-007"
+                ]
+            },
+            "retrieval_summary": {
+                "all_count": 5,
+                "source_based_count": 3,
+                "project_derived_count": 3,
+                "total_retrieved": 11,
+                "unique_documents": 6,
+                "overlapping_results": 5,
+                "retrieval_time_ms": 99.96900003170595
+            }
+        }
+    ],
+    "retrieval_summary": {
+        "generated_queries": 6,
+        "historical_results": 11,
+        "unique_historical_cases": 8,
+        "raw_knowledge_results": 66,
+        "unique_knowledge_documents": 21,
+        "duplicate_knowledge_occurrences_removed": 45,
+        "source_based_documents": 11,
+        "project_derived_documents": 10,
+        "historical_retrieval_ms": 141.64509996771812,
+        "query_generation_ms": 0.36559998989105225,
+        "knowledge_retrieval_ms": 638.6532000033185,
+        "deduplication_ms": 0.4160000244155526,
+        "context_build_ms": 639.4806999596767
+    },
+    "limitations": [
+        "The original model decision is preserved.",
+        "Fraud scores are not calibrated probabilities.",
+        "SHAP explains model behavior, not causality.",
+        "Historical transaction labels are synthetic.",
+        "Historical similarity does not establish fraud.",
+        "Class-specific neighbors are not representative samples.",
+        "Knowledge similarity is not a confidence probability.",
+        "Merged ranking is a heuristic based on maximum similarity across queries.",
+        "No validated knowledge similarity threshold is applied.",
+        "Source-based knowledge and project-derived playbooks must remain distinguishable.",
+        "Knowledge sources may postdate the synthetic transaction and are used retrospectively.",
+        "Human verification is required before adverse action."
+    ],
+    "validation": {
+        "checks": {
+            "case_alignment": true,
+            "model_decision_preserved": true,
+            "valid_query_count": true,
+            "all_queries_executed": true,
+            "unique_query_ids": true,
+            "unique_knowledge_documents": true,
+            "valid_knowledge_types": true,
+            "knowledge_count_alignment": true,
+            "source_count_alignment": true,
+            "playbook_count_alignment": true,
+            "retrieval_count_alignment": true,
+            "deduplication_count_alignment": true,
+            "valid_query_references": true,
+            "document_reference_alignment": true,
+            "valid_similarity_scores": true,
+            "source_provenance_available": true,
+            "playbook_steps_available": true,
+            "historical_context_available": true,
+            "knowledge_context_available": true,
+            "strict_json_serialization": true
+        },
+        "passed": 20,
+        "total": 20
+    }
+}

@@ -1,0 +1,760 @@
+[
+    {
+        "knowledge_id": "KN-001",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "card_not_present_fraud",
+        "title": "Card-not-present fraud",
+        "content": "Unauthorized remote purchases may involve compromised payment credentials. Authentication records and cardholder linkage are relevant to reviewing a fraud claim.",
+        "source_pages": [
+            29
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Remote payment review",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Channel must be independently verified.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "CNP",
+            "remote payment",
+            "unauthorized transaction"
+        ]
+    },
+    {
+        "knowledge_id": "KN-002",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "historical_evidence",
+        "title": "Cardholder-linked historical evidence",
+        "content": "Prior undisputed payments may support eligible CE3.0 responses if qualifying identifiers link the transactions to the cardholder.",
+        "source_pages": [
+            30
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Historical evidence review",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "FAISS similarity does not establish identity or CE3.0 eligibility.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "history",
+            "CE3.0",
+            "cardholder linkage"
+        ]
+    },
+    {
+        "knowledge_id": "KN-003",
+        "source_id": "KB-002",
+        "knowledge_type": "source_based",
+        "topic": "authentication",
+        "title": "Strong customer authentication",
+        "content": "The report observes lower fraud rates for SCA-authenticated card payments than for non-SCA card payments.",
+        "source_pages": [
+            6,
+            7
+        ],
+        "article_number": null,
+        "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+        "publication_date": "2025-12",
+        "applicability": "Authentication review",
+        "limitations": [
+            "Aggregate European observations; not a transaction-level determination or universal threshold.",
+            "SCA status is unavailable in the dataset.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "SCA",
+            "authentication",
+            "payment security"
+        ]
+    },
+    {
+        "knowledge_id": "KN-004",
+        "source_id": "KB-002",
+        "knowledge_type": "source_based",
+        "topic": "low_value_fraud",
+        "title": "Low-value payment exemptions",
+        "content": "European SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.",
+        "source_pages": [
+            27
+        ],
+        "article_number": null,
+        "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+        "publication_date": "2025-12",
+        "applicability": "Small payment review",
+        "limitations": [
+            "Aggregate European observations; not a transaction-level determination or universal threshold.",
+            "Does not justify the project USD 250 threshold.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "low value",
+            "small amount",
+            "SCA exemption"
+        ]
+    },
+    {
+        "knowledge_id": "KN-005",
+        "source_id": "KB-003",
+        "knowledge_type": "source_based",
+        "topic": "data_security",
+        "title": "Card verification code protection",
+        "content": "PCI DSS prohibits retaining card verification codes after authorization, including encrypted retention.",
+        "source_pages": [],
+        "article_number": "1319",
+        "source_url": "https://www.pcisecuritystandards.org/faqs/1319/",
+        "publication_date": "2025-06",
+        "applicability": "Secure investigation reports",
+        "limitations": [
+            "FAQ 1319 addresses verification codes, not the entire standard.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "CVV",
+            "CVC",
+            "PCI DSS",
+            "sensitive authentication data"
+        ]
+    },
+    {
+        "knowledge_id": "KN-006",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "dispute",
+        "title": "Dispute versus fraud",
+        "content": "A disputed payment can reflect nonrecognition, fulfillment problems or other issues rather than unauthorized use.",
+        "source_pages": [
+            12
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "dispute",
+            "nonrecognition"
+        ]
+    },
+    {
+        "knowledge_id": "KN-007",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "evidence",
+        "title": "Relevant evidence",
+        "content": "Evidence should address the specific claim and link the transaction to participation, benefit or agreed fulfillment.",
+        "source_pages": [
+            14
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "documentation",
+            "evidence"
+        ]
+    },
+    {
+        "knowledge_id": "KN-008",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "refund",
+        "title": "Refund evidence",
+        "content": "Where permitted, a refund response requires records linking the refund to the disputed payment, including amount and date.",
+        "source_pages": [
+            15
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "refund",
+            "reversal"
+        ]
+    },
+    {
+        "knowledge_id": "KN-009",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "dispute",
+        "title": "Dispute review stages",
+        "content": "Review depends on eligibility, timing and the documentation permitted for the applicable stage.",
+        "source_pages": [
+            18
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "eligibility",
+            "timing"
+        ]
+    },
+    {
+        "knowledge_id": "KN-010",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "authorization",
+        "title": "Authorization is not proof",
+        "content": "An approved authorization alone does not rule out a fraud dispute. Processing and authentication evidence remain relevant.",
+        "source_pages": [
+            22
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "authorization",
+            "fraud"
+        ]
+    },
+    {
+        "knowledge_id": "KN-011",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "emv",
+        "title": "Counterfeit chip fraud",
+        "content": "Incorrect processing of a chip-enabled card may affect counterfeit fraud liability in eligible card-present cases.",
+        "source_pages": [
+            23
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "EMV",
+            "counterfeit"
+        ]
+    },
+    {
+        "knowledge_id": "KN-012",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "emv",
+        "title": "Non-counterfeit chip fraud",
+        "content": "A genuine chip card may be involved in unauthorized use; required PIN processing and chip data matter for dispute assessment.",
+        "source_pages": [
+            24
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "PIN",
+            "chip"
+        ]
+    },
+    {
+        "knowledge_id": "KN-013",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "evidence",
+        "title": "Delivery evidence",
+        "content": "Records linking delivery or pickup to the disputed purchase can support review of cardholder participation.",
+        "source_pages": [
+            31
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "delivery",
+            "pickup"
+        ]
+    },
+    {
+        "knowledge_id": "KN-014",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "evidence",
+        "title": "Digital purchase evidence",
+        "content": "Account access records and device identifiers may help link digital purchases to a customer profile.",
+        "source_pages": [
+            32
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "device",
+            "login",
+            "IP"
+        ]
+    },
+    {
+        "knowledge_id": "KN-015",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "evidence",
+        "title": "Evidence uncertainty",
+        "content": "Compelling evidence does not guarantee acceptance or a favorable dispute outcome.",
+        "source_pages": [
+            33
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "uncertainty",
+            "evidence"
+        ]
+    },
+    {
+        "knowledge_id": "KN-016",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "monitoring",
+        "title": "Pattern monitoring",
+        "content": "Monitoring changes in volume and repeated disputes by transaction type can help identify areas requiring stronger controls.",
+        "source_pages": [
+            35
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "velocity",
+            "monitoring"
+        ]
+    },
+    {
+        "knowledge_id": "KN-017",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "authentication",
+        "title": "AVS and verification results",
+        "content": "Address and card verification results provide additional risk information; usefulness depends on implementation and market support.",
+        "source_pages": [
+            103
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "AVS",
+            "CVV",
+            "verification"
+        ]
+    },
+    {
+        "knowledge_id": "KN-018",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "authentication",
+        "title": "3-D Secure",
+        "content": "Visa Secure supports e-commerce authentication; dispute protection depends on qualifying processing and authentication data.",
+        "source_pages": [
+            104
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "3DS",
+            "Visa Secure"
+        ]
+    },
+    {
+        "knowledge_id": "KN-019",
+        "source_id": "KB-001",
+        "knowledge_type": "source_based",
+        "topic": "monitoring",
+        "title": "Channel monitoring",
+        "content": "Tracking disputes by channel, reason and sales volume helps identify recurring operational issues.",
+        "source_pages": [
+            105
+        ],
+        "article_number": null,
+        "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+        "publication_date": "2026-10",
+        "applicability": "Investigation context",
+        "limitations": [
+            "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "channel",
+            "monitoring"
+        ]
+    },
+    {
+        "knowledge_id": "KN-020",
+        "source_id": "KB-002",
+        "knowledge_type": "source_based",
+        "topic": "low_value_fraud",
+        "title": "Small payment fraud hypothesis",
+        "content": "The report suggests that fraudsters may exploit low-value payments where SCA exemptions apply.",
+        "source_pages": [
+            12
+        ],
+        "article_number": null,
+        "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+        "publication_date": "2025-12",
+        "applicability": "Small payment investigation",
+        "limitations": [
+            "Aggregate European observations; not a transaction-level determination or universal threshold.",
+            "Hypothesis, not proof of mechanism in this dataset.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "small amount",
+            "SCA",
+            "fraud"
+        ]
+    },
+    {
+        "knowledge_id": "KN-021",
+        "source_id": "KB-002",
+        "knowledge_type": "source_based",
+        "topic": "channel_risk",
+        "title": "Remote card fraud",
+        "content": "Reported card fraud predominantly involved remote transactions despite most card payments being non-remote.",
+        "source_pages": [
+            6
+        ],
+        "article_number": null,
+        "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+        "publication_date": "2025-12",
+        "applicability": "Channel review",
+        "limitations": [
+            "Aggregate European observations; not a transaction-level determination or universal threshold.",
+            "Merchant category is not verified channel.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "remote",
+            "card fraud"
+        ]
+    },
+    {
+        "knowledge_id": "KN-022",
+        "source_id": "KB-002",
+        "knowledge_type": "source_based",
+        "topic": "geography",
+        "title": "Cross-border fraud context",
+        "content": "The report finds higher card fraud rates for counterparties outside the EEA than for domestic payments.",
+        "source_pages": [
+            6,
+            7
+        ],
+        "article_number": null,
+        "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+        "publication_date": "2025-12",
+        "applicability": "Geographical review",
+        "limitations": [
+            "Aggregate European observations; not a transaction-level determination or universal threshold.",
+            "Merchant distance is not cross-border status.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "geography",
+            "cross-border"
+        ]
+    },
+    {
+        "knowledge_id": "KN-023",
+        "source_id": "KB-004",
+        "knowledge_type": "source_based",
+        "topic": "operational_risk",
+        "title": "Fraud as operational risk",
+        "content": "Surveyed banks increasingly identify fraud as a major operational risk. Credential compromise and social engineering are important reported drivers.",
+        "source_pages": [
+            67
+        ],
+        "article_number": null,
+        "source_url": "https://eba.europa.eu/sites/default/files/2025-06/93431cb8-4877-4325-82f9-0a41ba71e45a/Risk%20Assessment%20Report%20Spring%202025.pdf",
+        "publication_date": "2025-06",
+        "applicability": "Operational risk context",
+        "limitations": [
+            "EU banking survey; not a case-level finding.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "operational risk",
+            "credentials",
+            "social engineering"
+        ]
+    },
+    {
+        "knowledge_id": "KN-024",
+        "source_id": "KB-005",
+        "knowledge_type": "source_based",
+        "topic": "account_takeover",
+        "title": "Account takeover distinction",
+        "content": "Account takeover involves unauthorized access to and use of an existing account, distinct from simple lost or stolen card use in this definition.",
+        "source_pages": [
+            413
+        ],
+        "article_number": null,
+        "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
+        "publication_date": "2025-05-13",
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Mastercard-specific guidance; verify applicable dispute conditions and region.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "account takeover",
+            "unauthorized access"
+        ]
+    },
+    {
+        "knowledge_id": "KN-025",
+        "source_id": "KB-005",
+        "knowledge_type": "source_based",
+        "topic": "data_security",
+        "title": "Masking card numbers",
+        "content": "Mastercard recommends displaying only the final four PAN digits in supporting dispute documentation.",
+        "source_pages": [
+            417
+        ],
+        "article_number": null,
+        "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
+        "publication_date": "2025-05-13",
+        "applicability": "Report security",
+        "limitations": [
+            "Mastercard-specific guidance; verify applicable dispute conditions and region.",
+            "Recommendation, not a complete security standard.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "PAN",
+            "masking",
+            "privacy"
+        ]
+    },
+    {
+        "knowledge_id": "KN-026",
+        "source_id": "KB-005",
+        "knowledge_type": "source_based",
+        "topic": "evidence",
+        "title": "Merchant participation evidence",
+        "content": "Certain second-presentment responses may use merchant records demonstrating cardholder participation, subject to transaction eligibility.",
+        "source_pages": [
+            425
+        ],
+        "article_number": null,
+        "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
+        "publication_date": "2025-05-13",
+        "applicability": "Evidence review",
+        "limitations": [
+            "Mastercard-specific guidance; verify applicable dispute conditions and region.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "merchant",
+            "participation",
+            "chargeback"
+        ]
+    },
+    {
+        "knowledge_id": "KN-027",
+        "source_id": "KB-005",
+        "knowledge_type": "source_based",
+        "topic": "authentication",
+        "title": "PIN verification context",
+        "content": "Offline PIN is checked by the chip, whereas online PIN is verified by the issuer during authorization.",
+        "source_pages": [
+            524
+        ],
+        "article_number": null,
+        "source_url": "https://www.mastercard.com/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf",
+        "publication_date": "2025-05-13",
+        "applicability": "Card-present authentication review",
+        "limitations": [
+            "Mastercard-specific guidance; verify applicable dispute conditions and region.",
+            "PIN status is not available in the dataset.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "PIN",
+            "EMV",
+            "authentication"
+        ]
+    },
+    {
+        "knowledge_id": "KN-028",
+        "source_id": "KB-006",
+        "knowledge_type": "source_based",
+        "topic": "fraud_taxonomy",
+        "title": "Manipulated authorized payer",
+        "content": "A person entitled to initiate a payment may be deceived or coerced into doing so.",
+        "source_pages": [
+            2
+        ],
+        "article_number": null,
+        "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+        "publication_date": null,
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Voluntary taxonomy; not a legal classification or liability determination.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "social engineering",
+            "manipulated payer"
+        ]
+    },
+    {
+        "knowledge_id": "KN-029",
+        "source_id": "KB-006",
+        "knowledge_type": "source_based",
+        "topic": "fraud_taxonomy",
+        "title": "Fraudulent authorized payer",
+        "content": "The authorized initiator may deliberately initiate a payment with fraudulent intent.",
+        "source_pages": [
+            2
+        ],
+        "article_number": null,
+        "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+        "publication_date": null,
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Voluntary taxonomy; not a legal classification or liability determination.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "authorized party",
+            "intent"
+        ]
+    },
+    {
+        "knowledge_id": "KN-030",
+        "source_id": "KB-006",
+        "knowledge_type": "source_based",
+        "topic": "fraud_taxonomy",
+        "title": "Account control versus instrument misuse",
+        "content": "Account takeover involves gaining control of an account. Instrument or account-information misuse can occur without control of the account.",
+        "source_pages": [
+            3
+        ],
+        "article_number": null,
+        "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+        "publication_date": null,
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Voluntary taxonomy; not a legal classification or liability determination.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "account takeover",
+            "instrument misuse"
+        ]
+    },
+    {
+        "knowledge_id": "KN-031",
+        "source_id": "KB-006",
+        "knowledge_type": "source_based",
+        "topic": "fraud_taxonomy",
+        "title": "Digital misuse and counterfeit instruments",
+        "content": "The taxonomy distinguishes unauthorized electronic payments using legitimate account information from imitation of physical payment instruments.",
+        "source_pages": [
+            3
+        ],
+        "article_number": null,
+        "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+        "publication_date": null,
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Voluntary taxonomy; not a legal classification or liability determination.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "digital payment",
+            "counterfeit"
+        ]
+    },
+    {
+        "knowledge_id": "KN-032",
+        "source_id": "KB-006",
+        "knowledge_type": "source_based",
+        "topic": "fraud_taxonomy",
+        "title": "Compromised login credentials",
+        "content": "Unauthorized acquisition of account login credentials is distinguished from impersonation using other information sufficient to authenticate.",
+        "source_pages": [
+            3
+        ],
+        "article_number": null,
+        "source_url": "https://fedpaymentsimprovement.org/wp-content/uploads/fraudclassifier-model-and-definitions.pdf",
+        "publication_date": null,
+        "applicability": "Fraud hypothesis",
+        "limitations": [
+            "Voluntary taxonomy; not a legal classification or liability determination.",
+            "Retrospective educational reference; not verified as applicable at the transaction date."
+        ],
+        "keywords": [
+            "credentials",
+            "impersonation"
+        ]
+    }
+]

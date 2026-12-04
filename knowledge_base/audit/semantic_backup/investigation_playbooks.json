@@ -1,0 +1,330 @@
+[
+    {
+        "playbook_id": "PB-001",
+        "knowledge_type": "project_derived",
+        "title": "Unusual transaction amount",
+        "topic": "unusual_transaction_amount",
+        "trigger": "Amount differs from established spending behavior.",
+        "relevant_fields": [
+            "amt",
+            "previous_avg_amt",
+            "amount_ratio",
+            "amount_zscore",
+            "amount_to_max_ratio"
+        ],
+        "investigation_steps": [
+            "Compare amount with prior spending and category history.",
+            "Check whether sufficient prior observations exist.",
+            "Request transaction purpose through approved channels."
+        ],
+        "content": "Amount differs from established spending behavior. Compare amount with prior spending and category history. Check whether sufficient prior observations exist. Request transaction purpose through approved channels.",
+        "limitations": [
+            "An unusual amount alone does not establish fraud.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "unusual",
+            "transaction",
+            "amount"
+        ]
+    },
+    {
+        "playbook_id": "PB-002",
+        "knowledge_type": "project_derived",
+        "title": "Low-value suspicious payment",
+        "topic": "low_value_suspicious_payment",
+        "trigger": "Low-value payment with other suspicious evidence.",
+        "relevant_fields": [
+            "amt",
+            "fraud_score",
+            "threshold",
+            "tx_count_last_1h"
+        ],
+        "investigation_steps": [
+            "Review repeated small payments and recent spending.",
+            "Request authentication and channel records if available.",
+            "Apply the configured model threshold without treating it as a regulatory limit."
+        ],
+        "content": "Low-value payment with other suspicious evidence. Review repeated small payments and recent spending. Request authentication and channel records if available. Apply the configured model threshold without treating it as a regulatory limit.",
+        "limitations": [
+            "Small payments can be legitimate; 250 USD is a project-specific threshold boundary.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "low-value",
+            "suspicious",
+            "payment"
+        ]
+    },
+    {
+        "playbook_id": "PB-003",
+        "knowledge_type": "project_derived",
+        "title": "High transaction velocity",
+        "topic": "high_transaction_velocity",
+        "trigger": "Recent activity appears unusually concentrated.",
+        "relevant_fields": [
+            "tx_count_last_1h",
+            "tx_count_last_24h",
+            "tx_count_last_7d",
+            "amount_sum_last_1h",
+            "amount_sum_last_24h",
+            "minutes_since_last_tx"
+        ],
+        "investigation_steps": [
+            "Compare recent counts and spending with prior behavior.",
+            "Check for duplicate or recurring legitimate purchases.",
+            "Review chronological transaction records."
+        ],
+        "content": "Recent activity appears unusually concentrated. Compare recent counts and spending with prior behavior. Check for duplicate or recurring legitimate purchases. Review chronological transaction records.",
+        "limitations": [
+            "Counts alone do not prove unauthorized use.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "high",
+            "transaction",
+            "velocity"
+        ]
+    },
+    {
+        "playbook_id": "PB-004",
+        "knowledge_type": "project_derived",
+        "title": "Unusual transaction time",
+        "topic": "unusual_transaction_time",
+        "trigger": "Transaction time differs from established behavior.",
+        "relevant_fields": [
+            "hour",
+            "hour_frequency"
+        ],
+        "investigation_steps": [
+            "Compare hour with prior activity.",
+            "Check timestamp and time-zone interpretation.",
+            "Review other independent indicators."
+        ],
+        "content": "Transaction time differs from established behavior. Compare hour with prior activity. Check timestamp and time-zone interpretation. Review other independent indicators.",
+        "limitations": [
+            "Night-time activity is not inherently fraudulent.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "unusual",
+            "transaction",
+            "time"
+        ]
+    },
+    {
+        "playbook_id": "PB-005",
+        "knowledge_type": "project_derived",
+        "title": "Geographical anomaly",
+        "topic": "geographical_anomaly",
+        "trigger": "Merchant location is distant from registered cardholder location.",
+        "relevant_fields": [
+            "distance_km"
+        ],
+        "investigation_steps": [
+            "Verify location data and payment channel.",
+            "Consider remote purchases and legitimate travel.",
+            "Request additional location evidence if authorized."
+        ],
+        "content": "Merchant location is distant from registered cardholder location. Verify location data and payment channel. Consider remote purchases and legitimate travel. Request additional location evidence if authorized.",
+        "limitations": [
+            "Distance is not actual travel distance or proof of cross-border activity.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "geographical",
+            "anomaly"
+        ]
+    },
+    {
+        "playbook_id": "PB-006",
+        "knowledge_type": "project_derived",
+        "title": "Unusual merchant category",
+        "topic": "unusual_merchant_category",
+        "trigger": "Category or category spending differs from prior behavior.",
+        "relevant_fields": [
+            "category",
+            "category_frequency",
+            "category_amount_ratio",
+            "previous_category_count"
+        ],
+        "investigation_steps": [
+            "Compare category frequency and amounts.",
+            "Check merchant description and purchase purpose.",
+            "Consider legitimate changes in spending."
+        ],
+        "content": "Category or category spending differs from prior behavior. Compare category frequency and amounts. Check merchant description and purchase purpose. Consider legitimate changes in spending.",
+        "limitations": [
+            "Category alone does not establish fraud or payment channel.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "unusual",
+            "merchant",
+            "category"
+        ]
+    },
+    {
+        "playbook_id": "PB-007",
+        "knowledge_type": "project_derived",
+        "title": "New merchant activity",
+        "topic": "new_merchant_activity",
+        "trigger": "Merchant is unfamiliar in observed history.",
+        "relevant_fields": [
+            "is_new_merchant",
+            "previous_merchant_count",
+            "merchant_frequency"
+        ],
+        "investigation_steps": [
+            "Verify merchant identity and transaction details.",
+            "Review prior merchant and category activity.",
+            "Check for other corroborating indicators."
+        ],
+        "content": "Merchant is unfamiliar in observed history. Verify merchant identity and transaction details. Review prior merchant and category activity. Check for other corroborating indicators.",
+        "limitations": [
+            "New means unseen in available history, not necessarily never used.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "new",
+            "merchant",
+            "activity"
+        ]
+    },
+    {
+        "playbook_id": "PB-008",
+        "knowledge_type": "project_derived",
+        "title": "Limited transaction history",
+        "topic": "limited_transaction_history",
+        "trigger": "Prior history is sparse or missing.",
+        "relevant_fields": [
+            "previous_tx_count",
+            "previous_avg_amt",
+            "previous_std_amt"
+        ],
+        "investigation_steps": [
+            "Identify missing behavioral features.",
+            "Avoid interpreting missing values as zero.",
+            "Request additional authorized records where available."
+        ],
+        "content": "Prior history is sparse or missing. Identify missing behavioral features. Avoid interpreting missing values as zero. Request additional authorized records where available.",
+        "limitations": [
+            "Sparse history limits behavioral conclusions.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "limited",
+            "transaction",
+            "history"
+        ]
+    },
+    {
+        "playbook_id": "PB-009",
+        "knowledge_type": "project_derived",
+        "title": "Conflicting risk indicators",
+        "topic": "conflicting_risk_indicators",
+        "trigger": "Evidence contains both score-increasing and score-reducing signals.",
+        "relevant_fields": [
+            "risk_indicators",
+            "score_reducing_indicators",
+            "fraud_score",
+            "threshold"
+        ],
+        "investigation_steps": [
+            "Present both sets of SHAP contributions.",
+            "Compare the score with its applicable threshold.",
+            "Review independent evidence before reaching a conclusion."
+        ],
+        "content": "Evidence contains both score-increasing and score-reducing signals. Present both sets of SHAP contributions. Compare the score with its applicable threshold. Review independent evidence before reaching a conclusion.",
+        "limitations": [
+            "SHAP describes model behavior, not causality or confirmed legitimacy.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "conflicting",
+            "risk",
+            "indicators"
+        ]
+    },
+    {
+        "playbook_id": "PB-010",
+        "knowledge_type": "project_derived",
+        "title": "Similar historical fraud cases",
+        "topic": "similar_historical_fraud_cases",
+        "trigger": "Historical retrieval returns comparable fraud cases.",
+        "relevant_fields": [
+            "similar_cases",
+            "squared_l2_distance",
+            "historical_label"
+        ],
+        "investigation_steps": [
+            "Compare features and distances with both fraud and legitimate neighbors.",
+            "Identify important differences and missing features.",
+            "Use neighbors as contextual evidence only."
+        ],
+        "content": "Historical retrieval returns comparable fraud cases. Compare features and distances with both fraud and legitimate neighbors. Identify important differences and missing features. Use neighbors as contextual evidence only.",
+        "limitations": [
+            "Synthetic nearest neighbors do not establish identity, fraud probability or dispute eligibility.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "similar",
+            "historical",
+            "fraud",
+            "cases"
+        ]
+    },
+    {
+        "playbook_id": "PB-011",
+        "knowledge_type": "project_derived",
+        "title": "Suspicious activity below model threshold",
+        "topic": "suspicious_activity_below_model_threshold",
+        "trigger": "Independent suspicious evidence exists despite an unflagged model result.",
+        "relevant_fields": [
+            "fraud_score",
+            "threshold",
+            "risk_indicators",
+            "similar_cases"
+        ],
+        "investigation_steps": [
+            "Preserve the original model decision.",
+            "Review corroborating evidence and competing explanations.",
+            "Refer unresolved concerns for human review."
+        ],
+        "content": "Independent suspicious evidence exists despite an unflagged model result. Preserve the original model decision. Review corroborating evidence and competing explanations. Refer unresolved concerns for human review.",
+        "limitations": [
+            "An unflagged transaction is not guaranteed legitimate; do not infer the actual label.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "suspicious",
+            "activity",
+            "below",
+            "model",
+            "threshold"
+        ]
+    },
+    {
+        "playbook_id": "PB-012",
+        "knowledge_type": "project_derived",
+        "title": "Sensitive data protection",
+        "topic": "sensitive_data_protection",
+        "trigger": "Any investigation or report generation.",
+        "relevant_fields": [],
+        "investigation_steps": [
+            "Exclude card verification codes and unnecessary personal identifiers from prompts and reports.",
+            "Use masked identifiers only when necessary.",
+            "Follow authorized access and retention procedures."
+        ],
+        "content": "Any investigation or report generation. Exclude card verification codes and unnecessary personal identifiers from prompts and reports. Use masked identifiers only when necessary. Follow authorized access and retention procedures.",
+        "limitations": [
+            "This playbook is not a complete security or compliance policy.",
+            "Human review is required before adverse action."
+        ],
+        "keywords": [
+            "sensitive",
+            "data",
+            "protection"
+        ]
+    }
+]

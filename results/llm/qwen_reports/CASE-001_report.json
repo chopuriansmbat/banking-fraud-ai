@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "case_id": "CASE-001",
+  "report_language": "hy",
+  "report_status": "draft_requires_human_review",
+  "human_review_required": true,
+  "model_prediction": {
+    "prediction": 1,
+    "decision": "flagged",
+    "fraud_score": 0.9999908208847046,
+    "threshold": 0.12436853349208832,
+    "score_margin": 0.8756222873926163,
+    "score_calibrated": false
+  },
+  "summary": [
+    {
+      "text": "Տրանզակցիոն տվյալները ցույց տալիս են անհասկանալի գումարի առկայությունը և ավելի բարձր գումարի հարաբերական անկյունը առաջին ժամի ընթացքում, որը կարող է հանգեցնել անվավեր գործողության հնարավորությանը:",
+      "references": [
+        "MODEL",
+        "TRANSACTION"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "text": "SHAP արդյունքները ցույց տալիս են ավելի բարձր գումարի հարաբերական անկյունը առաջին ժամի ընթացքում որպես ավելի մեծ ռիսկի աղբյուր:",
+      "references": [
+        "SHAP",
+        "PB-001"
+      ]
+    },
+    {
+      "text": "Տրանզակցիոն գումարը համապատասխանում է ավելի բարձր գումարի հարաբերական անկյունին առաջին ժամի ընթացքում, որը կարող է հանգեցնել անվավեր գործողության հնարավորությանը:",
+      "references": [
+        "BEHAVIOR",
+        "PB-001"
+      ]
+    },
+    {
+      "text": "Տրանզակցիոն գումարը համապատասխանում է ավելի բարձր գումարի հարաբերական անկյունին առաջին ժամի ընթացքում, որը կարող է հանգեցնել անվավեր գործողության հնարավորությանը:",
+      "references": [
+        "BEHAVIOR",
+        "PB-002"
+      ]
+    }
+  ],
+  "recommended_checks": [
+    {
+      "text": "Ստուգեք տրանզակցիոն գումարի հարաբերական անկյունը առաջին ժամի ընթացքում և համեմատեք այն առաջին ժամի ընթացքում այլ տրանզակցիոն գումարների հետ:",
+      "references": [
+        "LIMITATIONS"
+      ]
+    },
+    {
+      "text": "Ստուգեք տրանզակցիոն գումարի հարաբերական անկյունը առաջին ժամի ընթացքում և համեմատեք այն առաջին ժամի ընթացքում այլ տրանզակցիոն գումարների հետ:",
+      "references": [
+        "LIMITATIONS"
+      ]
+    }
+  ],
+  "limitations": [
+    "Մոդելի գնահատականը չի հանդիսանում խարդախության անկախ հաստատում։",
+    "SHAP արժեքները բացատրում են մոդելի ելքը և պատճառահետևանքային ապացույցներ չեն։",
+    "Պատմական գործարքները սինթետիկ տվյալներ են։ Դրանց պիտակները չեն հաստատում ընթացիկ գործարքի իրական կարգավիճակը։",
+    "Պատմական պիտակների հասանելիությունը հետաքննության պահին հաստատված չէ։",
+    "Վճարման նույնականացման և քարտապանի մասնակցության անկախ ապացույցները բացակայում են։",
+    "Աղբյուրների կիրառելիությունը պատմական գործարքի ամսաթվի դրությամբ հաստատված չէ։",
+    "Հաշվետվությունը ենթակա է մասնագետի պարտադիր վերանայման։"
+  ],
+  "used_references": [
+    "BEHAVIOR",
+    "LIMITATIONS",
+    "MODEL",
+    "PB-001",
+    "PB-002",
+    "SHAP",
+    "TRANSACTION"
+  ],
+  "knowledge_sources": [
+    {
+      "document_id": "PB-001",
+      "title": "Unusual transaction amount"
+    },
+    {
+      "document_id": "PB-002",
+      "title": "Low-value suspicious payment"
+    }
+  ],
+  "generation": {
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "input_tokens": 6144,
+    "output_tokens": 1078,
+    "attempts": 1,
+    "thinking_enabled": false,
+    "do_sample": false,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "seed": 43,
+    "torch_version": "2.15.0+cu132",
+    "transformers_version": "4.57.6",
+    "generation_seconds": 43.73233238
+  },
+  "context_sha256": "dc927c592f5416c7d3e34c0e59c01ff6ba8d7f9f2e8a7147432aa9cc93b7dd9b",
+  "validation": {
+    "json_schema_valid": true,
+    "reference_ids_valid": true,
+    "model_decision_preserved": true,
+    "basic_output_privacy_checks": true,
+    "independent_factual_review": false,
+    "citation_entailment_verified": false
+  }
+}

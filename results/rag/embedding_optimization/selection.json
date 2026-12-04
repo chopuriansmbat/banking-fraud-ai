@@ -1,0 +1,44 @@
+{
+  "selected_variant": "baseline",
+  "selected_index": "indexes\\knowledge",
+  "evaluation_split": "development",
+  "baseline": {
+    "variant": "baseline",
+    "hit_at_3": 1.0,
+    "recall_at_5": 0.8081140350877193,
+    "mrr_at_5": 0.9364035087719297,
+    "ndcg_at_5": 0.8207827746508621,
+    "recall_at_10": 0.868421052631579,
+    "combined_recall_at_5": 0.638888888888889,
+    "unjudged_rate_at_5": 0.6394736842105262,
+    "judged_precision_at_5": 0.9736842105263158,
+    "incomplete_top5": 32,
+    "mean_ood_gap": 0.2221050162456537,
+    "ood_separation": 0.0024470090866088867
+  },
+  "selected_metrics": {
+    "variant": "baseline",
+    "hit_at_3": 1.0,
+    "recall_at_5": 0.8081140350877193,
+    "mrr_at_5": 0.9364035087719297,
+    "ndcg_at_5": 0.8207827746508621,
+    "recall_at_10": 0.868421052631579,
+    "combined_recall_at_5": 0.638888888888889,
+    "unjudged_rate_at_5": 0.6394736842105262,
+    "judged_precision_at_5": 0.9736842105263158,
+    "incomplete_top5": 32,
+    "mean_ood_gap": 0.2221050162456537,
+    "ood_separation": 0.0024470090866088867
+  },
+  "selection_policy": {
+    "primary_metric": "known_ndcg_at_5",
+    "minimum_ndcg_improvement": 0.005,
+    "maximum_recall_drop": 0.02,
+    "maximum_combined_recall_drop": 0.02,
+    "maximum_hit_at_3_drop": 0.02
+  },
+  "label_status": "proposed",
+  "label_completeness": "partial",
+  "holdout_evaluated": false,
+  "original_index_modified": false
+}

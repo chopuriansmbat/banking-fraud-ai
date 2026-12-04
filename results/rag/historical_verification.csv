@@ -1,0 +1,23 @@
+Check,Passed
+all: index count,True
+all: dimensions,True
+all: ID mapping,True
+all: nearest neighbor,True
+fraud: index count,True
+fraud: dimensions,True
+fraud: ID mapping,True
+fraud: nearest neighbor,True
+legitimate: index count,True
+legitimate: dimensions,True
+legitimate: ID mapping,True
+legitimate: nearest neighbor,True
+Historical row count,True
+Historical fraud count,True
+Historical legitimate count,True
+Chronological cutoff,True
+Unique historical IDs,True
+Metadata ID alignment,True
+Sensitive column exclusion,True
+Finite vectors,True
+Metadata round trip,True
+Preprocessor round trip,True

@@ -1,0 +1,211 @@
+﻿case,check,status
+TP,Reference amount reproduced,PASS
+TP,Reference fraud score reproduced,PASS
+TP,Reference threshold reproduced,PASS
+TP,Reference threshold type reproduced,PASS
+TP,Reference prediction reproduced,PASS
+TP,Reference decision reproduced,PASS
+TP,Reference base value reproduced,PASS
+TP,Reference raw margin reproduced,PASS
+TP,No forbidden data fields,PASS
+TP,Positive indicator limit,PASS
+TP,Negative indicator limit,PASS
+TP,Score calibration disclosed,PASS
+TP,case_alignment,PASS
+TP,model_decision_preserved,PASS
+TP,valid_query_count,PASS
+TP,all_queries_executed,PASS
+TP,unique_query_ids,PASS
+TP,unique_knowledge_documents,PASS
+TP,valid_knowledge_types,PASS
+TP,knowledge_count_alignment,PASS
+TP,source_count_alignment,PASS
+TP,playbook_count_alignment,PASS
+TP,retrieval_count_alignment,PASS
+TP,deduplication_count_alignment,PASS
+TP,valid_query_references,PASS
+TP,document_reference_alignment,PASS
+TP,valid_similarity_scores,PASS
+TP,source_provenance_available,PASS
+TP,playbook_steps_available,PASS
+TP,historical_context_available,PASS
+TP,knowledge_context_available,PASS
+TP,strict_json_serialization,PASS
+TP,Historical result counts,PASS
+TP,Historical chronology preserved,PASS
+TP,Historical fraud labels valid,PASS
+TP,Historical legitimate labels valid,PASS
+TP,Historical distances valid,PASS
+TP,Historical unique count correct,PASS
+TP,No forbidden context fields,PASS
+TP,Model evidence preserved,PASS
+TP,Input features unchanged,PASS
+TP,Transaction timestamp preserved,PASS
+TP,Complete retrieval provenance,PASS
+TP,Expected raw knowledge count,PASS
+TP,Knowledge ranks sequential,PASS
+TP,Knowledge ranking preserved,PASS
+TP,Best similarity scores correct,PASS
+TP,Matched query counts correct,PASS
+TP,Both knowledge types available,PASS
+TP,Valid pipeline latency,PASS
+TP,Hybrid JSON round-trip,PASS
+TN,Reference amount reproduced,PASS
+TN,Reference fraud score reproduced,PASS
+TN,Reference threshold reproduced,PASS
+TN,Reference threshold type reproduced,PASS
+TN,Reference prediction reproduced,PASS
+TN,Reference decision reproduced,PASS
+TN,Reference base value reproduced,PASS
+TN,Reference raw margin reproduced,PASS
+TN,No forbidden data fields,PASS
+TN,Positive indicator limit,PASS
+TN,Negative indicator limit,PASS
+TN,Score calibration disclosed,PASS
+TN,case_alignment,PASS
+TN,model_decision_preserved,PASS
+TN,valid_query_count,PASS
+TN,all_queries_executed,PASS
+TN,unique_query_ids,PASS
+TN,unique_knowledge_documents,PASS
+TN,valid_knowledge_types,PASS
+TN,knowledge_count_alignment,PASS
+TN,source_count_alignment,PASS
+TN,playbook_count_alignment,PASS
+TN,retrieval_count_alignment,PASS
+TN,deduplication_count_alignment,PASS
+TN,valid_query_references,PASS
+TN,document_reference_alignment,PASS
+TN,valid_similarity_scores,PASS
+TN,source_provenance_available,PASS
+TN,playbook_steps_available,PASS
+TN,historical_context_available,PASS
+TN,knowledge_context_available,PASS
+TN,strict_json_serialization,PASS
+TN,Historical result counts,PASS
+TN,Historical chronology preserved,PASS
+TN,Historical fraud labels valid,PASS
+TN,Historical legitimate labels valid,PASS
+TN,Historical distances valid,PASS
+TN,Historical unique count correct,PASS
+TN,No forbidden context fields,PASS
+TN,Model evidence preserved,PASS
+TN,Input features unchanged,PASS
+TN,Transaction timestamp preserved,PASS
+TN,Complete retrieval provenance,PASS
+TN,Expected raw knowledge count,PASS
+TN,Knowledge ranks sequential,PASS
+TN,Knowledge ranking preserved,PASS
+TN,Best similarity scores correct,PASS
+TN,Matched query counts correct,PASS
+TN,Both knowledge types available,PASS
+TN,Valid pipeline latency,PASS
+TN,Hybrid JSON round-trip,PASS
+FP,Reference amount reproduced,PASS
+FP,Reference fraud score reproduced,PASS
+FP,Reference threshold reproduced,PASS
+FP,Reference threshold type reproduced,PASS
+FP,Reference prediction reproduced,PASS
+FP,Reference decision reproduced,PASS
+FP,Reference base value reproduced,PASS
+FP,Reference raw margin reproduced,PASS
+FP,No forbidden data fields,PASS
+FP,Positive indicator limit,PASS
+FP,Negative indicator limit,PASS
+FP,Score calibration disclosed,PASS
+FP,case_alignment,PASS
+FP,model_decision_preserved,PASS
+FP,valid_query_count,PASS
+FP,all_queries_executed,PASS
+FP,unique_query_ids,PASS
+FP,unique_knowledge_documents,PASS
+FP,valid_knowledge_types,PASS
+FP,knowledge_count_alignment,PASS
+FP,source_count_alignment,PASS
+FP,playbook_count_alignment,PASS
+FP,retrieval_count_alignment,PASS
+FP,deduplication_count_alignment,PASS
+FP,valid_query_references,PASS
+FP,document_reference_alignment,PASS
+FP,valid_similarity_scores,PASS
+FP,source_provenance_available,PASS
+FP,playbook_steps_available,PASS
+FP,historical_context_available,PASS
+FP,knowledge_context_available,PASS
+FP,strict_json_serialization,PASS
+FP,Historical result counts,PASS
+FP,Historical chronology preserved,PASS
+FP,Historical fraud labels valid,PASS
+FP,Historical legitimate labels valid,PASS
+FP,Historical distances valid,PASS
+FP,Historical unique count correct,PASS
+FP,No forbidden context fields,PASS
+FP,Model evidence preserved,PASS
+FP,Input features unchanged,PASS
+FP,Transaction timestamp preserved,PASS
+FP,Complete retrieval provenance,PASS
+FP,Expected raw knowledge count,PASS
+FP,Knowledge ranks sequential,PASS
+FP,Knowledge ranking preserved,PASS
+FP,Best similarity scores correct,PASS
+FP,Matched query counts correct,PASS
+FP,Both knowledge types available,PASS
+FP,Valid pipeline latency,PASS
+FP,Hybrid JSON round-trip,PASS
+FN,Reference amount reproduced,PASS
+FN,Reference fraud score reproduced,PASS
+FN,Reference threshold reproduced,PASS
+FN,Reference threshold type reproduced,PASS
+FN,Reference prediction reproduced,PASS
+FN,Reference decision reproduced,PASS
+FN,Reference base value reproduced,PASS
+FN,Reference raw margin reproduced,PASS
+FN,No forbidden data fields,PASS
+FN,Positive indicator limit,PASS
+FN,Negative indicator limit,PASS
+FN,Score calibration disclosed,PASS
+FN,case_alignment,PASS
+FN,model_decision_preserved,PASS
+FN,valid_query_count,PASS
+FN,all_queries_executed,PASS
+FN,unique_query_ids,PASS
+FN,unique_knowledge_documents,PASS
+FN,valid_knowledge_types,PASS
+FN,knowledge_count_alignment,PASS
+FN,source_count_alignment,PASS
+FN,playbook_count_alignment,PASS
+FN,retrieval_count_alignment,PASS
+FN,deduplication_count_alignment,PASS
+FN,valid_query_references,PASS
+FN,document_reference_alignment,PASS
+FN,valid_similarity_scores,PASS
+FN,source_provenance_available,PASS
+FN,playbook_steps_available,PASS
+FN,historical_context_available,PASS
+FN,knowledge_context_available,PASS
+FN,strict_json_serialization,PASS
+FN,Historical result counts,PASS
+FN,Historical chronology preserved,PASS
+FN,Historical fraud labels valid,PASS
+FN,Historical legitimate labels valid,PASS
+FN,Historical distances valid,PASS
+FN,Historical unique count correct,PASS
+FN,No forbidden context fields,PASS
+FN,Model evidence preserved,PASS
+FN,Input features unchanged,PASS
+FN,Transaction timestamp preserved,PASS
+FN,Complete retrieval provenance,PASS
+FN,Expected raw knowledge count,PASS
+FN,Knowledge ranks sequential,PASS
+FN,Knowledge ranking preserved,PASS
+FN,Best similarity scores correct,PASS
+FN,Matched query counts correct,PASS
+FN,Both knowledge types available,PASS
+FN,Valid pipeline latency,PASS
+FN,Hybrid JSON round-trip,PASS
+Invalid,Mismatched case rejected,PASS
+Invalid,Modified model decision rejected,PASS
+Invalid,Duplicate knowledge document rejected,PASS
+Invalid,Invalid similarity rejected,PASS
+Invalid,Incorrect retrieval count rejected,PASS
+Invalid,Invalid query reference rejected,PASS

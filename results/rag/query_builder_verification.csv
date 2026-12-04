@@ -1,0 +1,89 @@
+﻿case,check,status
+TP,Case ID preserved,PASS
+TP,Model decision preserved,PASS
+TP,Valid query count,PASS
+TP,Unique topics,PASS
+TP,Unique query IDs,PASS
+TP,Correct priority order,PASS
+TP,Nonempty query text,PASS
+TP,Query reasons available,PASS
+TP,Sensitive features excluded,PASS
+TP,Historical comparison included,PASS
+TP,Small-payment rule,PASS
+TP,Below-threshold rule,PASS
+TP,Conflicting-indicator rule,PASS
+TP,Deterministic generation,PASS
+TP,Input evidence unchanged,PASS
+TP,Historical input unchanged,PASS
+TP,Current label independence,PASS
+TP,JSON round-trip,PASS
+TN,Case ID preserved,PASS
+TN,Model decision preserved,PASS
+TN,Valid query count,PASS
+TN,Unique topics,PASS
+TN,Unique query IDs,PASS
+TN,Correct priority order,PASS
+TN,Nonempty query text,PASS
+TN,Query reasons available,PASS
+TN,Sensitive features excluded,PASS
+TN,Historical comparison included,PASS
+TN,Small-payment rule,PASS
+TN,Below-threshold rule,PASS
+TN,Conflicting-indicator rule,PASS
+TN,Deterministic generation,PASS
+TN,Input evidence unchanged,PASS
+TN,Historical input unchanged,PASS
+TN,Current label independence,PASS
+TN,JSON round-trip,PASS
+FP,Case ID preserved,PASS
+FP,Model decision preserved,PASS
+FP,Valid query count,PASS
+FP,Unique topics,PASS
+FP,Unique query IDs,PASS
+FP,Correct priority order,PASS
+FP,Nonempty query text,PASS
+FP,Query reasons available,PASS
+FP,Sensitive features excluded,PASS
+FP,Historical comparison included,PASS
+FP,Small-payment rule,PASS
+FP,Below-threshold rule,PASS
+FP,Conflicting-indicator rule,PASS
+FP,Deterministic generation,PASS
+FP,Input evidence unchanged,PASS
+FP,Historical input unchanged,PASS
+FP,Current label independence,PASS
+FP,JSON round-trip,PASS
+FN,Case ID preserved,PASS
+FN,Model decision preserved,PASS
+FN,Valid query count,PASS
+FN,Unique topics,PASS
+FN,Unique query IDs,PASS
+FN,Correct priority order,PASS
+FN,Nonempty query text,PASS
+FN,Query reasons available,PASS
+FN,Sensitive features excluded,PASS
+FN,Historical comparison included,PASS
+FN,Small-payment rule,PASS
+FN,Below-threshold rule,PASS
+FN,Conflicting-indicator rule,PASS
+FN,Deterministic generation,PASS
+FN,Input evidence unchanged,PASS
+FN,Historical input unchanged,PASS
+FN,Current label independence,PASS
+FN,JSON round-trip,PASS
+Boundary,Limited history detected,PASS
+Boundary,New merchant detected,PASS
+Boundary,Sensitive indicator ignored,PASS
+Boundary,Duplicate indicator ignored,PASS
+Boundary,Optional historical context,PASS
+Boundary,General investigation fallback,PASS
+Boundary,Query budget enforced,PASS
+Invalid,Missing required field rejected,PASS
+Invalid,Invalid fraud score rejected,PASS
+Invalid,Nonfinite score rejected,PASS
+Invalid,Inconsistent prediction rejected,PASS
+Invalid,Negative amount rejected,PASS
+Invalid,Historical case mismatch rejected,PASS
+Invalid,Historical amount mismatch rejected,PASS
+Invalid,Historical category mismatch rejected,PASS
+Invalid,Invalid query budget rejected,PASS

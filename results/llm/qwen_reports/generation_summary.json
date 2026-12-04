@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "requested_cases": 4,
+  "successful_cases": 4,
+  "failed_cases": [],
+  "reports": [
+    {
+      "case_id": "CASE-001",
+      "status": "draft_generated",
+      "prediction": 1,
+      "input_tokens": 6144,
+      "output_tokens": 1078,
+      "generation_seconds": 43.73233238,
+      "attempts": 1,
+      "findings": 3,
+      "recommended_checks": 2,
+      "used_references": 7
+    },
+    {
+      "case_id": "CASE-002",
+      "status": "draft_generated",
+      "prediction": 0,
+      "input_tokens": 5882,
+      "output_tokens": 1020,
+      "generation_seconds": 40.824135321,
+      "attempts": 1,
+      "findings": 3,
+      "recommended_checks": 2,
+      "used_references": 7
+    },
+    {
+      "case_id": "CASE-003",
+      "status": "draft_generated",
+      "prediction": 1,
+      "input_tokens": 6302,
+      "output_tokens": 892,
+      "generation_seconds": 33.668071887,
+      "attempts": 1,
+      "findings": 3,
+      "recommended_checks": 2,
+      "used_references": 9
+    },
+    {
+      "case_id": "CASE-004",
+      "status": "draft_generated",
+      "prediction": 0,
+      "input_tokens": 6246,
+      "output_tokens": 826,
+      "generation_seconds": 31.219682519000003,
+      "attempts": 1,
+      "findings": 3,
+      "recommended_checks": 2,
+      "used_references": 8
+    }
+  ],
+  "holdout_evaluated": false,
+  "independent_factual_review": false,
+  "total_seconds": 128.0661742000375
+}

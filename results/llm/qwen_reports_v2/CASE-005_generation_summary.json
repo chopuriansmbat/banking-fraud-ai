@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "method": "llm_selection_armenian_template",
+  "successful_cases": 1,
+  "human_review_required": true,
+  "holdout_evaluated": false,
+  "reports": [
+    {
+      "case_id": "CASE-005",
+      "findings": 3,
+      "recommended_checks": 2,
+      "generation": {
+        "model": "Qwen/Qwen3-8B",
+        "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "method": "llm_evidence_selection",
+        "input_tokens": 1724,
+        "output_tokens": 34,
+        "attempts": 1,
+        "thinking_enabled": false,
+        "generation_seconds": 4.472478912
+      }
+    }
+  ],
+  "execution_seconds": 25.666250599897467
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.0",
+  "case_id": "CASE-002",
+  "report_language": "hy",
+  "report_status": "draft_requires_human_review",
+  "human_review_required": true,
+  "model_prediction": {
+    "prediction": 0,
+    "decision": "not_flagged",
+    "fraud_score": 2.857352956198156e-05,
+    "threshold": 0.044701606035232544,
+    "score_margin": -0.04467303250567056,
+    "score_calibrated": false
+  },
+  "summary": [
+    {
+      "text": "Մոդելը գործարքը չի դասակարգել որպես կասկածելի։ Այնուամենայնիվ, այս որոշումը չի բացառում խարդախության հնարավորությունը և չի փոխարինում անկախ ստուգմանը։",
+      "references": [
+        "MODEL"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "text": "«գործարքի ժամ» հատկանիշի SHAP արժեքը կազմում է +0.6272՝ նպաստելով մոդելի հում ելքի բարձրացմանը։ Այս ազդեցությունը պատճառահետևանքային ապացույց չէ։",
+      "references": [
+        "SHAP"
+      ]
+    },
+    {
+      "text": "«վաճառողի գործունեության կատեգորիա» հատկանիշի SHAP արժեքը կազմում է -1.0294՝ նպաստելով մոդելի հում ելքի նվազեցմանը։ Այս ազդեցությունը պատճառահետևանքային ապացույց չէ։",
+      "references": [
+        "SHAP"
+      ]
+    },
+    {
+      "text": "«վերջին 24 ժամվա գործարքների քանակ» հատկանիշի SHAP արժեքը կազմում է -0.9228՝ նպաստելով մոդելի հում ելքի նվազեցմանը։ Այս ազդեցությունը պատճառահետևանքային ապացույց չէ։",
+      "references": [
+        "SHAP"
+      ]
+    }
+  ],
+  "recommended_checks": [
+    {
+      "text": "Համեմատել գործարքի ժամը հաճախորդի պատմական ակտիվության հետ՝ հաշվի առնելով ժամային գոտու վերաբերյալ տվյալների սահմանափակումները։",
+      "references": [
+        "PB-004"
+      ]
+    },
+    {
+      "text": "Համեմատել պատմական խարդախ և ոչ խարդախ գործարքների հատկանիշները՝ հաշվի առնելով ընտրանքի և նմանության սահմանափակումները։",
+      "references": [
+        "PB-010"
+      ]
+    }
+  ],
+  "limitations": [
+    "Մոդելի գնահատականը չի հանդիսանում խարդախության անկախ հաստատում։",
+    "SHAP արժեքները բացատրում են մոդելի ելքը և պատճառահետևանքային ապացույցներ չեն։",
+    "Պատմական գործարքները սինթետիկ տվյալներ են։ Դրանց պիտակները չեն հաստատում ընթացիկ գործարքի իրական կարգավիճակը։",
+    "Պատմական պիտակների հասանելիությունը հետաքննության պահին հաստատված չէ։",
+    "Վճարման նույնականացման և քարտապանի մասնակցության անկախ ապացույցները բացակայում են։",
+    "Աղբյուրների կիրառելիությունը պատմական գործարքի ամսաթվի դրությամբ հաստատված չէ։",
+    "Հաշվետվությունը ենթակա է մասնագետի պարտադիր վերանայման։"
+  ],
+  "used_references": [
+    "MODEL",
+    "PB-004",
+    "PB-010",
+    "SHAP"
+  ],
+  "knowledge_sources": [
+    {
+      "document_id": "PB-004",
+      "title": "Unusual transaction time"
+    },
+    {
+      "document_id": "PB-010",
+      "title": "Historical transaction similarity assessment"
+    }
+  ],
+  "generation": {
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "method": "llm_evidence_selection",
+    "input_tokens": 1674,
+    "output_tokens": 34,
+    "attempts": 1,
+    "thinking_enabled": false,
+    "generation_seconds": 1.513460330000001
+  },
+  "context_sha256": "4c71fd6e1d852401b13d71dce378af45fa0f38076a2130817be086982d44c23c",
+  "validation": {
+    "json_schema_valid": true,
+    "reference_ids_valid": true,
+    "model_decision_preserved": true,
+    "basic_output_privacy_checks": true,
+    "independent_factual_review": false,
+    "citation_entailment_verified": false,
+    "candidate_selection_valid": true,
+    "template_based_rendering": true
+  },
+  "report_method": "llm_selection_armenian_template",
+  "selected_candidates": {
+    "findings": [
+      "F04",
+      "F06",
+      "F07"
+    ],
+    "recommended_checks": [
+      "C04",
+      "C07"
+    ]
+  }
+}

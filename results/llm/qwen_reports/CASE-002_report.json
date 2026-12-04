@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "case_id": "CASE-002",
+  "report_language": "hy",
+  "report_status": "draft_requires_human_review",
+  "human_review_required": true,
+  "model_prediction": {
+    "prediction": 0,
+    "decision": "not_flagged",
+    "fraud_score": 2.857352956198156e-05,
+    "threshold": 0.044701606035232544,
+    "score_margin": -0.04467303250567056,
+    "score_calibrated": false
+  },
+  "summary": [
+    {
+      "text": "Տրանզակցիոն տվյալները և մոդելի արդյունքը ցույց տալիս են, որ տրանզակցիան ավելի հարուստ է համարվում համապատասխան մոդելի համար, սակայն այն ավելի մեծ հարցազրույցի անհրաժեշտություն է ստացել:",
+      "references": [
+        "MODEL",
+        "TRANSACTION"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "text": "Տրանզակցիան կատարվել է գիշերը, որը համապատասխանում է անհամապատասխան մոդելի համար համարվող անհասկանալի ժամանակահատվածին:",
+      "references": [
+        "BEHAVIOR",
+        "PB-001"
+      ]
+    },
+    {
+      "text": "Տրանզակցիան համապատասխանում է անհամապատասխան մոդելի համար համարվող անհասկանալի գումարին, որը կարող է հանգեցնել անհասկանալի մոդելի համար համարվող անհասկանալի գումարի համար:",
+      "references": [
+        "BEHAVIOR",
+        "PB-002"
+      ]
+    },
+    {
+      "text": "Տրանզակցիան համապատասխանում է անհամապատասխան մոդելի համար համարվող անհասկանալի գումարին, որը կարող է հանգեցնել անհասկանալի մոդելի համար համարվող անհասկանալի գումարի համար:",
+      "references": [
+        "BEHAVIOR",
+        "PB-004"
+      ]
+    }
+  ],
+  "recommended_checks": [
+    {
+      "text": "Հարցազրույցի անհրաժեշտություն է ստացել տրանզակցիայի համար անհասկանալի ժամանակահատվածի և անհասկանալի գումարի համար:",
+      "references": [
+        "LIMITATIONS"
+      ]
+    },
+    {
+      "text": "Հարցազրույցի անհրաժեշտություն է ստացել տրանզակցիայի համար անհասկանալի գումարի և անհասկանալի մոդելի համար:",
+      "references": [
+        "LIMITATIONS"
+      ]
+    }
+  ],
+  "limitations": [
+    "Մոդելի գնահատականը չի հանդիսանում խարդախության անկախ հաստատում։",
+    "SHAP արժեքները բացատրում են մոդելի ելքը և պատճառահետևանքային ապացույցներ չեն։",
+    "Պատմական գործարքները սինթետիկ տվյալներ են։ Դրանց պիտակները չեն հաստատում ընթացիկ գործարքի իրական կարգավիճակը։",
+    "Պատմական պիտակների հասանելիությունը հետաքննության պահին հաստատված չէ։",
+    "Վճարման նույնականացման և քարտապանի մասնակցության անկախ ապացույցները բացակայում են։",
+    "Աղբյուրների կիրառելիությունը պատմական գործարքի ամսաթվի դրությամբ հաստատված չէ։",
+    "Հաշվետվությունը ենթակա է մասնագետի պարտադիր վերանայման։"
+  ],
+  "used_references": [
+    "BEHAVIOR",
+    "LIMITATIONS",
+    "MODEL",
+    "PB-001",
+    "PB-002",
+    "PB-004",
+    "TRANSACTION"
+  ],
+  "knowledge_sources": [
+    {
+      "document_id": "PB-004",
+      "title": "Unusual transaction time"
+    },
+    {
+      "document_id": "PB-001",
+      "title": "Unusual transaction amount"
+    },
+    {
+      "document_id": "PB-002",
+      "title": "Low-value suspicious payment"
+    }
+  ],
+  "generation": {
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "input_tokens": 5882,
+    "output_tokens": 1020,
+    "attempts": 1,
+    "thinking_enabled": false,
+    "do_sample": false,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "seed": 43,
+    "torch_version": "2.15.0+cu132",
+    "transformers_version": "4.57.6",
+    "generation_seconds": 40.824135321
+  },
+  "context_sha256": "4c71fd6e1d852401b13d71dce378af45fa0f38076a2130817be086982d44c23c",
+  "validation": {
+    "json_schema_valid": true,
+    "reference_ids_valid": true,
+    "model_decision_preserved": true,
+    "basic_output_privacy_checks": true,
+    "independent_factual_review": false,
+    "citation_entailment_verified": false
+  }
+}

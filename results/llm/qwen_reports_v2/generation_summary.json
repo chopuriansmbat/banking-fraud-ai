@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "method": "llm_selection_armenian_template",
+  "successful_cases": 4,
+  "human_review_required": true,
+  "holdout_evaluated": false,
+  "reports": [
+    {
+      "case_id": "CASE-001",
+      "findings": 3,
+      "recommended_checks": 2,
+      "generation": {
+        "model": "Qwen/Qwen3-8B",
+        "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "method": "llm_evidence_selection",
+        "input_tokens": 1747,
+        "output_tokens": 34,
+        "attempts": 1,
+        "thinking_enabled": false,
+        "generation_seconds": 4.700325889000002
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "findings": 3,
+      "recommended_checks": 2,
+      "generation": {
+        "model": "Qwen/Qwen3-8B",
+        "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "method": "llm_evidence_selection",
+        "input_tokens": 1674,
+        "output_tokens": 34,
+        "attempts": 1,
+        "thinking_enabled": false,
+        "generation_seconds": 1.513460330000001
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "findings": 3,
+      "recommended_checks": 2,
+      "generation": {
+        "model": "Qwen/Qwen3-8B",
+        "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "method": "llm_evidence_selection",
+        "input_tokens": 1709,
+        "output_tokens": 34,
+        "attempts": 1,
+        "thinking_enabled": false,
+        "generation_seconds": 1.5756387939999996
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "findings": 3,
+      "recommended_checks": 2,
+      "generation": {
+        "model": "Qwen/Qwen3-8B",
+        "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "method": "llm_evidence_selection",
+        "input_tokens": 1799,
+        "output_tokens": 34,
+        "attempts": 1,
+        "thinking_enabled": false,
+        "generation_seconds": 1.5378406620000007
+      }
+    }
+  ],
+  "execution_seconds": 34.68358809989877
+}

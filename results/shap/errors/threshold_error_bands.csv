@@ -1,0 +1,6 @@
+distance_band,FN,FP
+0-1 pp,1,0
+1-5 pp,4,13
+5-10 pp,9,16
+10-25 pp,59,22
+Above 25 pp,0,27

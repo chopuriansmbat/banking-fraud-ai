@@ -1,0 +1,5 @@
+Case,Case_ID,Amount,Fraud_Score,Prediction,Actual_Label,Risk_Indicators,Score_Reducing_Indicators,JSON_File,File_Size_Bytes,Passed_Checks,Total_Checks
+TP,CASE-001,324.28,0.9999908208847046,1,1,5,5,TP_evidence.json,6311,26,26
+TN,CASE-002,7.29,2.857352956198156e-05,0,0,5,5,TN_evidence.json,6307,26,26
+FP,CASE-003,9.37,0.087985560297966,1,0,5,5,FP_evidence.json,6308,26,26
+FN,CASE-004,103.9,0.0011264965869486332,0,1,5,5,FN_evidence.json,6291,26,26

@@ -1,0 +1,617 @@
+
+=================================================================
+DOCUMENT: chargeback-guide.pdf
+=================================================================
+Total pages: 1153
+
+FIRST PAGES
+
+Page 1:
+Chargeback Guide Merchant Edition 13 May 2025
+
+Page 2:
+Contents Summary of Changes, 13 May 2025.....................................................................................23 Chapter 1: General Information................................................................................................24 Network Processing...............................................................................................................................25 Definitions...............................................................................................................................................25 Chargeback Cycles and Arbitration Case Filing............................................................................... 25 Disputes of a Third Party Processed Transaction.......................................................................26 Overview of the Single and Dual Message System Chargeback Cycles and Arbitration Case Filing......................................................................................................................................... 26 Compliance Case Filing.........................................................................................................................27 Reversals..................................................................................................................................................28 Rights and Obligations..........................................................................................................................28 Hardship Variances................................................................................................................................29 Related Documentation....................................................................................................................... 30 Chapter 2: D
+
+Page 3:
+Invalid chargeback.................................................................................................................73 Issuer Submission of a Pre-arbitration Case......................................................................... 75 Acquirer Response to a Pre-arbitration Case........................................................................ 78 Issuer Submission of an Arbitration Case.............................................................................. 80 Acquirer Response to an Arbitration Case............................................................................. 82 Stand-in or X-Code Approval after Issuer Decline......................................................................82 Issuer Chargeback...................................................................................................................... 82 Acquirer Second Presentment..................................................................................................82 Issuer approved after previously declining the same transaction.................................83 Refund previously issued...................................................................................................... 84 Invalid chargeback.................................................................................................................86 Issuer Submission of a Pre-arbitration Case......................................................................... 88 Acquirer Response to a Pre-arbitration Case........................................................................ 92 Issuer Submission of an Arbitration Case.............................................................................. 94 Acquirer Response to an Arbitration Case................................
+
+DOCUMENT OUTLINE
+Total bookmarks: 840
+Relevant bookmarks: 217
+  Page 25: Chargeback Cycles and Arbitration Case Filing
+    Page 26: Disputes of a Third Party Processed Transaction
+    Page 26: Overview of the Single and Dual Message System Chargeback Cycles and Arbitration Case Filing
+Page 31: Chapter 2 Dual Message System Chargebacks
+  Page 43: Authorization-related Chargeback (Message Reason Code 4808/08)
+    Page 44: Transactions ineligible for chargeback
+      Page 50: Issuer Chargeback
+        Page 57: Invalid chargeback
+    Page 66: Expired Chargeback Protection Period
+      Page 66: Issuer Chargeback
+        Page 68: Chargeback protection period was not expired
+        Page 73: Invalid chargeback
+      Page 82: Issuer Chargeback
+        Page 86: Invalid chargeback
+      Page 96: Issuer Chargeback
+        Page 102: Invalid chargeback
+      Page 111: Issuer Chargeback
+        Page 115: Invalid chargeback
+    Page 124: Change of Chargeback Reason to an Authorization-related Chargeback
+  Page 127: Cardholder Dispute Chargeback (Message Reason Code 4853/53/4850/4854)
+    Page 128: Transactions ineligible for chargeback
+      Page 133: Issuer Chargeback
+        Page 140: Invalid chargeback
+      Page 150: Issuer Chargeback
+        Page 157: Invalid chargeback
+      Page 167: Issuer Chargeback
+        Page 173: Invalid chargeback
+      Page 183: Issuer Chargeback
+        Page 189: Invalid chargeback
+      Page 196: Issuer Chargeback
+        Page 203: Invalid chargeback
+      Page 213: Issuer Chargeback
+        Page 219: Invalid chargeback
+      Page 229: Issuer Chargeback
+        Page 236: Invalid chargeback
+      Page 245: Issuer Chargeback
+        Page 251: Invalid chargeback
+    Page 260: Cardholder Dispute of a Recurring Transaction
+      Page 261: Issuer Chargeback
+        Page 267: Invalid chargeback
+    Page 276: Issuer Dispute of a Recurring Transaction
+      Page 276: Issuer Chargeback
+        Page 283: Invalid chargeback
+    Page 292: Addendum Dispute
+      Page 293: Issuer Chargeback
+        Page 299: Invalid chargeback
+      Page 308: Issuer Chargeback
+        Page 314: Invalid chargeback
+      Page 324: Issuer Chargeback
+        Page 329: Invalid chargeback
+      Page 338: Issuer Chargeback
+        Page 343: Invalid chargeback
+      Page 353: Issuer Chargeback
+        Page 357: Invalid chargeback
+    Page 366: Installment Billing Dispute-Participating Countries (Reason Code 4850)
+      Page 367: Transactions ineligible for chargeback
+      Page 367: Issuer chargeback
+        Page 370: Subsequent installments charged back after chargeback of first installment for message reason code 4837
+        Page 376: Invalid chargeback
+    Page 385: Cardholder Dispute-Not Elsewhere Classified-United States Domestic (Reason Code 4854)
+      Page 385: Transactions ineligible for chargeback
+      Page 386: Issuer Chargeback
+        Page 386: Cardholder dispute-not elsewhere classified
+        Page 388: Dispute surcharge
+        Page 389: Disputed surcharge
+        Page 390: Disputed surcharge-incorrect pro-rated calculation
+        Page 392: Invalid chargeback
+    Page 399: Change of Reason within the Cardholder Dispute Chargeback
+    Page 404: Change of Chargeback Reason to a Cardholder Dispute Chargeback
+  Page 410: Fraud-related Chargebacks (Message Reason Codes 4837/37/4870/70/4871/4849/49)
+      Page 410: Transactions ineligible for chargeback
+        Page 418: Issuer Chargeback
+          Page 425: Compelling evidence for airline, recurring, installment-based repayment, e-commerce, and/or Mail Order (MO)/Telephone Order (TO) transactions
+          Page 434: Invalid chargeback
+          Page 452: Compelling evidence for airline, recurring, installment-based repayment, e-commerce, and/or Mail Order (MO)/Telephone Order (TO) transactions
+          Page 474: Change of Reason Code to a No Cardholder Authorization Chargeback
+        Page 480: Issuer Chargeback
+          Page 483: Invalid chargeback
+      Page 495: Transactions ineligible for chargeback
+      Page 500: Issuer Chargeback
+        Page 508: Invalid chargeback
+    Page 522: Chip Liability Shift-Lost/Stolen/Never Received Issue (NRI) Fraud (Message Reason Code 4871)
+      Page 526: Transactions ineligible for chargeback
+      Page 530: Issuer Chargeback
+        Page 537: Invalid chargeback
+      Page 550: Transactions ineligible for chargeback
+        Page 553: Issuer Chargeback
+          Page 556: Improper fraud reporting
+          Page 557: Ineligible fraud
+          Page 561: Invalid chargeback
+          Page 567: Change of Reason Code to a Questionable Merchant Audit Program Chargeback
+        Page 573: Issuer Chargeback
+          Page 576: Late first chargeback submission
+          Page 576: Improper fraud reporting
+          Page 578: Ineligible fraud
+          Page 581: Invalid chargeback
+          Page 588: Change of Reason Code to a Coercion Program Chargeback
+      Page 597: Issuer Chargeback
+        Page 603: Invalid chargeback
+      Page 607: Issuer Chargeback
+        Page 612: Invalid chargeback
+      Page 616: Issuer Chargeback
+        Page 620: Invalid chargeback
+      Page 624: Issuer Chargeback
+        Page 627: Invalid chargeback
+      Page 630: Issuer Chargeback
+        Page 635: Invalid chargeback
+      Page 638: Issuer Chargeback
+        Page 644: Invalid chargeback
+      Page 647: Issuer Chargeback
+        Page 651: Invalid chargeback
+      Page 654: Issuer Chargeback
+        Page 658: Invalid chargeback
+      Page 661: Issuer Chargeback
+        Page 665: Invalid chargeback
+    Page 667: Change of Chargeback Reason to a Point-of-Interaction (POI) Error Chargeback
+  Page 678: Mastercard-Initiated Disputes (4804/4809/4811)
+  Page 678: Domestic Chargeback Dispute (4999 - Europe Region Only)
+Page 682: Chapter 3 Single Message System Chargebacks
+      Page 686: Issuer Chargeback
+      Page 687: Issuer Chargeback
+    Page 687: Message Reason Code 30-Cardholder Disputed Amount (U.S. Shared Deposits Only)
+      Page 688: Issuer Chargeback
+  Page 688: Chargeback Reason Codes
+    Page 689: Correction of a Chargeback
+    Page 689: Cash Dispute-ATM Only
+      Page 689: Issuer Chargeback
+    Page 692: Cardholder Disputed Amount (U.S. Shared Deposits Only)
+      Page 692: Issuer Chargeback
+        Page 692: Counterfeit Fraud
+        Page 693: Lost, Stolen, or Never Received Fraud
+      Page 698: Improper Use for Issuer Chargeback
+      Page 701: Issuer Chargeback
+      Page 704: Issuer Chargeback
+      Page 706: Issuer Chargeback
+      Page 709: Issuer Chargeback
+      Page 713: Issuer Chargeback
+      Page 718: Issuer Chargeback
+      Page 720: Issuer Chargeback
+      Page 721: Issuer Chargeback
+Page 722: Chapter 4 Single Message System Chargebacks for Non-Mastercard BIN Maestro Card-Not-Present (CNP) Debit Transactions
+  Page 725: Authorization-related Chargeback
+    Page 726: Chargeback
+      Page 728: Duplicate Chargeback
+      Page 729: Invalid Chargeback
+  Page 729: Cardholder Dispute Chargeback
+    Page 731: Chargeback
+      Page 741: Cardholder Dispute of a Recurring Transaction
+      Page 742: Issuer Dispute of a Recurring Transaction
+      Page 743: Addendum Dispute
+      Page 748: Duplicate Chargeback
+      Page 749: Past Chargeback Time Limit
+      Page 749: Chargeback Documentation Not Provided
+      Page 749: Chargeback Documentation was Illegible
+      Page 750: Invalid Chargeback
+  Page 750: Fraud-related Chargebacks
+      Page 751: Chargeback
+        Page 752: Two or More Previous Fraud-related Chargebacks
+        Page 753: Fraud-related Chargeback Counter Exceeds Threshold
+        Page 753: Not Reported to the Fraud and Loss Database
+        Page 754: Account Takeover
+        Page 757: Compelling Evidence for E-commerce and MO/TO Transactions
+        Page 758: Invalid Chargeback
+        Page 760: Duplicate Chargeback
+        Page 760: Past Chargeback Time Limit
+        Page 761: Chargeback Documentation Not Provided
+        Page 761: Chargeback Documentation was Illegible
+      Page 763: Chargeback
+        Page 764: Late First Chargeback Submission
+        Page 765: Improper Fraud Reporting
+        Page 765: Ineligible Fraud
+        Page 767: Duplicate Chargeback
+        Page 768: Past Chargeback Time Limit
+    Page 769: Chargeback
+      Page 770: ATM Disputes
+      Page 772: ATM Disputes
+      Page 773: Duplicate Chargeback
+      Page 774: Past Chargeback Time Limit
+      Page 774: Chargeback Documentation Not Provided
+      Page 774: Chargeback Documentation was Illegible
+      Page 775: Invalid Chargeback
+    Page 788: Non-Mastercard BIN Maestro Card-Not-Present (CNP) Debit Card Transactions
+        Page 811: Change of Chargeback Reason to an Authorization-related Chargeback
+      Page 816: Cardholder Dispute
+        Page 841: Change of Reason within the Cardholder Dispute Chargeback
+        Page 845: Change of Chargeback Reason to a Cardholder Dispute Chargeback
+        Page 853: Compelling Evidence for Airline, Recurring, Installment-based Repayment, E-Commerce, and MO/TO Transactions
+        Page 858: Addendum Disputes
+        Page 894: Change of Chargeback Reason to a No Cardholder Authorization Chargeback
+        Page 915: Change of Chargeback Reason to a Questionable Merchant Chargeback
+      Page 937: Chip Liability - Lost/Stolen/Never Received Issue (NRI) Fraud
+        Page 955: Transaction Amount Differs (Gratuity Disputes Only)
+        Page 960: ATM Disputes
+        Page 966: ATM Dispute-Required Second Presentment Supporting Documentation Not Received (Europe Issuers only)
+        Page 987: Change of Chargeback Reason to a Point-of-Interaction (POI) Error Chargeback
+Page 993: Chapter 6 Domestic South Africa Disputes
+  Page 996: Disputes Initiated on or before 7 January 2024
+  Page 1000: Disputes Initiated on or after 8 January 2024
+    Page 1000: Cash Dispute-ATM Only
+    Page 1034: Inaccurate Clearing Data That Restricts Chargeback Cycles
+    Page 1037: Valid Chargeback Exceeding System Availability
+    Page 1041: Same Day Processing of Chargeback Reversal and Second Presentment
+    Page 1051: Acquirer Request for Cardholder Statement of Fraud
+    Page 1063: Improper Safety Net Enhancement for E-Commerce Gambling Listing
+  Page 1076: How to File, and Respond to, Disputes through the Compliance Case Filing Process
+  Page 1078: Dispute Reasons
+Page 1132: Appendix C Domestic Chargebacks
+      Page 1135: Issuer Chargeback
+      Page 1135: Issuer Chargeback
+      Page 1136: Issuer Chargeback
+      Page 1136: Issuer Chargeback
+      Page 1137: Issuer Chargeback
+      Page 1137: Issuer Chargeback
+      Page 1138: Issuer Chargeback
+    Page 1138: Cardholder Disputed Amount (Reason Code 30)
+      Page 1138: Issuer Chargeback
+    Page 1139: Issuer Chargeback
+
+KEYWORD PAGE ANALYSIS
+Pages containing keywords: 1153
+
+KEYWORD FREQUENCIES
+chargeback: 6267
+dispute: 1530
+fraud: 429
+card-not-present: 71
+e-commerce: 57
+authentication: 21
+cardholder verification: 17
+account takeover: 14
+investigation: 5
+unauthorized: 4
+card-present: 3
+
+TOP 20 CANDIDATE PAGES
+Page  539 | Score   33 | fraud=13, dispute=1, chargeback=19
+Page  436 | Score   30 | fraud=13, dispute=2, chargeback=15
+Page  743 | Score   30 | card-not-present=1, dispute=19, chargeback=10
+Page  511 | Score   29 | fraud=11, dispute=2, chargeback=16
+Page  765 | Score   28 | fraud=11, card-not-present=1, chargeback=16
+Page  435 | Score   27 | fraud=10, dispute=2, chargeback=15
+Page  484 | Score   27 | fraud=14, chargeback=13
+Page  846 | Score   27 | fraud=1, dispute=12, chargeback=14
+Page  753 | Score   26 | fraud=11, card-not-present=1, chargeback=14
+Page  277 | Score   25 | dispute=12, chargeback=13
+Page  405 | Score   24 | fraud=1, dispute=11, chargeback=12
+Page  723 | Score   24 | fraud=6, card-not-present=1, account takeover=1, e-commerce=1, chargeback=15
+Page  729 | Score   23 | card-not-present=1, dispute=5, chargeback=17
+Page  751 | Score   22 | fraud=4, card-not-present=1, e-commerce=1, dispute=6, chargeback=10
+Page   15 | Score   21 | fraud=4, account takeover=1, e-commerce=1, dispute=4, chargeback=11
+Page  474 | Score   21 | fraud=3, dispute=7, chargeback=11
+Page  510 | Score   21 | fraud=5, dispute=2, chargeback=14
+Page  531 | Score   21 | fraud=12, dispute=5, chargeback=4
+Page  738 | Score   21 | card-not-present=1, dispute=8, chargeback=12
+Page  754 | Score   21 | fraud=11, card-not-present=1, account takeover=4, chargeback=5
+
+[PASS] Document inspection completed
+
+=================================================================
+DOCUMENT: eba_ecb_payment_fraud_2025.pdf
+=================================================================
+Total pages: 49
+
+FIRST PAGES
+
+Page 1:
+2025 REPORT ON PAYMENT FRAUD EBA/REP/2025/40 DECEMBER 2025
+
+Page 2:
+Page 2 of 49 Contents List of charts and tables 3 Abbreviations 5 Executive Summary 6 1. Introduction 8 2. Levels of payment fraud 10 3. Main fraud types 17 4. The impact of strong customer authentication (SCA) 23 5. Losses due to fraud 34 6. The geographical dimension of fraud 41 7. A country-by-country perspective on fraud 44 Annex: reporting methodology 47
+
+Page 3:
+Page 3 of 49 List of charts and tables Chart 1a: Absolute and relative levels of fraud by type of payment instrument (in values) ................ 11 Chart 2: Average value of a transaction and a fraudulent transaction by payment instrument .......... 16 Chart 3: Value shares of non-remotely versus remotely initiated payment transactions and fraud ... 17 Chart 4: Volume shares of non-remotely versus remotely initiated payment transactions and fraud 18 Chart 5: Composition of the value of fraud by main types of fraud ..................................................... 20 Chart 6: Composition of the volume of fraud by main fraud types ...................................................... 21 Chart 7: Composition of the value (left) and volume (right) of card fraud by initiation channel and fraud type (2024) ................................................................................................................................... 22 Chart 8: Share of SCA vs non-SCA transactions for credit transfers, card payments and e-money payments (in value) ............................................................................................................................... 24 Chart 9: Share of SCA vs non-SCA transactions for credit transfers, card payments and e-money payments (in volumes) .......................................................................................................................... 25 Chart 10: Fraud rates for SCA vs non-SCA-authenticated transactions by payment instrument and geography (in value) .............................................................................................................................. 26 Chart 11: Fraud rates for SCA vs non-SCA-authenticated transactions by payment instrument and geography (in volumes
+
+DOCUMENT OUTLINE
+Total bookmarks: 0
+Relevant bookmarks: 0
+
+KEYWORD PAGE ANALYSIS
+Pages containing keywords: 45
+
+KEYWORD FREQUENCIES
+fraud: 315
+authentication: 9
+investigation: 1
+fraud prevention: 1
+dispute: 1
+
+TOP 20 CANDIDATE PAGES
+Page   44 | Score   25 | fraud=25
+Page   21 | Score   20 | fraud=20
+Page    3 | Score   17 | fraud=17
+Page    6 | Score   13 | fraud=12, authentication=1
+Page   19 | Score   12 | fraud=10, authentication=2
+Page   10 | Score   11 | fraud=11
+Page   11 | Score   11 | fraud=11
+Page    9 | Score   10 | fraud=9, authentication=1
+Page   15 | Score   10 | fraud=10
+Page   18 | Score   10 | fraud=10
+Page   26 | Score   10 | fraud=10
+Page   41 | Score   10 | fraud=10
+Page    7 | Score    9 | fraud=9
+Page   13 | Score    8 | fraud=8
+Page   17 | Score    8 | fraud=8
+Page   25 | Score    8 | fraud=8
+Page   32 | Score    8 | fraud=8
+Page   34 | Score    8 | fraud=7, fraud prevention=1
+Page   45 | Score    8 | fraud=8
+Page   46 | Score    8 | fraud=8
+
+[PASS] Document inspection completed
+
+=================================================================
+DOCUMENT: eba_risk_assessment_2025.pdf
+=================================================================
+Total pages: 86
+
+FIRST PAGES
+
+Page 1:
+RISK ASSESSMENT REPORT OF THE EUROPEAN BANKING AUTHORITY – JUNE 2025 RISK ASSESSMENT REPORT OF THE EUROPEAN BANKING AUTHORITY JUNE 2025
+
+Page 2:
+RISK ASSESSMENT REPORT OF THE EUROPEAN BANKING AUTHORITY – JUNE 2025 This Risk Assessment Report (RAR) was prepared by the Economic and Risk Analysis Department1. The report has benefited from input and comments from other Departments across the European Banking Authority (EBA), as well as from members of the EBA’s Supervision, Risks and Innovation Standing Committee (SUPRISC), the Subgroup on Resolution Planning Preparedness (SGRPP), and the EBA’s Board of Supervisors (BoS). Many thanks also to the editors of this version of the RAR. 1 This RAR was prepared by and/or includes contributions from Achilleas Nicolaou, Aleksandra Potterie, Andreas Pfeil, Angel Monzon, Christoph Kuhn, Diana Vieira, Fernando Pires, Francesca Fuser, Gaetano Chionsini, Georgios Karanikolas, Jorge Pinto, Maria Rocamora, Olli Castren, Pauline Simon, Raphael Kopp, Salvatore Corvasce, and Wolfgang Strohbach.
+
+Page 3:
+RISK ASSESSMENT REPORT OF THE EUROPEAN BANKING AUTHORITY – JUNE 2025 Table of contents Table of contents 3 List of figures 5 Abbreviations 9 Executive summary 11 Introduction 14 1. Macroeconomic environment and market sentiment 16 2. Asset side 20 2.1 Assets: volume and composition 20 Box 1: EU/EEA banks’ interconnections with NBFIs 22 2.2 Assets: outlook 29 2.3 Asset quality trends 31 3. Liabilities: funding and liquidity 35 3.1 Funding – state of play 35 3.2 Funding plans – outlook 40 3.3 Asset encumbrance 44 3.4 Liquidity positions and NSFR 47 4. Capital and risk-weighted assets 52 Box 2: Achievements of the post-GFC regulatory reform in the banking sector 53 Box 3: EU/EEA banks’ rising usage of SRTs 57 5. Profitability 60 5.1 Key drivers and developments in EU/EEA banks’ profitability 60 5.2 Banks’ forecasts of client rates 63 Box 4: Trends in EU/EEA banks’ M&A 64 6. Operational risks and resilience 66 6.1 General trends 66 6.2 Digitalisation and ICT-related risks 68 6.3 Financial crime risk 70 6.4 Further legal and reputational risk 71 Box 5: Links between EU/EEA banks and digital assets 72 7. Deep dive on selected liquidity related considerations 75 7.1 The role of deposits exempted from the calculation of the outflows in the evolution of EU banks’ LCR 75 7.2 The impact of lower excess reserves on EU banks’ liquidity ratios and liquidity management 76
+
+DOCUMENT OUTLINE
+Total bookmarks: 31
+Relevant bookmarks: 1
+Page 1: Risk Assessment Report of the European Banking Authority
+
+KEYWORD PAGE ANALYSIS
+Pages containing keywords: 86
+
+KEYWORD FREQUENCIES
+risk assessment: 103
+fraud: 19
+suspicious transaction: 1
+
+TOP 20 CANDIDATE PAGES
+Page   67 | Score   13 | fraud=11, risk assessment=2
+Page   14 | Score    4 | risk assessment=4
+Page   66 | Score    4 | fraud=3, risk assessment=1
+Page    9 | Score    3 | risk assessment=3
+Page   59 | Score    3 | risk assessment=3
+Page   68 | Score    3 | fraud=2, risk assessment=1
+Page    1 | Score    2 | risk assessment=2
+Page    2 | Score    2 | risk assessment=2
+Page   13 | Score    2 | fraud=1, risk assessment=1
+Page   34 | Score    2 | risk assessment=2
+Page   35 | Score    2 | risk assessment=2
+Page   61 | Score    2 | risk assessment=2
+Page   62 | Score    2 | risk assessment=2
+Page   63 | Score    2 | risk assessment=2
+Page   65 | Score    2 | risk assessment=2
+Page   69 | Score    2 | fraud=1, risk assessment=1
+Page   70 | Score    2 | risk assessment=2
+Page   71 | Score    2 | suspicious transaction=1, risk assessment=1
+Page   79 | Score    2 | fraud=1, risk assessment=1
+Page    3 | Score    1 | risk assessment=1
+
+[PASS] Document inspection completed
+
+=================================================================
+DOCUMENT: fed_fraudclassifier.pdf
+=================================================================
+Total pages: 3
+
+FIRST PAGES
+
+Page 1:
+Embezzlement False Claim Synthetic ID Compromised Credentials Physical Alteration AUTHORIZED PARTY WAS MANIPULATED AUTHORIZED PARTY ACTED FRAUDULENTLY UNAUTHORIZED PARTY MODIFIED PAYMENT INFORMATION How was the fraud executed? AUTHORIZED PARTY Compromised Credentials Digital Payment Physical Forgery/ Counterfeit UNAUTHORIZED PARTY TOOK OVER ACCOUNT UNAUTHORIZED PARTY MISUSED ACCOUNT INFORMATION/PAYMENT INSTRUMENT How was the fraud executed? UNAUTHORIZED PARTY WHO INITIATED THE PAYMENT? Products & Services Fraud Relationship & Trust Fraud Impersonated Authorized Party Impersonated Authorized Party How was the account information/payment instrument misused? How did the Unauthorized Party modify the payment information? How did the Unauthorized Party take over the account? How did the Authorized Party act fraudulently? How was the Authorized Party manipulated? The FraudClassifierSM model provides an intuitive approach to classifying fraud involving payments. It enables payments stakeholders to classify fraud independently of payment type, payment channel or other payment characteristics. The model includes supporting definitions to facilitate consistent application across the industry. 1 of 3
+
+Page 2:
+AUTHORIZED PARTY WAS MANIPULATED Authorized Party is deceived or coerced to initiate a payment. A situation involving a transfer of funds in exchange for a product or service, irrespective of the nature of the relationship between the two parties, whereby the receiver of the funds does not deliver the product or service, or delivers a grossly inferior product or service than advertised or promised. Note: Examples include rental scams, travel scams, lottery scams, tech support scams, home repair scams, home alarm scams, free trial scams, brain booster scams, gold coin scams, etc. A situation involving a transfer of funds to a trusted party, or an imposter acting as a trusted or authoritative party, where there is no expectation or promise of goods or services in exchange for the transferred funds; the seemingly trustworthy party can be an existing or emerging relationship or a party pretending to be an authority or reputable company. Note: Examples include IRS imposter scams, Social Security impostor scams, sheriff’s office scams (jury duty), romance scams, grandparent scams, utility scams, fake debt collections, duplicate payment scams, etc. AUTHORIZED PARTY ACTED FRAUDULENTLY UNAUTHORIZED PARTY MODIFIED PAYMENT INFORMATION Unauthorized Party modified the payment information and/or payment instructions (including forged endorsement) after initiation without the knowledge of the payment initiator/ Authorized Party. A person/organization who does not have authorized credentials, but has enough information to authenticate as the Authorized Party. Note: Authorized credentials include account login information (e.g., ID/password) that allows one to access an account and is not specific to personal information, contact information, etc. Account login information, intended onl
+
+Page 3:
+UNAUTHORIZED PARTY TOOK OVER ACCOUNT UNAUTHORIZED PARTY MISUSED ACCOUNT INFORMATION/PAYMENT INSTRUMENT Unauthorized Party does not have control of the account, but obtains a payment instrument or enough account information to initiate a payment without the knowledge of an Authorized Party. Note: Examples of account information include personal information, account number, existing transaction details, etc. Legitimate account information is used by an Unauthorized Party to initiate an electronic payment. An imitation of a legitimate, physical payment instrument is used to initiate a payment. Digital Payment Physical Forgery/ Counterfeit Unauthorized Party gains control of the account, which includes the ability to manage or change account information, and initiates payments without the knowledge of an Authorized Party. Note: Examples of account information that can be changed include personal information, credentials, security notifications, etc. This classification would include situations in which the Authorized Party still has access to the payment account and those in which the Authorized Party has been blocked from their account. A person/organization who does not have authorized credentials, but has enough information to authenticate as the Authorized Party. Note: Authorized credentials include account login information (e.g., ID/ password) that allows one to access an account and is not specific to personal information, contact information, etc. Account login information, intended only for an Authorized Party, is obtained by an Unauthorized Party. Note: Account login information (e.g., ID/password) allows one to access an account and is not specific to personal information, contact information, etc. Access to personal information, contact information, etc. would b
+
+DOCUMENT OUTLINE
+Total bookmarks: 0
+Relevant bookmarks: 0
+
+KEYWORD PAGE ANALYSIS
+Pages containing keywords: 3
+
+KEYWORD FREQUENCIES
+unauthorized: 16
+fraud: 11
+compromised credentials: 4
+
+TOP 20 CANDIDATE PAGES
+Page    1 | Score   14 | fraud=6, unauthorized=6, compromised credentials=2
+Page    3 | Score   10 | fraud=2, unauthorized=7, compromised credentials=1
+Page    2 | Score    7 | fraud=3, unauthorized=3, compromised credentials=1
+
+[PASS] Document inspection completed
+
+=================================================================
+DOCUMENT: visa_dispute_guidelines_2024.pdf
+=================================================================
+Total pages: 112
+
+FIRST PAGES
+
+Page 1:
+Visa Dispute Management Guide for Merchants Best Practices, Tools and Resources
+
+Page 2:
+Important Legal Notices and Disclaimer © 2026 Visa. All Rights Reserved. This guide contains information based on the current Visa Core Rules and Visa Product and Service Rules (the “Visa Rules”) as of October 2026. If there are any differences between the Visa Core Rules and Visa Product and Service Rules and this guide, the Visa Core Rules and Visa Product and Service Rules will prevail in every instance. Your merchant agreement and the Visa Core Rules and Visa Product and Service Rules take precedence over this guide or any updates to its information. To access a copy of the Visa Core Rules and Visa Product and Service Rules, visit Visa.com and click on Operations and Procedures. This document is protected by copyright restricting its use, copying, distribution, and decomplication. No part of this document may be reproduced in any form by any means without prior written authorization of Visa. Visa and the Visa brand mark are trademarks of Visa Inc. All other trademarks, service marks, and trade names referenced in this guide are the property of their respective owners. Use of such marks does not imply any affiliation with or endorsement by their owners. All rules discussed in this guide may not apply to all countries. Local laws and rules may exist and it is your responsibility to ensure your business complies with all applicable laws and regulations. The information, recommendations or “best practices” contained in this guide are provided “AS IS”, non- comprehensive, illustrative and intended for informational purposes and reference only and should not be relied upon for operational, marketing, legal, technical, tax, financial or other advice. This guide does not provide legal advice, analysis or opinion. Your institution should conduct its own analysis and consult 
+
+Page 3:
+Visa Dispute Management Guide for Merchants October 2026 VISA PUBLIC i Contents Important Legal Notices and Disclaimer .......................................................................................... b Introduction ................................................................................................................................... 1 Purpose ............................................................................................................................................... 1 Audience ............................................................................................................................................. 1 How to Use This Guide ...................................................................................................................... 1 How to Read This Guide Effectively ............................................................................................ 1 What This Guide Does Not Replace ............................................................................................ 3 Understanding Disputes ................................................................................................................ 4 What is a Dispute? .............................................................................................................................. 5 Why Do Disputes Occur? ................................................................................................................... 5 Dispute Life Cycle ............................................................................................................................... 6 General Guidance: How to Respond to a Dispute ........................................................................... 7 Understanding the Dispute .......
+
+DOCUMENT OUTLINE
+Total bookmarks: 279
+Relevant bookmarks: 138
+Page 11: Understanding Disputes
+  Page 12: What is a Dispute?
+  Page 12: Why Do Disputes Occur?
+  Page 13: Dispute Life Cycle
+  Page 14: General Guidance: How to Respond to a Dispute
+    Page 14: Understanding the Dispute
+    Page 15: If the Customer No Longer Disputes the Transaction
+Page 17: How Disputes Are Reviewed in the Dispute Process
+  Page 18: How Disputes Progress Through the Review Process
+  Page 18: How Information is Reviewed During the Dispute Process
+  Page 19: Why Dispute Category, Condition, and Timing Matter
+Page 20: Visa Dispute Categories  and Conditions
+    Page 21: What this dispute is about
+    Page 21: When this dispute typically occurs
+    Page 21: Can you respond to this dispute?
+    Page 21: What you can do to help prevent this dispute
+  Page 22: Fraud Disputes (Category 10)
+    Page 23: Condition 10.1 — EMV Liability Shift Counterfeit Fraud
+      Page 23: What this dispute is about
+      Page 23: When this dispute typically occurs
+      Page 23: Can you respond to this dispute?
+      Page 23: What you can do to help prevent this dispute
+    Page 24: Condition 10.2 — EMV Liability Shift Non-Counterfeit Fraud
+      Page 24: What this dispute is about
+      Page 24: When this dispute typically occurs
+      Page 24: Can you respond to this dispute?
+      Page 25: What you can do to help prevent this dispute
+    Page 26: Condition 10.3 — EMV Liability Shift Counterfeit Fraud
+      Page 26: What this dispute is about
+      Page 26: When this dispute typically occurs
+      Page 26: Can you respond to this dispute?
+      Page 28: What you can do to help prevent this dispute
+    Page 29: Condition 10.4 — Other Fraud – Card-Absent Environment
+      Page 29: What this dispute is about
+      Page 29: When this dispute typically occurs
+      Page 29: Can you respond to this dispute?
+      Page 30: Prior undisputed transactions (historical footprint under CE3.0)
+        Page 32: Evidence of undisputed transactions
+      Page 33: What you can do to help prevent this dispute
+      Page 34: What this dispute is about
+      Page 34: When this dispute typically occurs
+      Page 34: Can you respond to this dispute?
+      Page 35: What you can do to help prevent this dispute
+    Page 36: Key Takeaways for Fraud Disputes
+  Page 37: Authorization Disputes (Category 11)
+      Page 39: What this dispute is about
+      Page 39: When this dispute typically occurs
+      Page 39: Can you respond to this dispute?
+      Page 40: What you can do to help prevent this dispute
+      Page 41: What this dispute is about
+      Page 41: When this dispute typically occurs
+      Page 41: Can you respond to this dispute?
+      Page 42: What you can do to help prevent this dispute
+      Page 43: What this dispute is about
+      Page 43: When this dispute typically occurs
+      Page 43: Can you respond to this dispute?
+      Page 44: What you can do to help prevent this dispute
+    Page 45: Key Takeaways for Authorization Disputes
+  Page 46: Processing Errors Disputes (Category 12)
+      Page 47: What this dispute is about
+      Page 47: When this dispute typically occurs
+      Page 47: Can you respond to this dispute?
+      Page 48: What you can do to help prevent this dispute
+      Page 49: What this dispute is about
+      Page 49: When this dispute typically occurs
+      Page 49: Can you respond to this dispute?
+      Page 50: What you can do to help prevent this dispute
+      Page 51: What this dispute is about
+      Page 51: When this dispute typically occurs
+      Page 51: Can you respond to this dispute?
+      Page 52: What you can do to help prevent this dispute
+      Page 53: What this dispute is about
+      Page 53: When this dispute typically occurs
+      Page 53: Can you respond to this dispute?
+      Page 54: What you can do to help prevent this dispute
+      Page 55: What this dispute is about
+      Page 55: When this dispute typically occurs
+      Page 56: Can you respond to this dispute?
+      Page 56: What you can do to help prevent this dispute
+      Page 58: What this dispute is about
+      Page 58: When this dispute typically occurs
+      Page 58: Can you respond to this dispute?
+      Page 59: What you can do to help prevent this dispute
+    Page 60: Key Takeaways for Processing Error Disputes
+  Page 61: Consumer Disputes (Category 13)
+      Page 62: What this dispute is about
+      Page 62: When this dispute typically occurs
+      Page 62: Can you respond to this dispute?
+        Page 63: For face-to-face card-present transactions that do not involve any future delivery arrangements or deferred services
+      Page 65: What you can do to help prevent this dispute
+      Page 66: What this dispute is about
+      Page 66: When this dispute typically occurs
+      Page 66: Can you respond to this dispute?
+      Page 67: What you can do to help prevent this dispute
+      Page 68: What this dispute is about
+      Page 68: When this dispute typically occurs
+      Page 68: Can you respond to this dispute?
+      Page 69: What you can do to help prevent this dispute
+      Page 70: What this dispute is about
+      Page 70: When this dispute typically occurs
+      Page 70: Can you respond to this dispute?
+      Page 71: What you can do to help prevent this dispute
+      Page 72: What this dispute is about
+      Page 72: When this dispute typically occurs
+      Page 72: Can you respond to this dispute?
+      Page 73: What you can do to help prevent this dispute
+      Page 75: What this dispute is about
+      Page 75: When this dispute typically occurs
+      Page 75: Can you respond to this dispute?
+      Page 76: What you can do to help prevent this dispute
+      Page 77: What this dispute is about
+      Page 77: When this dispute typically occurs
+      Page 77: Can you respond to this dispute?
+      Page 78: What you can do to help prevent this dispute
+      Page 80: What this dispute is about
+      Page 80: When this dispute typically occurs
+      Page 80: Can you respond to this dispute?
+      Page 81: What you can do to help prevent this dispute
+      Page 82: What this dispute is about
+      Page 82: When this dispute typically occurs
+      Page 82: Can you respond to this dispute?
+      Page 82: What you can do to help prevent this dispute
+    Page 83: Key Takeaways for Consumer Disputes
+  Page 88: How CE3.0 May Be Used During the Dispute Process
+    Page 88: Before a Dispute Is Filed
+    Page 88: After a Dispute Has Been Initiated
+Page 91: Best Practices to Minimize Disputes
+    Page 92: Post-Sale and Dispute Handling Training
+    Page 98: Disclosure for Card-Present Transactions
+  Page 102: Fraud Prevention
+    Page 102: Card-Present Transactions
+      Page 104: Visa Secure (3-D Secure Authentication)
+  Page 105: Dispute Monitoring
+    Page 105: Why Monitor Disputes?
+    Page 106: Verifi Order Insight (Pre-dispute Management)
+    Page 106: Rapid Dispute Resolution (RDR)
+  Page 107: Deciding Whether to Respond to the Dispute
+Page 110: Appendix: Dispute Handling Checklist
+
+KEYWORD PAGE ANALYSIS
+Pages containing keywords: 110
+
+KEYWORD FREQUENCIES
+dispute: 643
+fraud: 97
+authentication: 22
+fraud prevention: 11
+card-present: 8
+unauthorized: 4
+e-commerce: 4
+card-not-present: 2
+cardholder verification: 2
+compromised credentials: 1
+investigation: 1
+
+TOP 20 CANDIDATE PAGES
+Page   22 | Score   30 | fraud=15, authentication=3, compromised credentials=1, dispute=11
+Page  104 | Score   27 | fraud=5, authentication=14, cardholder verification=2, dispute=6
+Page    9 | Score   21 | fraud=3, fraud prevention=1, dispute=17
+Page   29 | Score   19 | fraud=4, unauthorized=1, card-not-present=1, authentication=1, e-commerce=1, dispute=11
+Page   34 | Score   19 | fraud=1, dispute=18
+Page   88 | Score   19 | fraud=2, dispute=17
+Page   18 | Score   16 | dispute=16
+Page  102 | Score   16 | fraud=7, card-not-present=1, card-present=2, fraud prevention=3, dispute=3
+Page  105 | Score   16 | fraud=3, dispute=13
+Page   21 | Score   15 | fraud=1, fraud prevention=1, dispute=13
+Page   19 | Score   14 | dispute=14
+Page   26 | Score   14 | fraud=3, unauthorized=1, e-commerce=1, dispute=9
+Page  108 | Score   14 | fraud=4, dispute=10
+Page    3 | Score   13 | dispute=13
+Page   82 | Score   13 | investigation=1, dispute=12
+Page   14 | Score   12 | dispute=12
+Page   15 | Score   12 | dispute=12
+Page   23 | Score   12 | fraud=2, unauthorized=1, dispute=9
+Page  107 | Score   12 | authentication=1, dispute=11
+Page   39 | Score   11 | dispute=11
+
+[PASS] Document inspection completed

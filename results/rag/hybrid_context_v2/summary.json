@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "CASE-001",
+    "prediction": 1,
+    "generated_queries": 5,
+    "accepted_queries": 5,
+    "rejected_queries": 0,
+    "unique_retrieved_documents": 14,
+    "context_documents": 8,
+    "historical_cases": 5,
+    "context_characters": 16654,
+    "latency_ms": 698.6992999445647
+  },
+  {
+    "case_id": "CASE-002",
+    "prediction": 0,
+    "generated_queries": 3,
+    "accepted_queries": 3,
+    "rejected_queries": 0,
+    "unique_retrieved_documents": 14,
+    "context_documents": 8,
+    "historical_cases": 5,
+    "context_characters": 16136,
+    "latency_ms": 376.39720004517585
+  },
+  {
+    "case_id": "CASE-003",
+    "prediction": 1,
+    "generated_queries": 6,
+    "accepted_queries": 6,
+    "rejected_queries": 0,
+    "unique_retrieved_documents": 15,
+    "context_documents": 8,
+    "historical_cases": 5,
+    "context_characters": 17105,
+    "latency_ms": 719.4662000983953
+  },
+  {
+    "case_id": "CASE-004",
+    "prediction": 0,
+    "generated_queries": 5,
+    "accepted_queries": 5,
+    "rejected_queries": 0,
+    "unique_retrieved_documents": 16,
+    "context_documents": 8,
+    "historical_cases": 5,
+    "context_characters": 16888,
+    "latency_ms": 537.3909999616444
+  }
+]

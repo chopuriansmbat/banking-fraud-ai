@@ -1,0 +1,19 @@
+{
+    "completed_trials": 10,
+    "best_trial": 9,
+    "best_objective": 0.9568378146877415,
+    "best_params": {
+        "max_depth": 6,
+        "learning_rate": 0.04140727925002426,
+        "min_child_weight": 4,
+        "subsample": 0.8374913541132648,
+        "colsample_bytree": 0.7637680498439139,
+        "gamma": 0.13037110976982005,
+        "reg_alpha": 0.594125218990449,
+        "reg_lambda": 1.2338655791552169
+    },
+    "overall_ap": 0.9855332209042624,
+    "small_ap": 0.9137947053629603,
+    "best_iteration": 498,
+    "model_filename": "trial_008.json"
+}

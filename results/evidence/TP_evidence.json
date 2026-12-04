@@ -1,0 +1,169 @@
+{
+    "schema_version": "1.0",
+    "case_id": "CASE-001",
+    "transaction": {
+        "amount": 324.28,
+        "currency": "USD",
+        "category": "grocery_pos",
+        "hour": 22,
+        "day_of_week": 6,
+        "month": 3,
+        "is_weekend": true,
+        "distance_km": 85.00687206905582
+    },
+    "model_prediction": {
+        "model_name": "XGBoost V2 Baseline Adaptive",
+        "fraud_score": 0.9999908208847046,
+        "threshold": 0.12436853349208832,
+        "threshold_type": "Global",
+        "score_margin": 0.8756222873926163,
+        "prediction": 1,
+        "decision": "Flagged for investigation",
+        "score_calibrated": false
+    },
+    "behavioral_context": {
+        "previous_tx_count": 843,
+        "previous_avg_amt": 96.1370581257414,
+        "previous_std_amt": 97.95424086141703,
+        "previous_max_amt": 1206.74,
+        "amount_ratio": 3.3731009282171036,
+        "amount_zscore": 2.3290767185570753,
+        "amount_to_max_ratio": 0.26872400019888293,
+        "minutes_since_last_tx": 6.983333333333333,
+        "tx_count_last_1h": 4,
+        "tx_count_last_24h": 6,
+        "tx_count_last_7d": 16,
+        "amount_sum_last_1h": 3642.8300000000017,
+        "amount_sum_last_24h": 4246.12000000001,
+        "amount_sum_last_7d": 5564.940000000002,
+        "previous_category_count": 104,
+        "category_frequency": 0.12336892052194544,
+        "category_avg_amt": 107.92567307692306,
+        "category_amount_ratio": 3.00466043671437,
+        "previous_merchant_count": 2,
+        "merchant_frequency": 0.002372479240806643,
+        "is_new_merchant": 0,
+        "hour_frequency": 0.03914590747330961
+    },
+    "risk_indicators": [
+        {
+            "feature": "amount_sum_last_24h",
+            "description": "Previous spending within 24 hours",
+            "value": 4246.12000000001,
+            "unit": "USD",
+            "shap_value": 4.973142623901367,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "category",
+            "description": "Transaction category",
+            "value": "grocery_pos",
+            "unit": null,
+            "shap_value": 3.107766628265381,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amount_to_max_ratio",
+            "description": "Amount relative to historical maximum",
+            "value": 0.26872400019888293,
+            "unit": "ratio",
+            "shap_value": 2.4342470169067383,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amt",
+            "description": "Current transaction amount",
+            "value": 324.28,
+            "unit": "USD",
+            "shap_value": 1.3493261337280273,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amount_sum_last_1h",
+            "description": "Previous spending within one hour",
+            "value": 3642.8300000000017,
+            "unit": "USD",
+            "shap_value": 1.2995389699935913,
+            "direction": "increases_model_score",
+            "sensitive_feature": false
+        }
+    ],
+    "score_reducing_indicators": [
+        {
+            "feature": "previous_max_amt",
+            "description": "Maximum previous transaction amount",
+            "value": 1206.74,
+            "unit": "USD",
+            "shap_value": -0.18884415924549103,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "day_of_week",
+            "description": "Day of the week (Monday = 0)",
+            "value": 6,
+            "unit": null,
+            "shap_value": -0.16652461886405945,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "amount_ratio",
+            "description": "Amount relative to historical average",
+            "value": 3.3731009282171036,
+            "unit": "ratio",
+            "shap_value": -0.15753382444381714,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "tx_count_last_24h",
+            "description": "Previous transactions within 24 hours",
+            "value": 6,
+            "unit": null,
+            "shap_value": -0.15134340524673462,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        },
+        {
+            "feature": "previous_tx_count",
+            "description": "Number of previous transactions",
+            "value": 843,
+            "unit": null,
+            "shap_value": -0.14503657817840576,
+            "direction": "decreases_model_score",
+            "sensitive_feature": false
+        }
+    ],
+    "explanation": {
+        "method": "TreeSHAP",
+        "contribution_scale": "raw_log_odds",
+        "feature_count": 32,
+        "base_value": -5.895378589630127,
+        "raw_margin": 11.5993070602417,
+        "reconstructed_margin": 11.599310533580137,
+        "reconstructed_score": 0.9999908276745072,
+        "margin_reconstruction_error": 3.4733384381979704e-06,
+        "score_reconstruction_error": 6.7898026090418284e-09,
+        "missing_features": []
+    },
+    "investigation_required": true,
+    "limitations": [
+        "The fraud score is not a calibrated probability.",
+        "A flagged transaction is not confirmed fraud.",
+        "An unflagged transaction is not guaranteed legitimate.",
+        "SHAP contributions explain model behavior, not causality.",
+        "Score-reducing indicators do not establish legitimacy.",
+        "Missing historical values do not imply zero activity.",
+        "Demographic attributes must not be used as standalone fraud evidence.",
+        "Human verification is required before adverse action."
+    ],
+    "data_source": {
+        "type": "synthetic_card_payment_dataset",
+        "historical_context": "strictly_prior_transactions"
+    }
+}

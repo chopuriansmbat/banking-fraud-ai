@@ -1,0 +1,12 @@
+check,passed
+Expected document count,True
+Expected embedding dimension,True
+Expected maximum sequence length,True
+Valid document token counts,True
+Valid passage embedding shape,True
+Valid query embedding shape,True
+Finite passage embeddings,True
+Finite query embedding,True
+Normalized passage vectors,True
+Normalized query vector,True
+Relevant passages ranked above unrelated,True

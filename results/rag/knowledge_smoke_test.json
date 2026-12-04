@@ -1,0 +1,359 @@
+{
+    "schema_version": "1.0",
+    "query": "How should suspicious low-value card payments be investigated?",
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "similarity_metric": "cosine_similarity",
+    "knowledge_corpus": {
+        "total_documents": 44,
+        "source_based_documents": 32,
+        "project_derived_documents": 12
+    },
+    "retrieved_knowledge": {
+        "all": [
+            {
+                "rank": 1,
+                "document_id": "PB-002",
+                "knowledge_type": "project_derived",
+                "topic": "low_value_suspicious_payment",
+                "title": "Low-value suspicious payment",
+                "content": "Low-value payment with other suspicious evidence. Review repeated small payments and recent spending. Request authentication and channel records if available. Apply the configured model threshold without treating it as a regulatory limit.",
+                "similarity_score": 0.7462377548217773,
+                "keywords": [
+                    "low-value",
+                    "suspicious",
+                    "payment"
+                ],
+                "limitations": [
+                    "Small payments can be legitimate; 250 USD is a project-specific threshold boundary.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Low-value payment with other suspicious evidence.",
+                "relevant_fields": [
+                    "amt",
+                    "fraud_score",
+                    "threshold",
+                    "tx_count_last_1h"
+                ],
+                "investigation_steps": [
+                    "Review repeated small payments and recent spending.",
+                    "Request authentication and channel records if available.",
+                    "Apply the configured model threshold without treating it as a regulatory limit."
+                ]
+            },
+            {
+                "rank": 2,
+                "document_id": "KN-020",
+                "knowledge_type": "source_based",
+                "topic": "low_value_fraud",
+                "title": "Small payment fraud hypothesis",
+                "content": "The report suggests that fraudsters may exploit low-value payments where SCA exemptions apply.",
+                "similarity_score": 0.696058988571167,
+                "keywords": [
+                    "small amount",
+                    "SCA",
+                    "fraud"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "Hypothesis, not proof of mechanism in this dataset.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    12
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Small payment investigation"
+            },
+            {
+                "rank": 3,
+                "document_id": "KN-001",
+                "knowledge_type": "source_based",
+                "topic": "card_not_present_fraud",
+                "title": "Card-not-present fraud",
+                "content": "Unauthorized remote purchases may involve compromised payment credentials. Authentication records and cardholder linkage are relevant to reviewing a fraud claim.",
+                "similarity_score": 0.6343610286712646,
+                "keywords": [
+                    "CNP",
+                    "remote payment",
+                    "unauthorized transaction"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Channel must be independently verified.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    29
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Remote payment review"
+            },
+            {
+                "rank": 4,
+                "document_id": "KN-004",
+                "knowledge_type": "source_based",
+                "topic": "low_value_fraud",
+                "title": "Low-value payment exemptions",
+                "content": "European SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.",
+                "similarity_score": 0.6184126734733582,
+                "keywords": [
+                    "low value",
+                    "small amount",
+                    "SCA exemption"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "Does not justify the project USD 250 threshold.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    27
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Small payment review"
+            },
+            {
+                "rank": 5,
+                "document_id": "KN-013",
+                "knowledge_type": "source_based",
+                "topic": "evidence",
+                "title": "Delivery evidence",
+                "content": "Records linking delivery or pickup to the disputed purchase can support review of cardholder participation.",
+                "similarity_score": 0.6174295544624329,
+                "keywords": [
+                    "delivery",
+                    "pickup"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    31
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Investigation context"
+            }
+        ],
+        "source_based": [
+            {
+                "rank": 1,
+                "document_id": "KN-020",
+                "knowledge_type": "source_based",
+                "topic": "low_value_fraud",
+                "title": "Small payment fraud hypothesis",
+                "content": "The report suggests that fraudsters may exploit low-value payments where SCA exemptions apply.",
+                "similarity_score": 0.696058988571167,
+                "keywords": [
+                    "small amount",
+                    "SCA",
+                    "fraud"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "Hypothesis, not proof of mechanism in this dataset.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    12
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Small payment investigation"
+            },
+            {
+                "rank": 2,
+                "document_id": "KN-001",
+                "knowledge_type": "source_based",
+                "topic": "card_not_present_fraud",
+                "title": "Card-not-present fraud",
+                "content": "Unauthorized remote purchases may involve compromised payment credentials. Authentication records and cardholder linkage are relevant to reviewing a fraud claim.",
+                "similarity_score": 0.6343610286712646,
+                "keywords": [
+                    "CNP",
+                    "remote payment",
+                    "unauthorized transaction"
+                ],
+                "limitations": [
+                    "Visa merchant guidance; applicability depends on network rules and transaction facts.",
+                    "Channel must be independently verified.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-001",
+                "source_url": "https://by.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+                "source_pages": [
+                    29
+                ],
+                "article_number": null,
+                "publication_date": "2026-10",
+                "applicability": "Remote payment review"
+            },
+            {
+                "rank": 3,
+                "document_id": "KN-004",
+                "knowledge_type": "source_based",
+                "topic": "low_value_fraud",
+                "title": "Low-value payment exemptions",
+                "content": "European SCA exemptions include certain low-value and contactless payments subject to cumulative value or transaction-count conditions.",
+                "similarity_score": 0.6184126734733582,
+                "keywords": [
+                    "low value",
+                    "small amount",
+                    "SCA exemption"
+                ],
+                "limitations": [
+                    "Aggregate European observations; not a transaction-level determination or universal threshold.",
+                    "Does not justify the project USD 250 threshold.",
+                    "Retrospective educational reference; not verified as applicable at the transaction date."
+                ],
+                "source_id": "KB-002",
+                "source_url": "https://www.eba.europa.eu/sites/default/files/2025-12/1709846a-84d9-47cf-86a0-b155efb34d66/EBA%20and%20ECB%20Report%20on%20Payment%20Fraud.pdf",
+                "source_pages": [
+                    27
+                ],
+                "article_number": null,
+                "publication_date": "2025-12",
+                "applicability": "Small payment review"
+            }
+        ],
+        "project_derived": [
+            {
+                "rank": 1,
+                "document_id": "PB-002",
+                "knowledge_type": "project_derived",
+                "topic": "low_value_suspicious_payment",
+                "title": "Low-value suspicious payment",
+                "content": "Low-value payment with other suspicious evidence. Review repeated small payments and recent spending. Request authentication and channel records if available. Apply the configured model threshold without treating it as a regulatory limit.",
+                "similarity_score": 0.7462377548217773,
+                "keywords": [
+                    "low-value",
+                    "suspicious",
+                    "payment"
+                ],
+                "limitations": [
+                    "Small payments can be legitimate; 250 USD is a project-specific threshold boundary.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Low-value payment with other suspicious evidence.",
+                "relevant_fields": [
+                    "amt",
+                    "fraud_score",
+                    "threshold",
+                    "tx_count_last_1h"
+                ],
+                "investigation_steps": [
+                    "Review repeated small payments and recent spending.",
+                    "Request authentication and channel records if available.",
+                    "Apply the configured model threshold without treating it as a regulatory limit."
+                ]
+            },
+            {
+                "rank": 2,
+                "document_id": "PB-011",
+                "knowledge_type": "project_derived",
+                "topic": "suspicious_activity_below_model_threshold",
+                "title": "Suspicious activity below model threshold",
+                "content": "Independent suspicious evidence exists despite an unflagged model result. Preserve the original model decision. Review corroborating evidence and competing explanations. Refer unresolved concerns for human review.",
+                "similarity_score": 0.5692754983901978,
+                "keywords": [
+                    "suspicious",
+                    "activity",
+                    "below",
+                    "model",
+                    "threshold"
+                ],
+                "limitations": [
+                    "An unflagged transaction is not guaranteed legitimate; do not infer the actual label.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Independent suspicious evidence exists despite an unflagged model result.",
+                "relevant_fields": [
+                    "fraud_score",
+                    "threshold",
+                    "risk_indicators",
+                    "similar_cases"
+                ],
+                "investigation_steps": [
+                    "Preserve the original model decision.",
+                    "Review corroborating evidence and competing explanations.",
+                    "Refer unresolved concerns for human review."
+                ]
+            },
+            {
+                "rank": 3,
+                "document_id": "PB-001",
+                "knowledge_type": "project_derived",
+                "topic": "unusual_transaction_amount",
+                "title": "Unusual transaction amount",
+                "content": "Amount differs from established spending behavior. Compare amount with prior spending and category history. Check whether sufficient prior observations exist. Request transaction purpose through approved channels.",
+                "similarity_score": 0.556577205657959,
+                "keywords": [
+                    "unusual",
+                    "transaction",
+                    "amount"
+                ],
+                "limitations": [
+                    "An unusual amount alone does not establish fraud.",
+                    "Human review is required before adverse action."
+                ],
+                "trigger": "Amount differs from established spending behavior.",
+                "relevant_fields": [
+                    "amt",
+                    "previous_avg_amt",
+                    "amount_ratio",
+                    "amount_zscore",
+                    "amount_to_max_ratio"
+                ],
+                "investigation_steps": [
+                    "Compare amount with prior spending and category history.",
+                    "Check whether sufficient prior observations exist.",
+                    "Request transaction purpose through approved channels."
+                ]
+            }
+        ]
+    },
+    "retrieval_summary": {
+        "all_count": 5,
+        "source_based_count": 3,
+        "project_derived_count": 3,
+        "total_retrieved": 11,
+        "unique_documents": 7,
+        "overlapping_results": 4,
+        "retrieval_time_ms": 289.82269996777177
+    },
+    "limitations": [
+        "Similarity scores are not fraud probabilities.",
+        "Retrieved guidance may not apply to every case.",
+        "Project playbooks are not official bank policies.",
+        "Source guidance may postdate historical transactions.",
+        "Missing evidence must not be inferred as fact.",
+        "Human review is required before adverse action."
+    ]
+}

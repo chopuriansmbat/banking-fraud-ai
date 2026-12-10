@@ -94,3 +94,10 @@ kaggle.json
 modal_download/
 modal_results/
 /docker_pipeline_data.tar.gz
+
+# Statistical analysis transaction-level predictions
+results/statistical_analysis/paired_test_predictions.csv
+
+# Local research and presentation preparation
+/project_timeline.csv
+/research_results.txt

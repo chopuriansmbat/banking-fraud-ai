@@ -1,4 +1,4 @@
-﻿# AI Fraud Investigation Assistant
+# AI Fraud Investigation Assistant
 
 ### Explainable Card Payment Analysis with Hybrid RAG
 
@@ -378,6 +378,65 @@ These amounts describe detection coverage within the synthetic test dataset. The
 ![Amount Group Recall](results/test_evaluation/06_amount_group_recall.png)
 
 The results demonstrate strong detection performance within the synthetic benchmark, while smaller fraudulent transactions remain more challenging.
+
+
+## Additional Independent Test Analysis
+
+All configurations were evaluated on the same 555,719 test transactions without retraining or threshold tuning.
+
+| Metric | V1 Global | V2 Global | V2 Adaptive |
+|---|---:|---:|---:|
+| PR-AUC | 0.971551 | 0.968397 | 0.968397 |
+| Precision | 0.929406 | 0.906022 | 0.853041 |
+| Recall | 0.926807 | 0.925874 | 0.941725 |
+| F1 | 0.928105 | 0.915840 | 0.895192 |
+| Small Amount Recall | 0.790409 | 0.783304 | 0.843694 |
+| TP | 1988 | 1986 | 2020 |
+| FP | 151 | 206 | 348 |
+| FN | 157 | 159 | 125 |
+| Missed Fraud Amount | 36812.01 | 33579.58 | 31937.86 |
+
+![Model Comparison](results/statistical_analysis/01_model_comparison.png)
+
+### Statistical Analysis
+
+- Paired bootstrap: 1000 repetitions.
+- Card-level cluster bootstrap: 1000 repetitions.
+- Unique card groups: 924.
+- Overall recall improvement: 1.49 pp.
+- Small-amount recall improvement: 5.33 pp.
+- Small-amount recall 95% CI: [2.35, 8.25] pp.
+- Precision and F1 decreased significantly.
+- PR-AUC and missed fraud amount differences versus V1 were not statistically significant.
+- Confidence intervals are individual and unadjusted.
+
+![Bootstrap Results](results/statistical_analysis/bootstrap_ci_03.png)
+
+### Failure Analysis
+
+- Recovered fraud: 63.
+- Regressed fraud: 31.
+- Persistent missed fraud: 94.
+- New false alarms: 253.
+- Resolved false alarms: 56.
+- Persistent false alarms: 95.
+- Representative cases selected: 20.
+
+![Failure Analysis](results/failure_analysis/01_failure_case_comparison.png)
+
+V2 Adaptive improves detection sensitivity at the cost of additional false positives. Detected amounts do not represent verified prevented losses.
+
+### Reproduction
+
+With the required original datasets, model artifacts and reference prediction files available, execute:
+
+    python -m src.evaluation.compare_test_models
+    python -m src.evaluation.bootstrap_analysis
+    python -m src.evaluation.analyze_failure_cases
+
+Results are stored in results/statistical_analysis/ and results/failure_analysis/.
+
+No model retraining or threshold modification was performed. Future tuning based on these results requires a new independent test dataset.
 
 ## Explainable AI
 
@@ -811,10 +870,10 @@ D:\banking-fraud-ai
 
 ### Dashboard Only
 
-Using the existing development environment:
+Using the newly created virtual environment:
 
 ```powershell
-.\.venv-old\Scripts\python.exe -m streamlit run app_dark_fintech.py
+.\.venv\Scripts\python.exe -m streamlit run app_dark_fintech.py
 ```
 
 Open:
@@ -864,7 +923,7 @@ Offline execution assumes that the required embedding model is already present.
 Use an unused case identifier to avoid overwriting existing validated cases.
 
 ```powershell
-.\.venv-old\Scripts\python.exe -m src.main --case-id CASE-007 --test-index 2 --synthetic-only
+.\.venv\Scripts\python.exe -m src.main --case-id CASE-007 --test-index 2 --synthetic-only
 ```
 
 This command executes:
@@ -887,7 +946,7 @@ The command does not generate the Qwen report automatically.
 Configure an authorized Modal account before executing the following command:
 
 ```powershell
-.\.venv-old\Scripts\python.exe -m modal run modal_reports_v2.py --case-id CASE-007 --synthetic-only
+.\.venv\Scripts\python.exe -m modal run modal_reports_v2.py --case-id CASE-007 --synthetic-only
 ```
 
 The report generation stage requires internet access and available Modal compute resources.
